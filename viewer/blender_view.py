@@ -9,7 +9,7 @@ import tempfile
 origin = bpy.data.filepath
 if not origin:
     raise RuntimeError("Select an existing .blend file")
-scratch = os.path.join(tempfile.gettempdir(), f"CozyCampus-Preview-{os.getpid()}.blend")
+scratch = os.path.join(tempfile.gettempdir(), f"CozyStylized3D-Preview-{os.getpid()}.blend")
 bpy.ops.wm.save_as_mainfile(filepath=scratch, relative_remap=True)
 def clean():
     for suffix in ("", "1"):
@@ -42,6 +42,9 @@ if '--collection' in args:
         if match:
             bpy.context.window.scene = match
             scene = match
+        else:
+            # Unlinked standalone Asset Browser collection: link only in scratch.
+            scene.collection.children.link(selected)
     def show_layers(layer):
         if contains(layer.collection) or layer.collection in selected.children_recursive or layer.collection == selected:
             layer.exclude = False
@@ -104,13 +107,18 @@ layout()
 print(f"COZY_VIEWER_COPY={os.path.basename(bpy.data.filepath)}, source={os.path.basename(origin)}, objects={len(scene.objects)}, threads={scene.render.threads}", flush=True)
 if '--test' in args:
     if bpy.app.background:
+        deps = bpy.context.evaluated_depsgraph_get()
+        count = sum(1 for i in deps.object_instances if i.object.type in {'MESH', 'CURVE', 'FONT'})
+        if count == 0:
+            raise RuntimeError("No evaluated geometry in selected display")
+        print(f"COZY_VIEWER_GEOMETRY={count}", flush=True)
         bpy.ops.wm.quit_blender()
     else:
         def finish_test():
             try:
                 win = bpy.context.window_manager.windows[0]
                 with bpy.context.temp_override(window=win):
-                    bpy.ops.screen.screenshot(filepath=os.path.join(tempfile.gettempdir(), "CozyCampus-3d-selftest.png"))
+                    bpy.ops.screen.screenshot(filepath=os.path.join(tempfile.gettempdir(), "CozyStylized3D-3d-selftest.png"))
             finally:
                 bpy.ops.wm.quit_blender()
         bpy.app.timers.register(finish_test, first_interval=3)

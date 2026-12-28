@@ -1,0 +1,181 @@
+{
+  "file": "town-supply-facilities.blend",
+  "units": "m",
+  "up": "+Z",
+  "source": "src/supply_facilities.py",
+  "assets": [
+    {
+      "collection": "Supply | vented_produce_crate",
+      "description": "Reusable open slatted wholesale crate, .66 x .44 m",
+      "kind": "prop"
+    },
+    {
+      "collection": "Supply | crate_tomato",
+      "description": "Filled wholesale produce crate: tomato",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Supply | crate_tangerine",
+      "description": "Filled wholesale produce crate: tangerine",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Supply | crate_apple",
+      "description": "Filled wholesale produce crate: apple",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Supply | crate_potato",
+      "description": "Filled wholesale produce crate: potato",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Supply | crate_onion",
+      "description": "Filled wholesale produce crate: onion",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Supply | crate_cabbage",
+      "description": "Filled wholesale produce crate: cabbage",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Supply | crate_carrot",
+      "description": "Filled wholesale produce crate: carrot",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Supply | market_bench",
+      "description": "Wholesale bench, clear 1.58 m work surface",
+      "kind": "furniture"
+    },
+    {
+      "collection": "Supply | sloping_produce_stand",
+      "description": "Sloping open produce fixture with low retaining lip",
+      "kind": "furniture"
+    },
+    {
+      "collection": "Supply | market_pictogram_sign",
+      "description": "Original geometric crate/price sign",
+      "kind": "prop"
+    },
+    {
+      "collection": "Supply | canopy_column",
+      "description": "Grounded compact shade post, 3.25 m head height",
+      "kind": "module"
+    },
+    {
+      "collection": "Supply | canopy_truss",
+      "description": "Visual 4.2 m market canopy framing",
+      "kind": "module"
+    },
+    {
+      "collection": "Supply | canopy_roof_tile",
+      "description": "4.2 x 2.55 m detachable sloped canopy tile",
+      "kind": "module"
+    },
+    {
+      "collection": "Supply | roller_shutter",
+      "description": "3.00 x 3.10 m grounded facade closure",
+      "kind": "module"
+    },
+    {
+      "collection": "Supply | service_door",
+      "description": "1.03 x 2.12 m closed service doorway, local ground origin",
+      "kind": "module"
+    },
+    {
+      "collection": "Supply | loading_frame",
+      "description": "3 m clear-width loading aperture trim",
+      "kind": "module"
+    },
+    {
+      "collection": "Supply | entry_ramp",
+      "description": "1.7 x 2.0 m approach from local ground to .18 m raised floor",
+      "kind": "module"
+    },
+    {
+      "collection": "Supply | loading_dock",
+      "description": "4.15 x 2.5 m raised dock visual prop",
+      "kind": "module"
+    },
+    {
+      "collection": "Supply | municipal_cabinet",
+      "description": "Neutral exterior public-service cabinet, static closed housing",
+      "kind": "fixture"
+    },
+    {
+      "collection": "Supply | low_barrier",
+      "description": "Freestanding low visible railing on stone feet",
+      "kind": "prop"
+    },
+    {
+      "collection": "Supply | wholesale_market_shelter",
+      "description": "Open modular 8.4 x 5.1 m market shed with detachable roof panels",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Supply | wholesale_stockroom_shell",
+      "description": "10 x 8 m exterior stockroom shell with separate open loading aperture and closed service leaf",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Supply | municipal_service_shed",
+      "description": "Generic small municipal maintenance shed, 3.9 x 3.8 m detached exterior",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Supply Showcase | Wholesale fresh food market",
+      "description": "10 x 20m modular produce market, open approach and shaded stalls",
+      "kind": "showcase"
+    },
+    {
+      "collection": "Supply Showcase | Stockroom and municipal service",
+      "description": "20 x 20m two-facility site with exterior shipping dock and detached service shed",
+      "kind": "showcase"
+    },
+    {
+      "collection": "Supply Showcase | Market and facility modular kit",
+      "description": "Detached canopy parts, display fixtures, doorway trim, crates and municipal cabinet",
+      "kind": "showcase"
+    }
+  ],
+  "locally_embedded_reused": [
+    "pallet",
+    "flat_trolley",
+    "wooden_crate",
+    "carton_large"
+  ],
+  "showcases": [
+    {
+      "collection": "Supply Showcase | Wholesale fresh food market",
+      "images": [
+        "market-overview.png",
+        "market-produce-detail.png"
+      ],
+      "site_m": [
+        10,
+        20
+      ],
+      "entry": "South -Y, centered, site top Z=.18"
+    },
+    {
+      "collection": "Supply Showcase | Stockroom and municipal service",
+      "images": [
+        "stockroom-site-overview.png",
+        "stockroom-service-detail.png"
+      ],
+      "site_m": [
+        20,
+        20
+      ],
+      "entry": "South -Y, separate pedestrian side route, site top Z=.18"
+    },
+    {
+      "collection": "Supply Showcase | Market and facility modular kit",
+      "images": [
+        "supply-module-catalog.png"
+      ]
+    }
+  ]
+}

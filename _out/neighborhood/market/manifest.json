@@ -1,0 +1,1031 @@
+{
+  "units": "m",
+  "assets": [
+    {
+      "name": "Market | Tomato",
+      "category": "produce",
+      "description": "Individual lobed tomato with green star calyx.",
+      "objects_direct": 7,
+      "expanded_meshes": 7,
+      "expanded_faces": 772,
+      "bounds_m": [
+        [
+          -0.0485,
+          -0.0478,
+          0.0
+        ],
+        [
+          0.0521,
+          0.0484,
+          0.0911
+        ]
+      ]
+    },
+    {
+      "name": "Market | Coral tomato",
+      "category": "produce",
+      "description": "Individual lobed tomato with green star calyx.",
+      "objects_direct": 7,
+      "expanded_meshes": 7,
+      "expanded_faces": 772,
+      "bounds_m": [
+        [
+          -0.0485,
+          -0.0478,
+          0.0
+        ],
+        [
+          0.0521,
+          0.0484,
+          0.0911
+        ]
+      ]
+    },
+    {
+      "name": "Market | Orange",
+      "category": "produce",
+      "description": "Tactile citrus, stem scar and tiny leaf.",
+      "objects_direct": 4,
+      "expanded_meshes": 4,
+      "expanded_faces": 538,
+      "bounds_m": [
+        [
+          -0.0402,
+          -0.0397,
+          0.0
+        ],
+        [
+          0.0418,
+          0.0403,
+          0.0861
+        ]
+      ]
+    },
+    {
+      "name": "Market | Mandarin",
+      "category": "produce",
+      "description": "Tactile citrus, stem scar and tiny leaf.",
+      "objects_direct": 4,
+      "expanded_meshes": 4,
+      "expanded_faces": 538,
+      "bounds_m": [
+        [
+          -0.0402,
+          -0.0397,
+          0.0
+        ],
+        [
+          0.0418,
+          0.0403,
+          0.0861
+        ]
+      ]
+    },
+    {
+      "name": "Market | Pear",
+      "category": "produce",
+      "description": "Single pear with broad base and narrow neck.",
+      "objects_direct": 4,
+      "expanded_meshes": 4,
+      "expanded_faces": 406,
+      "bounds_m": [
+        [
+          -0.0444,
+          -0.0443,
+          0.0
+        ],
+        [
+          0.0458,
+          0.0458,
+          0.1375
+        ]
+      ]
+    },
+    {
+      "name": "Market | Pale pear",
+      "category": "produce",
+      "description": "Single pear with broad base and narrow neck.",
+      "objects_direct": 4,
+      "expanded_meshes": 4,
+      "expanded_faces": 406,
+      "bounds_m": [
+        [
+          -0.0444,
+          -0.0443,
+          0.0
+        ],
+        [
+          0.0458,
+          0.0458,
+          0.1375
+        ]
+      ]
+    },
+    {
+      "name": "Market | Carrot",
+      "category": "produce",
+      "description": "Tapered horizontal root with skin lines and green tops.",
+      "objects_direct": 16,
+      "expanded_meshes": 16,
+      "expanded_faces": 1062,
+      "bounds_m": [
+        [
+          -0.0214,
+          -0.079,
+          -0.0014
+        ],
+        [
+          0.0391,
+          0.1342,
+          0.0518
+        ]
+      ]
+    },
+    {
+      "name": "Market | Cucumber",
+      "category": "produce",
+      "description": "Cucumber with tiny visible skin bumps.",
+      "objects_direct": 16,
+      "expanded_meshes": 16,
+      "expanded_faces": 772,
+      "bounds_m": [
+        [
+          -0.0217,
+          -0.102,
+          -0.0006
+        ],
+        [
+          0.0225,
+          0.102,
+          0.0437
+        ]
+      ]
+    },
+    {
+      "name": "Market | Shiitake mushroom",
+      "category": "produce",
+      "description": "Flared edible mushroom, cream radial gills and woody cracks.",
+      "objects_direct": 33,
+      "expanded_meshes": 33,
+      "expanded_faces": 582,
+      "bounds_m": [
+        [
+          -0.044,
+          -0.044,
+          0.0
+        ],
+        [
+          0.044,
+          0.044,
+          0.0807
+        ]
+      ]
+    },
+    {
+      "name": "Market | Oyster mushroom cluster",
+      "category": "produce",
+      "description": "Five overlapping fan caps with crooked clustered stems.",
+      "objects_direct": 40,
+      "expanded_meshes": 40,
+      "expanded_faces": 1400,
+      "bounds_m": [
+        [
+          -0.064,
+          -0.0633,
+          -0.0031
+        ],
+        [
+          0.0578,
+          0.0641,
+          0.0738
+        ]
+      ]
+    },
+    {
+      "name": "Market | Baby bok choy",
+      "category": "produce",
+      "description": "Layered spoon shaped leaves and pale fleshy stems.",
+      "objects_direct": 24,
+      "expanded_meshes": 24,
+      "expanded_faces": 1504,
+      "bounds_m": [
+        [
+          -0.0706,
+          -0.0713,
+          0.0012
+        ],
+        [
+          0.0715,
+          0.058,
+          0.1431
+        ]
+      ]
+    },
+    {
+      "name": "Market | Napa cabbage",
+      "category": "produce",
+      "description": "Nested upright cabbage leaves and pale heart.",
+      "objects_direct": 29,
+      "expanded_meshes": 29,
+      "expanded_faces": 2582,
+      "bounds_m": [
+        [
+          -0.0766,
+          -0.0774,
+          0.0
+        ],
+        [
+          0.0777,
+          0.0753,
+          0.1842
+        ]
+      ]
+    },
+    {
+      "name": "Market | Radish bunch",
+      "category": "produce",
+      "description": "Three round radishes with leafy tops.",
+      "objects_direct": 27,
+      "expanded_meshes": 27,
+      "expanded_faces": 2646,
+      "bounds_m": [
+        [
+          -0.0516,
+          -0.0621,
+          0.0
+        ],
+        [
+          0.0713,
+          0.0621,
+          0.0904
+        ]
+      ]
+    },
+    {
+      "name": "Market | Wood produce crate",
+      "category": "component",
+      "description": "0.62 x 0.42m ventilated slatted crate, editable boards.",
+      "objects_direct": 21,
+      "expanded_meshes": 21,
+      "expanded_faces": 126,
+      "bounds_m": [
+        [
+          -0.3125,
+          -0.2125,
+          0.0
+        ],
+        [
+          0.3125,
+          0.2125,
+          0.196
+        ]
+      ]
+    },
+    {
+      "name": "Market | Painted produce crate",
+      "category": "variant",
+      "description": "Sage-green painted crate variant.",
+      "objects_direct": 21,
+      "expanded_meshes": 21,
+      "expanded_faces": 126,
+      "bounds_m": [
+        [
+          -0.3125,
+          -0.2125,
+          0.0
+        ],
+        [
+          0.3125,
+          0.2125,
+          0.196
+        ]
+      ]
+    },
+    {
+      "name": "Market | Wicker sale basket",
+      "category": "component",
+      "description": "Shallow woven sale basket with real crossing reed geometry.",
+      "objects_direct": 39,
+      "expanded_meshes": 39,
+      "expanded_faces": 6114,
+      "bounds_m": [
+        [
+          -0.249,
+          -0.189,
+          0.0
+        ],
+        [
+          0.249,
+          0.189,
+          0.172
+        ]
+      ]
+    },
+    {
+      "name": "Market | Wicker shopping bag",
+      "category": "component",
+      "description": "Tapered woven shopping tote and two rounded handles.",
+      "objects_direct": 41,
+      "expanded_meshes": 41,
+      "expanded_faces": 6502,
+      "bounds_m": [
+        [
+          -0.199,
+          -0.139,
+          0.0
+        ],
+        [
+          0.199,
+          0.139,
+          0.448
+        ]
+      ]
+    },
+    {
+      "name": "Market | Market plank table",
+      "category": "fixture",
+      "description": "1.66 x .84m portable stall table, warm planks and painted frame.",
+      "objects_direct": 13,
+      "expanded_meshes": 13,
+      "expanded_faces": 78,
+      "bounds_m": [
+        [
+          -0.83,
+          -0.4085,
+          0.0
+        ],
+        [
+          0.83,
+          0.4085,
+          0.85
+        ]
+      ]
+    },
+    {
+      "name": "Market | Striped market canopy",
+      "category": "fixture",
+      "description": "Freestanding fabric canopy with pitched stitched panels and scalloped valance.",
+      "objects_direct": 62,
+      "expanded_meshes": 62,
+      "expanded_faces": 316,
+      "bounds_m": [
+        [
+          -1.86,
+          -0.87,
+          0.0
+        ],
+        [
+          1.86,
+          0.87,
+          2.58
+        ]
+      ]
+    },
+    {
+      "name": "Market | Folded awning textile",
+      "category": "component",
+      "description": "Striped folded textile storage bundle.",
+      "objects_direct": 20,
+      "expanded_meshes": 20,
+      "expanded_faces": 120,
+      "bounds_m": [
+        [
+          -0.2095,
+          -0.1465,
+          0.0
+        ],
+        [
+          0.2095,
+          0.1465,
+          0.108
+        ]
+      ]
+    },
+    {
+      "name": "Market | Produce scale",
+      "category": "component",
+      "description": "Countertop scale with weigh pan, digital display and keypad; unbranded.",
+      "objects_direct": 15,
+      "expanded_meshes": 15,
+      "expanded_faces": 90,
+      "bounds_m": [
+        [
+          -0.16,
+          -0.14,
+          0.0
+        ],
+        [
+          0.16,
+          0.141,
+          0.3755
+        ]
+      ]
+    },
+    {
+      "name": "Market | Price sign",
+      "category": "component",
+      "description": "Freestanding slate marker without currency or branding.",
+      "objects_direct": 7,
+      "expanded_meshes": 7,
+      "expanded_faces": 42,
+      "bounds_m": [
+        [
+          -0.145,
+          -0.085,
+          0.0
+        ],
+        [
+          0.145,
+          0.085,
+          0.32
+        ]
+      ]
+    },
+    {
+      "name": "Market | Paper bag roll",
+      "category": "component",
+      "description": "Small roll of unprinted kraft produce bags in tabletop dispenser.",
+      "objects_direct": 3,
+      "expanded_meshes": 3,
+      "expanded_faces": 98,
+      "bounds_m": [
+        [
+          -0.13,
+          -0.1229,
+          0.0
+        ],
+        [
+          0.13,
+          0.08,
+          0.178
+        ]
+      ]
+    },
+    {
+      "name": "Market | Hand pull trolley",
+      "category": "fixture",
+      "description": "Two wheel deck trolley with tubular pull handle.",
+      "objects_direct": 10,
+      "expanded_meshes": 10,
+      "expanded_faces": 408,
+      "bounds_m": [
+        [
+          -0.316,
+          -0.385,
+          -0.0
+        ],
+        [
+          0.316,
+          0.421,
+          0.967
+        ]
+      ]
+    },
+    {
+      "name": "Market | Tomato crate",
+      "category": "composition",
+      "description": "Filled sale crate, separate nested produce instances retained.",
+      "objects_direct": 20,
+      "expanded_meshes": 154,
+      "expanded_faces": 14794,
+      "bounds_m": [
+        [
+          -0.3125,
+          -0.2125,
+          0.0
+        ],
+        [
+          0.3125,
+          0.2125,
+          0.2088
+        ]
+      ]
+    },
+    {
+      "name": "Market | Orange crate",
+      "category": "composition",
+      "description": "Filled sale crate, separate nested produce instances retained.",
+      "objects_direct": 20,
+      "expanded_meshes": 97,
+      "expanded_faces": 10348,
+      "bounds_m": [
+        [
+          -0.3125,
+          -0.2125,
+          0.0
+        ],
+        [
+          0.3125,
+          0.2125,
+          0.2042
+        ]
+      ]
+    },
+    {
+      "name": "Market | Pear crate",
+      "category": "composition",
+      "description": "Filled sale crate, separate nested produce instances retained.",
+      "objects_direct": 16,
+      "expanded_meshes": 81,
+      "expanded_faces": 6216,
+      "bounds_m": [
+        [
+          -0.3125,
+          -0.2125,
+          0.0
+        ],
+        [
+          0.3125,
+          0.2125,
+          0.2015
+        ]
+      ]
+    },
+    {
+      "name": "Market | Carrot crate",
+      "category": "composition",
+      "description": "Filled sale crate, separate nested produce instances retained.",
+      "objects_direct": 11,
+      "expanded_meshes": 181,
+      "expanded_faces": 10746,
+      "bounds_m": [
+        [
+          -0.3125,
+          -0.2125,
+          0.0
+        ],
+        [
+          0.3125,
+          0.2175,
+          0.196
+        ]
+      ]
+    },
+    {
+      "name": "Market | Cucumber crate",
+      "category": "composition",
+      "description": "Filled sale crate, separate nested produce instances retained.",
+      "objects_direct": 11,
+      "expanded_meshes": 181,
+      "expanded_faces": 7846,
+      "bounds_m": [
+        [
+          -0.3125,
+          -0.2125,
+          0.0
+        ],
+        [
+          0.3125,
+          0.2125,
+          0.196
+        ]
+      ]
+    },
+    {
+      "name": "Market | Bok choy crate",
+      "category": "composition",
+      "description": "Filled sale crate, separate nested produce instances retained.",
+      "objects_direct": 9,
+      "expanded_meshes": 213,
+      "expanded_faces": 12158,
+      "bounds_m": [
+        [
+          -0.3125,
+          -0.2125,
+          0.0
+        ],
+        [
+          0.3125,
+          0.2125,
+          0.196
+        ]
+      ]
+    },
+    {
+      "name": "Market | Cabbage crate",
+      "category": "composition",
+      "description": "Filled sale crate, separate nested produce instances retained.",
+      "objects_direct": 9,
+      "expanded_meshes": 253,
+      "expanded_faces": 20782,
+      "bounds_m": [
+        [
+          -0.3125,
+          -0.2125,
+          0.0
+        ],
+        [
+          0.3125,
+          0.2125,
+          0.2192
+        ]
+      ]
+    },
+    {
+      "name": "Market | Mushroom basket",
+      "category": "composition",
+      "description": "Shiitake and oyster mushrooms in woven basket.",
+      "objects_direct": 17,
+      "expanded_meshes": 595,
+      "expanded_faces": 18698,
+      "bounds_m": [
+        [
+          -0.249,
+          -0.189,
+          0.0
+        ],
+        [
+          0.249,
+          0.189,
+          0.1725
+        ]
+      ]
+    },
+    {
+      "name": "Market | Galvanized bucket",
+      "category": "component",
+      "description": "Open tapered zinc bucket with rolled rim and handle loops.",
+      "objects_direct": 5,
+      "expanded_meshes": 5,
+      "expanded_faces": 1536,
+      "bounds_m": [
+        [
+          -0.156,
+          -0.156,
+          0.0
+        ],
+        [
+          0.156,
+          0.156,
+          0.324
+        ]
+      ]
+    },
+    {
+      "name": "Market | Terracotta flowerpot",
+      "category": "component",
+      "description": "Open earthenware flowerpot seated in saucer, soil insert.",
+      "objects_direct": 3,
+      "expanded_meshes": 3,
+      "expanded_faces": 606,
+      "bounds_m": [
+        [
+          -0.116,
+          -0.116,
+          0.0
+        ],
+        [
+          0.116,
+          0.116,
+          0.215
+        ]
+      ]
+    },
+    {
+      "name": "Market | Peach tulip",
+      "category": "flower",
+      "description": "Cut flower stem with separately shaded petals, curved stem, and leaves.",
+      "objects_direct": 12,
+      "expanded_meshes": 12,
+      "expanded_faces": 1660,
+      "bounds_m": [
+        [
+          -0.0416,
+          -0.0567,
+          -0.0002
+        ],
+        [
+          0.0644,
+          0.0542,
+          0.5077
+        ]
+      ]
+    },
+    {
+      "name": "Market | Cream tulip",
+      "category": "flower",
+      "description": "Cut flower stem with separately shaded petals, curved stem, and leaves.",
+      "objects_direct": 12,
+      "expanded_meshes": 12,
+      "expanded_faces": 1660,
+      "bounds_m": [
+        [
+          -0.0416,
+          -0.0567,
+          -0.0002
+        ],
+        [
+          0.0644,
+          0.0542,
+          0.5077
+        ]
+      ]
+    },
+    {
+      "name": "Market | Pink carnation",
+      "category": "flower",
+      "description": "Cut flower stem with separately shaded petals, curved stem, and leaves.",
+      "objects_direct": 33,
+      "expanded_meshes": 33,
+      "expanded_faces": 4942,
+      "bounds_m": [
+        [
+          -0.0604,
+          -0.0567,
+          -0.0002
+        ],
+        [
+          0.0669,
+          0.0689,
+          0.459
+        ]
+      ]
+    },
+    {
+      "name": "Market | Plum carnation",
+      "category": "flower",
+      "description": "Cut flower stem with separately shaded petals, curved stem, and leaves.",
+      "objects_direct": 33,
+      "expanded_meshes": 33,
+      "expanded_faces": 4942,
+      "bounds_m": [
+        [
+          -0.0604,
+          -0.0567,
+          -0.0002
+        ],
+        [
+          0.0669,
+          0.0689,
+          0.459
+        ]
+      ]
+    },
+    {
+      "name": "Market | Cream daisy",
+      "category": "flower",
+      "description": "Cut flower stem with separately shaded petals, curved stem, and leaves.",
+      "objects_direct": 29,
+      "expanded_meshes": 29,
+      "expanded_faces": 3334,
+      "bounds_m": [
+        [
+          -0.0652,
+          -0.0605,
+          -0.0002
+        ],
+        [
+          0.0705,
+          0.0764,
+          0.4415
+        ]
+      ]
+    },
+    {
+      "name": "Market | Pink daisy",
+      "category": "flower",
+      "description": "Cut flower stem with separately shaded petals, curved stem, and leaves.",
+      "objects_direct": 29,
+      "expanded_meshes": 29,
+      "expanded_faces": 3334,
+      "bounds_m": [
+        [
+          -0.0652,
+          -0.0605,
+          -0.0002
+        ],
+        [
+          0.0705,
+          0.0764,
+          0.4415
+        ]
+      ]
+    },
+    {
+      "name": "Market | Tulip bucket",
+      "category": "composition",
+      "description": "Open flower bucket with editable individual stem instances.",
+      "objects_direct": 11,
+      "expanded_meshes": 114,
+      "expanded_faces": 16562,
+      "bounds_m": [
+        [
+          -0.156,
+          -0.1695,
+          0.0
+        ],
+        [
+          0.2284,
+          0.156,
+          0.8109
+        ]
+      ]
+    },
+    {
+      "name": "Market | Carnation bucket",
+      "category": "composition",
+      "description": "Open flower bucket with editable individual stem instances.",
+      "objects_direct": 11,
+      "expanded_meshes": 303,
+      "expanded_faces": 46100,
+      "bounds_m": [
+        [
+          -0.156,
+          -0.1876,
+          0.0
+        ],
+        [
+          0.2306,
+          0.156,
+          0.7649
+        ]
+      ]
+    },
+    {
+      "name": "Market | Daisy bucket",
+      "category": "composition",
+      "description": "Open flower bucket with editable individual stem instances.",
+      "objects_direct": 11,
+      "expanded_meshes": 267,
+      "expanded_faces": 31628,
+      "bounds_m": [
+        [
+          -0.156,
+          -0.1834,
+          0.0
+        ],
+        [
+          0.2576,
+          0.156,
+          0.7515
+        ]
+      ]
+    },
+    {
+      "name": "Market | Potted daisies",
+      "category": "composition",
+      "description": "Terracotta potted flowering plant, nested blossoms and leaves.",
+      "objects_direct": 29,
+      "expanded_meshes": 255,
+      "expanded_faces": 28978,
+      "bounds_m": [
+        [
+          -0.116,
+          -0.116,
+          0.0
+        ],
+        [
+          0.129,
+          0.116,
+          0.4892
+        ]
+      ]
+    },
+    {
+      "name": "Market | Wrapped bouquet",
+      "category": "composition",
+      "description": "Mixed cut flowers with open folded paper wrap and ribbon.",
+      "objects_direct": 11,
+      "expanded_meshes": 181,
+      "expanded_faces": 23946,
+      "bounds_m": [
+        [
+          -0.1188,
+          -0.1184,
+          0.003
+        ],
+        [
+          0.1516,
+          0.125,
+          0.5774
+        ]
+      ]
+    },
+    {
+      "name": "Market | Watering can",
+      "category": "component",
+      "description": "Enamel open top can with curved spout and carrying handle.",
+      "objects_direct": 5,
+      "expanded_meshes": 5,
+      "expanded_faces": 1062,
+      "bounds_m": [
+        [
+          -0.199,
+          -0.107,
+          0.0
+        ],
+        [
+          0.2872,
+          0.107,
+          0.2579
+        ]
+      ]
+    },
+    {
+      "name": "Market | Florist tier rack",
+      "category": "fixture",
+      "description": "Three tiered shelves on sage frame, separate timber planks.",
+      "objects_direct": 20,
+      "expanded_meshes": 20,
+      "expanded_faces": 144,
+      "bounds_m": [
+        [
+          -0.725,
+          -0.441,
+          0.0
+        ],
+        [
+          0.725,
+          0.53,
+          0.93
+        ]
+      ]
+    },
+    {
+      "name": "Market | Wrapping counter",
+      "category": "fixture",
+      "description": "Wood counter with drawer, storage shelf and kraft roll.",
+      "objects_direct": 12,
+      "expanded_meshes": 12,
+      "expanded_faces": 172,
+      "bounds_m": [
+        [
+          -0.75,
+          -0.3869,
+          0.0
+        ],
+        [
+          0.75,
+          0.35,
+          1.195
+        ]
+      ]
+    },
+    {
+      "name": "Market | Morning produce market",
+      "category": "scene",
+      "description": "Open-air fresh market diorama, 5.8 × 4.1m. Individual props and compositions remain independent.",
+      "objects_direct": 145,
+      "expanded_meshes": 2580,
+      "expanded_faces": 157910,
+      "bounds_m": [
+        [
+          -2.9,
+          -2.05,
+          -0.17
+        ],
+        [
+          2.9,
+          2.05,
+          2.591
+        ]
+      ]
+    },
+    {
+      "name": "Market | Neighborhood flower shop",
+      "category": "scene",
+      "description": "Open-front floristry kiosk 4.6 × 3.4m with stepped display and wrapping counter.",
+      "objects_direct": 132,
+      "expanded_meshes": 3622,
+      "expanded_faces": 438380,
+      "bounds_m": [
+        [
+          -2.3,
+          -1.7,
+          -0.17
+        ],
+        [
+          2.3,
+          1.7,
+          2.2702
+        ]
+      ]
+    }
+  ],
+  "preview_scenes": [
+    {
+      "name": "01 Morning market overview",
+      "file": "market-overview.png"
+    },
+    {
+      "name": "02 Counter and produce detail",
+      "file": "market-detail.png"
+    },
+    {
+      "name": "03 Neighborhood flower shop overview",
+      "file": "flower-shop-overview.png"
+    },
+    {
+      "name": "04 Florist details",
+      "file": "flower-shop-detail.png"
+    },
+    {
+      "name": "05 Produce catalog",
+      "file": "produce-catalog.png"
+    },
+    {
+      "name": "06 Floristry catalog",
+      "file": "floristry-catalog.png"
+    }
+  ]
+}

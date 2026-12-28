@@ -1,0 +1,214 @@
+[
+  {
+    "group": "商场 Mall / 公区与中庭",
+    "name": "双层中庭",
+    "blend": "mall/atrium/mall-atrium.blend",
+    "collection": "Mall.Two level mall atrium",
+    "images": [
+      "mall/atrium/atrium-overview.png"
+    ]
+  },
+  {
+    "group": "商场 Mall / 公区与中庭",
+    "name": "双扶梯与通行",
+    "blend": "mall/atrium/mall-atrium.blend",
+    "collection": "Mall.Escalator pair",
+    "images": [
+      "mall/atrium/escalator-detail.png"
+    ]
+  },
+  {
+    "group": "商场 Mall / 公区与中庭",
+    "name": "建筑拼接模块",
+    "blend": "mall/atrium/mall-atrium.blend",
+    "collection": "Mall.Architecture kit showcase",
+    "images": [
+      "mall/atrium/architecture-kit.png"
+    ]
+  },
+  {
+    "group": "商场 Mall / 公区与中庭",
+    "name": "公共设施图录",
+    "blend": "mall/atrium/mall-atrium.blend",
+    "collection": "Mall.Public amenity showcase",
+    "images": [
+      "mall/atrium/public-amenities.png"
+    ]
+  },
+  {
+    "group": "商场 Mall / 服装店",
+    "name": "服装店与试衣间",
+    "blend": "mall/fashion/fashion-shop.blend",
+    "collection": "fashion_fashion_shop",
+    "images": [
+      "mall/fashion/fashion-shop-overview.png",
+      "mall/fashion/fashion-rails-detail.png",
+      "mall/fashion/fashion-fitting-checkout-detail.png",
+      "mall/fashion/fashion-display-detail.png"
+    ]
+  },
+  {
+    "group": "商场 Mall / 服装店",
+    "name": "服装图录",
+    "blend": "mall/fashion/fashion-shop.blend",
+    "collection": "fashion_catalog_clothing",
+    "images": [
+      "mall/fashion/fashion-clothing-catalog.png"
+    ]
+  },
+  {
+    "group": "商场 Mall / 服装店",
+    "name": "鞋帽与配饰",
+    "blend": "mall/fashion/fashion-shop.blend",
+    "collection": "fashion_catalog_accessories",
+    "images": [
+      "mall/fashion/fashion-accessories-catalog.png"
+    ]
+  },
+  {
+    "group": "商场 Mall / 服装店",
+    "name": "货架和收银台升级",
+    "blend": "mall/fashion/fashion-shop.blend",
+    "collection": "fashion_catalog_upgrades",
+    "images": [
+      "mall/fashion/fashion-upgrades-catalog.png"
+    ]
+  },
+  {
+    "group": "商场 Mall / 数码店",
+    "name": "数码实体店",
+    "blend": "mall/electronics/electronics.blend",
+    "collection": "Electronics_showcase_electronics_store",
+    "images": [
+      "mall/electronics/electronics-overview.png",
+      "mall/electronics/demo-islands-detail.png",
+      "mall/electronics/accessories-detail.png"
+    ]
+  },
+  {
+    "group": "商场 Mall / 数码店",
+    "name": "电子小物件图录",
+    "blend": "mall/electronics/electronics.blend",
+    "collection": "Electronics_showcase_electronics_props",
+    "images": [
+      "mall/electronics/electronics-props.png",
+      "mall/electronics/devices-detail.png",
+      "mall/electronics/device-closeup.png"
+    ]
+  },
+  {
+    "group": "商场 Mall / 数码店",
+    "name": "体验桌与收银升级",
+    "blend": "mall/electronics/electronics.blend",
+    "collection": "Electronics_showcase_electronics_upgrade_path",
+    "images": [
+      "mall/electronics/upgrade-tiers.png"
+    ]
+  },
+  {
+    "group": "商场 Mall / 玩具店",
+    "name": "玩具店全景",
+    "blend": "mall/toy_shop/mall-toy-shop.blend",
+    "collection": "Showcase | mall toy boutique",
+    "images": [
+      "mall/toy_shop/overview.png",
+      "mall/toy_shop/plush-and-play-detail.png",
+      "mall/toy_shop/checkout-and-display-detail.png"
+    ]
+  },
+  {
+    "group": "商场 Mall / 玩具店",
+    "name": "原创毛绒玩具",
+    "blend": "mall/toy_shop/mall-toy-shop.blend",
+    "collection": "Showcase | original stuffed animals",
+    "images": [
+      "mall/toy_shop/plush-catalogue.png"
+    ]
+  },
+  {
+    "group": "商场 Mall / 玩具店",
+    "name": "木制玩具及迷你家具",
+    "blend": "mall/toy_shop/mall-toy-shop.blend",
+    "collection": "Showcase | wooden toys and miniature playsets",
+    "images": [
+      "mall/toy_shop/wooden-toy-catalogue.png"
+    ]
+  },
+  {
+    "group": "商场 Mall / 玩具店",
+    "name": "展架三级升级",
+    "blend": "mall/toy_shop/mall-toy-shop.blend",
+    "collection": "Showcase | toy display shelf upgrade 0 1 2",
+    "images": [
+      "mall/toy_shop/shelf-upgrade-0-1-2.png"
+    ]
+  },
+  {
+    "group": "商场 Mall / 电影院",
+    "name": "放映厅",
+    "blend": "mall/cinema/cinema.blend",
+    "collection": "Cinema | Cinema auditorium",
+    "images": [
+      "mall/cinema/cinema-auditorium-overview.png",
+      "mall/cinema/cinema-seating-detail.png"
+    ]
+  },
+  {
+    "group": "商场 Mall / 电影院",
+    "name": "候场与售票小食",
+    "blend": "mall/cinema/cinema.blend",
+    "collection": "Cinema | Cinema lobby and snack counter",
+    "images": [
+      "mall/cinema/cinema-lobby-overview.png",
+      "mall/cinema/cinema-snack-detail.png"
+    ]
+  },
+  {
+    "group": "商场 Mall / 电影院",
+    "name": "电影院小物件",
+    "blend": "mall/cinema/cinema.blend",
+    "collection": "Cinema | Cinema props catalog",
+    "images": [
+      "mall/cinema/cinema-props-catalog.png"
+    ]
+  },
+  {
+    "group": "商场 Mall / 电影院",
+    "name": "座椅和购票机升级",
+    "blend": "mall/cinema/cinema.blend",
+    "collection": "Cinema | Cinema equipment upgrades",
+    "images": [
+      "mall/cinema/cinema-equipment-upgrades.png"
+    ]
+  },
+  {
+    "group": "商场 Mall / 美食广场",
+    "name": "双档口与共享用餐区",
+    "blend": "mall/food_court/mall-food-court.blend",
+    "collection": "FoodCourt Showcase | Two vendor food court",
+    "images": [
+      "mall/food_court/food-court-overview.png",
+      "mall/food_court/rice-stall-detail.png",
+      "mall/food_court/drink-stall-detail.png",
+      "mall/food_court/dining-return-detail.png"
+    ]
+  },
+  {
+    "group": "商场 Mall / 美食广场",
+    "name": "档口设备升级",
+    "blend": "mall/food_court/mall-food-court.blend",
+    "collection": "FoodCourt Showcase | Vendor upgrade comparison",
+    "images": [
+      "mall/food_court/vendor-upgrades.png"
+    ]
+  },
+  {
+    "group": "商场 Mall / 美食广场",
+    "name": "餐食饮料与托盘",
+    "blend": "mall/food_court/mall-food-court.blend",
+    "collection": "FoodCourt Showcase | Meals drinks and trays",
+    "images": [
+      "mall/food_court/food-drink-catalog.png"
+    ]
+  }
+]

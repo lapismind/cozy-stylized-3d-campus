@@ -1,0 +1,4180 @@
+{
+  "pack": "Town housing exterior types",
+  "source": "src/housing_types.py",
+  "blend": "town-housing-types.blend",
+  "planning": {
+    "detached": {
+      "site_m": [
+        10,
+        10
+      ],
+      "building_m": [
+        6.8,
+        6.2
+      ],
+      "ground_floor_z": 0.18,
+      "story_count": 1,
+      "entrance_floor_center_m": [
+        -1.93,
+        -3.0,
+        0.18
+      ],
+      "inside_link_m": [
+        -1.93,
+        -2.35,
+        0.18
+      ]
+    },
+    "rowhomes": {
+      "site_m": [
+        20,
+        10
+      ],
+      "building_m": [
+        13.7,
+        5.9
+      ],
+      "story_count": 2,
+      "floor_levels_z": [
+        0.18,
+        3.03
+      ],
+      "entry_thresholds_m": [
+        [
+          -5.245,
+          -2.85,
+          0.18
+        ],
+        [
+          1.605,
+          -2.85,
+          0.18
+        ]
+      ],
+      "notes": "Upper units retain measured reserved stair openings and no stair simulation."
+    },
+    "apartment": {
+      "site_m": [
+        20,
+        10
+      ],
+      "building_m": [
+        14.05,
+        6.5
+      ],
+      "story_count": 3,
+      "floor_levels_z": [
+        0.18,
+        3.03,
+        5.88
+      ],
+      "entry_threshold_m": [
+        0,
+        -3.15,
+        0.18
+      ],
+      "shared_hallway_x_span": [
+        -1.46,
+        1.46
+      ],
+      "stair_rise_m": 2.85,
+      "risers": 18
+    }
+  },
+  "assets": [
+    {
+      "id": "housing_window_standard",
+      "description": "1.28×1.24m framed four-pane window, opening datum bottom-center",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.72,
+          -0.20822,
+          -0.02407
+        ],
+        [
+          0.72,
+          0.075,
+          1.254
+        ]
+      ],
+      "evaluated_triangles": 2068,
+      "geometry_instances": 11,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | frame",
+        "Housing | limestone",
+        "Housing | window",
+        "Housing | window_dark"
+      ],
+      "connection_anchors": []
+    },
+    {
+      "id": "housing_window_tall",
+      "description": "1.20×1.70m tall double pane window",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.68,
+          -0.20822,
+          -0.02407
+        ],
+        [
+          0.68,
+          0.075,
+          1.714
+        ]
+      ],
+      "evaluated_triangles": 1880,
+      "geometry_instances": 10,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | frame",
+        "Housing | limestone",
+        "Housing | window",
+        "Housing | window_dark"
+      ],
+      "connection_anchors": []
+    },
+    {
+      "id": "housing_window_wide",
+      "description": "1.80×1.28m wide living-room window",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.98,
+          -0.20822,
+          -0.02407
+        ],
+        [
+          0.98,
+          0.075,
+          1.294
+        ]
+      ],
+      "evaluated_triangles": 2068,
+      "geometry_instances": 11,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | frame",
+        "Housing | limestone",
+        "Housing | window",
+        "Housing | window_dark"
+      ],
+      "connection_anchors": []
+    },
+    {
+      "id": "housing_door_single_sage",
+      "description": "1.02×2.18m independent domestic door and threshold",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.54,
+          -0.154,
+          0.0
+        ],
+        [
+          0.54,
+          0.126,
+          2.18
+        ]
+      ],
+      "evaluated_triangles": 2012,
+      "geometry_instances": 9,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | doorgreen",
+        "Housing | frame",
+        "Housing | limestone",
+        "Housing | metaltrim"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing_door_single_blue",
+      "description": "1.02×2.18m blue domestic entry door",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.54,
+          -0.154,
+          0.0
+        ],
+        [
+          0.54,
+          0.126,
+          2.18
+        ]
+      ],
+      "evaluated_triangles": 2012,
+      "geometry_instances": 9,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | doorblue",
+        "Housing | frame",
+        "Housing | limestone",
+        "Housing | metaltrim"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Doorway floor center.001",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing_door_single_rose",
+      "description": "1.02×2.18m clay domestic entry door",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.54,
+          -0.154,
+          0.0
+        ],
+        [
+          0.54,
+          0.126,
+          2.18
+        ]
+      ],
+      "evaluated_triangles": 2012,
+      "geometry_instances": 9,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | doorrose",
+        "Housing | frame",
+        "Housing | limestone",
+        "Housing | metaltrim"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Doorway floor center.002",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing_door_shared_double",
+      "description": "1.75×2.30m removable double-leaf communal entrance",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.905,
+          -0.154,
+          0.0
+        ],
+        [
+          0.905,
+          0.126,
+          2.3
+        ]
+      ],
+      "evaluated_triangles": 2896,
+      "geometry_instances": 12,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | doorblue",
+        "Housing | frame",
+        "Housing | limestone",
+        "Housing | steel",
+        "Housing | window_dark"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing_wall_blank_3m",
+      "description": "3.00×2.85m blank editable wall module",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.5,
+          -0.11,
+          0.0
+        ],
+        [
+          1.5,
+          0.11,
+          2.85
+        ]
+      ],
+      "evaluated_triangles": 188,
+      "geometry_instances": 1,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | plaster"
+      ],
+      "connection_anchors": []
+    },
+    {
+      "id": "housing_wall_window_3m",
+      "description": "3.00×2.85m independently open four-pane window wall",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.5,
+          -0.28322,
+          0.0
+        ],
+        [
+          1.5,
+          0.11,
+          2.85
+        ]
+      ],
+      "evaluated_triangles": 2820,
+      "geometry_instances": 15,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | frame",
+        "Housing | limestone",
+        "Housing | plaster",
+        "Housing | window",
+        "Housing | window_dark"
+      ],
+      "connection_anchors": []
+    },
+    {
+      "id": "housing_wall_entry_3m",
+      "description": "3.00×2.85m residential entrance opening wall",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.5,
+          -0.229,
+          0.0
+        ],
+        [
+          1.5,
+          0.11,
+          2.85
+        ]
+      ],
+      "evaluated_triangles": 2576,
+      "geometry_instances": 12,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | doorgreen",
+        "Housing | frame",
+        "Housing | limestone",
+        "Housing | metaltrim",
+        "Housing | plaster"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            0.0,
+            -0.075,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing_entry_steps",
+      "description": "0.18m rise entrance stairs and landing",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.9,
+          -0.9,
+          0.0
+        ],
+        [
+          0.9,
+          0.0,
+          0.18
+        ]
+      ],
+      "evaluated_triangles": 376,
+      "geometry_instances": 2,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | concrete",
+        "Housing | limestone"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Entrance step foot",
+          "semantic": "sidewalk connection",
+          "location_m": [
+            0.0,
+            -0.9,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Entry top passage",
+          "semantic": "building connection",
+          "location_m": [
+            0.0,
+            0.0,
+            0.18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing_entry_steps_shared",
+      "description": "Shared apartment wide step landing",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.25,
+          -1.05,
+          0.0
+        ],
+        [
+          1.25,
+          0.0,
+          0.18
+        ]
+      ],
+      "evaluated_triangles": 376,
+      "geometry_instances": 2,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | concrete",
+        "Housing | limestone"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Entrance step foot.001",
+          "semantic": "sidewalk connection",
+          "location_m": [
+            0.0,
+            -1.05,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Entry top passage.001",
+          "semantic": "building connection",
+          "location_m": [
+            0.0,
+            0.0,
+            0.18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing_entry_canopy",
+      "description": "Wall-mounted shallow weather canopy",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.85,
+          -0.85,
+          -0.365
+        ],
+        [
+          0.85,
+          0.005,
+          0.16
+        ]
+      ],
+      "evaluated_triangles": 1580,
+      "geometry_instances": 5,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | limestone",
+        "Housing | metaltrim"
+      ],
+      "connection_anchors": []
+    },
+    {
+      "id": "housing_balcony_rail_2m",
+      "description": "Real standing slab and rail, 2m width",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.0,
+          -0.98,
+          -0.14
+        ],
+        [
+          1.0,
+          0.0,
+          0.955
+        ]
+      ],
+      "evaluated_triangles": 9576,
+      "geometry_instances": 22,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | limestone",
+        "Housing | metaltrim"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Balcony walkable floor",
+          "semantic": "surface datum",
+          "location_m": [
+            0.0,
+            -0.49,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing_balcony_rail_3m",
+      "description": "Wide 3.00m standing balcony for attached homes",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.5,
+          -1.12,
+          -0.14
+        ],
+        [
+          1.5,
+          0.0,
+          0.955
+        ]
+      ],
+      "evaluated_triangles": 9576,
+      "geometry_instances": 22,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | limestone",
+        "Housing | metaltrim"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Balcony walkable floor.001",
+          "semantic": "surface datum",
+          "location_m": [
+            0.0,
+            -0.56,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing_terrace_pergola",
+      "description": "Independent wood terrace and open pergola",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.32,
+          -1.61,
+          0.01
+        ],
+        [
+          1.32,
+          0.06,
+          2.48
+        ]
+      ],
+      "evaluated_triangles": 4324,
+      "geometry_instances": 23,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | darkwood",
+        "Housing | oak"
+      ],
+      "connection_anchors": []
+    },
+    {
+      "id": "housing_yard_fence_2m",
+      "description": "Two-metre short garden boundary picket module",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.0575,
+          -0.0575,
+          0.0
+        ],
+        [
+          1.0575,
+          0.0575,
+          0.94
+        ]
+      ],
+      "evaluated_triangles": 2820,
+      "geometry_instances": 15,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | frame",
+        "Housing | oak"
+      ],
+      "connection_anchors": []
+    },
+    {
+      "id": "housing_yard_post_mailbox",
+      "description": "Unbranded painted garden mailbox",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.16,
+          -0.2165,
+          0.0
+        ],
+        [
+          0.16,
+          0.075,
+          1.05
+        ]
+      ],
+      "evaluated_triangles": 940,
+      "geometry_instances": 5,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | dark",
+        "Housing | doorblue",
+        "Housing | frame",
+        "Housing | oak"
+      ],
+      "connection_anchors": []
+    },
+    {
+      "id": "housing_exterior_utility_enclosure",
+      "description": "Purely decorative blank municipal exterior cabinet",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.32,
+          -0.183,
+          0.0
+        ],
+        [
+          0.32,
+          0.18,
+          1.32
+        ]
+      ],
+      "evaluated_triangles": 1504,
+      "geometry_instances": 8,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | concrete",
+        "Housing | frame",
+        "Housing | limestone",
+        "Housing | metaltrim",
+        "Housing | mint"
+      ],
+      "connection_anchors": []
+    },
+    {
+      "id": "housing_residential_shrub_planter",
+      "description": "Soft low garden shrub planter",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.45,
+          -0.29,
+          0.0
+        ],
+        [
+          0.45,
+          0.29,
+          0.5922
+        ]
+      ],
+      "evaluated_triangles": 3496,
+      "geometry_instances": 7,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | leafdark",
+        "Housing | leaflight",
+        "Housing | limestone",
+        "Housing | soil"
+      ],
+      "connection_anchors": []
+    },
+    {
+      "id": "housing_small_ornamental_tree",
+      "description": "Soft miniature residential garden tree, approximately 2.4m",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.765,
+          -0.78,
+          0.0
+        ],
+        [
+          0.81,
+          0.7,
+          2.3632
+        ]
+      ],
+      "evaluated_triangles": 5152,
+      "geometry_instances": 9,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | leafdark",
+        "Housing | leaflight",
+        "Housing | oak"
+      ],
+      "connection_anchors": []
+    },
+    {
+      "id": "housing_garden_paver_55cm",
+      "description": "Single modular 55cm garden paving slab",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.275,
+          -0.275,
+          0.0
+        ],
+        [
+          0.275,
+          0.275,
+          0.076
+        ]
+      ],
+      "evaluated_triangles": 188,
+      "geometry_instances": 1,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | gardenpath"
+      ],
+      "connection_anchors": []
+    },
+    {
+      "id": "housing_floor_module_3m",
+      "description": "3.00 x 3.00 x 0.18 m floor module, top surface datum z=0",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.5,
+          -1.5,
+          -0.18
+        ],
+        [
+          1.5,
+          1.5,
+          0.0
+        ]
+      ],
+      "evaluated_triangles": 188,
+      "geometry_instances": 1,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | concrete"
+      ],
+      "connection_anchors": []
+    },
+    {
+      "id": "housing_switchback_shared_stair_285cm",
+      "description": "Physical switchback staircase, 2.85m rise; actual 18 risers and intermediate landing",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.31,
+          -1.32,
+          -0.02368
+        ],
+        [
+          1.31,
+          2.51,
+          3.75887
+        ]
+      ],
+      "evaluated_triangles": 21032,
+      "geometry_instances": 54,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | concrete",
+        "Housing | metaltrim",
+        "Housing | oak"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Ground arrival",
+          "semantic": "stair lower start",
+          "location_m": [
+            -0.69,
+            -1.33,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Upper arrival",
+          "semantic": "stair upper start",
+          "location_m": [
+            0.69,
+            -1.33,
+            2.85
+          ]
+        },
+        {
+          "name": "ANCHOR | Intermediate landing",
+          "semantic": "middle stair landing",
+          "location_m": [
+            0.0,
+            2.13,
+            1.425
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing_shared_lobby_landing",
+      "description": "Neutral shared entry landing with floor datum",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.46,
+          -1.175,
+          -0.14
+        ],
+        [
+          1.46,
+          1.175,
+          0.014
+        ]
+      ],
+      "evaluated_triangles": 752,
+      "geometry_instances": 4,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | gardenpath",
+        "Housing | limestone"
+      ],
+      "connection_anchors": []
+    },
+    {
+      "id": "housing_roof_detached_gable",
+      "description": "Separate detached-house pitched roof, 7.24×6.70m outer footprint",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -3.76,
+          -3.3875,
+          -0.076
+        ],
+        [
+          3.76,
+          3.3875,
+          1.685
+        ]
+      ],
+      "evaluated_triangles": 7144,
+      "geometry_instances": 38,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | bricklight",
+        "Housing | metaltrim",
+        "Housing | roofclay",
+        "Housing | terracotta"
+      ],
+      "connection_anchors": []
+    },
+    {
+      "id": "housing_roof_rowhome_gable",
+      "description": "Separate attached-home pitched roof, 6.80×6.45m",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -3.54,
+          -3.2625,
+          -0.076
+        ],
+        [
+          3.54,
+          3.2625,
+          1.725
+        ]
+      ],
+      "evaluated_triangles": 7144,
+      "geometry_instances": 38,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | metaltrim",
+        "Housing | roofblue",
+        "Housing | roofdark"
+      ],
+      "connection_anchors": []
+    },
+    {
+      "id": "housing_roof_apartment_flat",
+      "description": "Detachable 14.35×6.80m roof slab and parapet, neutral blank utility shapes",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -7.205,
+          -3.43,
+          0.0
+        ],
+        [
+          7.205,
+          3.43,
+          1.1
+        ]
+      ],
+      "evaluated_triangles": 2820,
+      "geometry_instances": 15,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | concrete",
+        "Housing | limestone",
+        "Housing | metaltrim",
+        "Housing | plaster",
+        "Housing | plaster_mint",
+        "Housing | roofdark"
+      ],
+      "connection_anchors": []
+    },
+    {
+      "id": "housing_detached_house_open_shell",
+      "description": "6.80×6.20m single-story house shell, separate roof, actual door gap",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -3.58322,
+          -4.02,
+          0.0
+        ],
+        [
+          3.58322,
+          3.28322,
+          4.485
+        ]
+      ],
+      "evaluated_triangles": 24868,
+      "geometry_instances": 129,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | concrete",
+        "Housing | doorgreen",
+        "Housing | frame",
+        "Housing | limestone",
+        "Housing | metaltrim",
+        "Housing | plaster",
+        "Housing | plaster_mint",
+        "Housing | window",
+        "Housing | window_dark"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -1.93,
+            -3.075,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Entrance step foot",
+          "semantic": "sidewalk connection",
+          "location_m": [
+            -1.93,
+            -4.02,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Entry top passage",
+          "semantic": "building connection",
+          "location_m": [
+            -1.93,
+            -3.12,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Detached entrance threshold",
+          "semantic": "interior entrance",
+          "location_m": [
+            -1.93,
+            -3.0,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Detached inside vestibule",
+          "semantic": "interior room link",
+          "location_m": [
+            -1.93,
+            -2.35,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Detached interior center",
+          "semantic": "neutral room center",
+          "location_m": [
+            0.9,
+            -0.2,
+            0.18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing_joined_rowhomes_open_shell",
+      "description": "Two 6.85×5.90m contiguous neutral houses; detached roofs and reserved stair openings",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -7.03322,
+          -4.095,
+          0.0
+        ],
+        [
+          7.03322,
+          3.13322,
+          7.375
+        ]
+      ],
+      "evaluated_triangles": 92352,
+      "geometry_instances": 420,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | concrete",
+        "Housing | doorblue",
+        "Housing | doorrose",
+        "Housing | frame",
+        "Housing | limestone",
+        "Housing | metaltrim",
+        "Housing | plaster",
+        "Housing | plaster_rose",
+        "Housing | steel",
+        "Housing | window",
+        "Housing | window_dark"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Doorway floor center.002",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -5.245,
+            -2.925,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -2.325,
+            -2.925,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor.001",
+          "semantic": "surface datum",
+          "location_m": [
+            -2.325,
+            -3.535,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Entrance step foot",
+          "semantic": "sidewalk connection",
+          "location_m": [
+            -5.245,
+            -3.875,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Entry top passage",
+          "semantic": "building connection",
+          "location_m": [
+            -5.245,
+            -2.975,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Row -1 entrance threshold",
+          "semantic": "house entrance",
+          "location_m": [
+            -5.245,
+            -2.85,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Row -1 vestibule",
+          "semantic": "interior room link",
+          "location_m": [
+            -5.245,
+            -2.15,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Row -1 upper level",
+          "semantic": "upper floor link",
+          "location_m": [
+            -3.425,
+            -1.2,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Row -1 balcony threshold",
+          "semantic": "upper balcony entrance",
+          "location_m": [
+            -2.325,
+            -2.85,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Row -1 reserved stair opening",
+          "semantic": "reserved stair connection",
+          "location_m": [
+            -1.395,
+            1.6,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.001",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            1.605,
+            -2.925,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            4.525,
+            -2.925,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor.001",
+          "semantic": "surface datum",
+          "location_m": [
+            4.525,
+            -3.535,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Entrance step foot",
+          "semantic": "sidewalk connection",
+          "location_m": [
+            1.605,
+            -3.875,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Entry top passage",
+          "semantic": "building connection",
+          "location_m": [
+            1.605,
+            -2.975,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Row 1 entrance threshold",
+          "semantic": "house entrance",
+          "location_m": [
+            1.605,
+            -2.85,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Row 1 vestibule",
+          "semantic": "interior room link",
+          "location_m": [
+            1.605,
+            -2.15,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Row 1 upper level",
+          "semantic": "upper floor link",
+          "location_m": [
+            3.425,
+            -1.2,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Row 1 balcony threshold",
+          "semantic": "upper balcony entrance",
+          "location_m": [
+            4.525,
+            -2.85,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Row 1 reserved stair opening",
+          "semantic": "reserved stair connection",
+          "location_m": [
+            5.455,
+            1.6,
+            3.03
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing_apartment_3storey_open_shell",
+      "description": "14.05×6.50m 3-storey building, 3 shared lobby levels, two 18-riser switchback stairs",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -7.20822,
+          -4.325,
+          0.0
+        ],
+        [
+          7.20822,
+          3.43322,
+          8.7315
+        ]
+      ],
+      "evaluated_triangles": 217916,
+      "geometry_instances": 897,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | brick",
+        "Housing | concrete",
+        "Housing | doorblue",
+        "Housing | doorgreen",
+        "Housing | frame",
+        "Housing | limestone",
+        "Housing | metaltrim",
+        "Housing | oak",
+        "Housing | plaster",
+        "Housing | plaster_mint",
+        "Housing | steel",
+        "Housing | window",
+        "Housing | window_dark"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            0.0,
+            -3.225,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -1.535,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            1.535,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Entrance step foot.001",
+          "semantic": "sidewalk connection",
+          "location_m": [
+            0.0,
+            -4.325,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Entry top passage.001",
+          "semantic": "building connection",
+          "location_m": [
+            0.0,
+            -3.275,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 1 hallway",
+          "semantic": "shared hallway center",
+          "location_m": [
+            0.0,
+            -2.22,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 1 entrance -1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            -1.46,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 1 neutral room -1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            -4.2,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 1 entrance 1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            1.46,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 1 neutral room 1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            4.2,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Ground arrival",
+          "semantic": "stair lower start",
+          "location_m": [
+            -0.69,
+            -1.33,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Upper arrival",
+          "semantic": "stair upper start",
+          "location_m": [
+            0.69,
+            -1.33,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Intermediate landing",
+          "semantic": "middle stair landing",
+          "location_m": [
+            0.0,
+            2.13,
+            1.605
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -2.95,
+            -3.225,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            2.95,
+            -3.225,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -1.535,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            1.535,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor",
+          "semantic": "surface datum",
+          "location_m": [
+            -2.95,
+            -3.765,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment floor 2 balcony -2.95",
+          "semantic": "balcony threshold",
+          "location_m": [
+            -2.95,
+            -3.15,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor",
+          "semantic": "surface datum",
+          "location_m": [
+            2.95,
+            -3.765,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment floor 2 balcony 2.95",
+          "semantic": "balcony threshold",
+          "location_m": [
+            2.95,
+            -3.15,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 2 hallway",
+          "semantic": "shared hallway center",
+          "location_m": [
+            0.0,
+            -2.22,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 2 entrance -1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            -1.46,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 2 neutral room -1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            -4.2,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 2 entrance 1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            1.46,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 2 neutral room 1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            4.2,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Ground arrival",
+          "semantic": "stair lower start",
+          "location_m": [
+            -0.69,
+            -1.33,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Upper arrival",
+          "semantic": "stair upper start",
+          "location_m": [
+            0.69,
+            -1.33,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Intermediate landing",
+          "semantic": "middle stair landing",
+          "location_m": [
+            0.0,
+            2.13,
+            4.455
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -2.95,
+            -3.225,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            2.95,
+            -3.225,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -1.535,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            1.535,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor",
+          "semantic": "surface datum",
+          "location_m": [
+            -2.95,
+            -3.765,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment floor 3 balcony -2.95",
+          "semantic": "balcony threshold",
+          "location_m": [
+            -2.95,
+            -3.15,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor",
+          "semantic": "surface datum",
+          "location_m": [
+            2.95,
+            -3.765,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment floor 3 balcony 2.95",
+          "semantic": "balcony threshold",
+          "location_m": [
+            2.95,
+            -3.15,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 3 hallway",
+          "semantic": "shared hallway center",
+          "location_m": [
+            0.0,
+            -2.22,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 3 entrance -1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            -1.46,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 3 neutral room -1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            -4.2,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 3 entrance 1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            1.46,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 3 neutral room 1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            4.2,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment shared threshold",
+          "semantic": "shared building entry",
+          "location_m": [
+            0.0,
+            -3.15,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment public sidewalk approach",
+          "semantic": "public pedestrian route",
+          "location_m": [
+            0.0,
+            -4.65,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing_plot_10x10",
+      "description": "Exactly 10×10m detached land module, top datum zero",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -5.0,
+          -5.0,
+          -0.24
+        ],
+        [
+          5.0,
+          5.0,
+          0.024
+        ]
+      ],
+      "evaluated_triangles": 2256,
+      "geometry_instances": 12,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | concrete",
+        "Housing | gardenpath",
+        "Housing | yardgrass"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Grid lot center",
+          "semantic": "10m grid plot origin",
+          "location_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | South sidewalk connection",
+          "semantic": "south lot edge",
+          "location_m": [
+            0.0,
+            -5.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing_plot_20x10",
+      "description": "Exactly 20×10m wide apartment/row-home land module",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -10.0,
+          -5.0,
+          -0.24
+        ],
+        [
+          10.0,
+          5.0,
+          0.024
+        ]
+      ],
+      "evaluated_triangles": 4136,
+      "geometry_instances": 22,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | concrete",
+        "Housing | gardenpath",
+        "Housing | yardgrass"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Grid lot center.001",
+          "semantic": "10m grid plot origin",
+          "location_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | South sidewalk connection.001",
+          "semantic": "south lot edge",
+          "location_m": [
+            0.0,
+            -5.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing_detached_10x10_yard",
+      "description": "10m square yard, two trees, short fence, clear gate and rear pergola",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -5.0,
+          -5.0,
+          -0.24
+        ],
+        [
+          5.0,
+          5.0,
+          2.52862
+        ]
+      ],
+      "evaluated_triangles": 38352,
+      "geometry_instances": 144,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | concrete",
+        "Housing | dark",
+        "Housing | darkwood",
+        "Housing | doorblue",
+        "Housing | frame",
+        "Housing | gardenpath",
+        "Housing | leafdark",
+        "Housing | leaflight",
+        "Housing | limestone",
+        "Housing | metaltrim",
+        "Housing | mint",
+        "Housing | oak",
+        "Housing | soil",
+        "Housing | yardgrass"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Grid lot center",
+          "semantic": "10m grid plot origin",
+          "location_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | South sidewalk connection",
+          "semantic": "south lot edge",
+          "location_m": [
+            0.0,
+            -5.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing_rowhomes_20x10_yard",
+      "description": "20x10m attached home yard and separate walk-up entries",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -10.0,
+          -5.0,
+          -0.24
+        ],
+        [
+          10.0,
+          5.0,
+          2.41046
+        ]
+      ],
+      "evaluated_triangles": 48880,
+      "geometry_instances": 200,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | concrete",
+        "Housing | dark",
+        "Housing | doorblue",
+        "Housing | frame",
+        "Housing | gardenpath",
+        "Housing | leafdark",
+        "Housing | leaflight",
+        "Housing | limestone",
+        "Housing | metaltrim",
+        "Housing | mint",
+        "Housing | oak",
+        "Housing | soil",
+        "Housing | yardgrass"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Grid lot center.001",
+          "semantic": "10m grid plot origin",
+          "location_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | South sidewalk connection.001",
+          "semantic": "south lot edge",
+          "location_m": [
+            0.0,
+            -5.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing_apartment_20x10_yard",
+      "description": "20x10m small apartment walk-up landscaped frontage",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -10.0,
+          -5.0,
+          -0.24
+        ],
+        [
+          10.0,
+          5.0,
+          2.97763
+        ]
+      ],
+      "evaluated_triangles": 39928,
+      "geometry_instances": 106,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | concrete",
+        "Housing | dark",
+        "Housing | doorblue",
+        "Housing | frame",
+        "Housing | gardenpath",
+        "Housing | leafdark",
+        "Housing | leaflight",
+        "Housing | limestone",
+        "Housing | metaltrim",
+        "Housing | mint",
+        "Housing | oak",
+        "Housing | soil",
+        "Housing | yardgrass"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Grid lot center.001",
+          "semantic": "10m grid plot origin",
+          "location_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | South sidewalk connection.001",
+          "semantic": "south lot edge",
+          "location_m": [
+            0.0,
+            -5.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing_plot_detached_complete",
+      "description": "Complete detached house on 10m planning plot, separately editable roof",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -5.0,
+          -5.0,
+          -0.24
+        ],
+        [
+          5.0,
+          5.0,
+          4.82
+        ]
+      ],
+      "evaluated_triangles": 70740,
+      "geometry_instances": 313,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | brick",
+        "Housing | bricklight",
+        "Housing | concrete",
+        "Housing | dark",
+        "Housing | darkwood",
+        "Housing | doorblue",
+        "Housing | doorgreen",
+        "Housing | frame",
+        "Housing | gardenpath",
+        "Housing | leafdark",
+        "Housing | leaflight",
+        "Housing | limestone",
+        "Housing | metaltrim",
+        "Housing | mint",
+        "Housing | oak",
+        "Housing | plaster",
+        "Housing | plaster_mint",
+        "Housing | roofclay",
+        "Housing | soil",
+        "Housing | terracotta",
+        "Housing | window",
+        "Housing | window_dark",
+        "Housing | yardgrass"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -1.93,
+            -3.075,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Entrance step foot",
+          "semantic": "sidewalk connection",
+          "location_m": [
+            -1.93,
+            -4.02,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Entry top passage",
+          "semantic": "building connection",
+          "location_m": [
+            -1.93,
+            -3.12,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Detached entrance threshold",
+          "semantic": "interior entrance",
+          "location_m": [
+            -1.93,
+            -3.0,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Detached inside vestibule",
+          "semantic": "interior room link",
+          "location_m": [
+            -1.93,
+            -2.35,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Detached interior center",
+          "semantic": "neutral room center",
+          "location_m": [
+            0.9,
+            -0.2,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Grid lot center",
+          "semantic": "10m grid plot origin",
+          "location_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | South sidewalk connection",
+          "semantic": "south lot edge",
+          "location_m": [
+            0.0,
+            -5.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing_plot_joined_rowhomes_complete",
+      "description": "Complete pair of joined rowhomes on 20×10m planning plot",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -10.0,
+          -5.0,
+          -0.24
+        ],
+        [
+          10.0,
+          5.0,
+          7.605
+        ]
+      ],
+      "evaluated_triangles": 155708,
+      "geometry_instances": 697,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | concrete",
+        "Housing | dark",
+        "Housing | doorblue",
+        "Housing | doorrose",
+        "Housing | frame",
+        "Housing | gardenpath",
+        "Housing | leafdark",
+        "Housing | leaflight",
+        "Housing | limestone",
+        "Housing | metaltrim",
+        "Housing | mint",
+        "Housing | oak",
+        "Housing | plaster",
+        "Housing | plaster_rose",
+        "Housing | roofblue",
+        "Housing | roofdark",
+        "Housing | soil",
+        "Housing | steel",
+        "Housing | window",
+        "Housing | window_dark",
+        "Housing | yardgrass"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Doorway floor center.002",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -5.245,
+            -2.925,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -2.325,
+            -2.925,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor.001",
+          "semantic": "surface datum",
+          "location_m": [
+            -2.325,
+            -3.535,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Entrance step foot",
+          "semantic": "sidewalk connection",
+          "location_m": [
+            -5.245,
+            -3.875,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Entry top passage",
+          "semantic": "building connection",
+          "location_m": [
+            -5.245,
+            -2.975,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Row -1 entrance threshold",
+          "semantic": "house entrance",
+          "location_m": [
+            -5.245,
+            -2.85,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Row -1 vestibule",
+          "semantic": "interior room link",
+          "location_m": [
+            -5.245,
+            -2.15,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Row -1 upper level",
+          "semantic": "upper floor link",
+          "location_m": [
+            -3.425,
+            -1.2,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Row -1 balcony threshold",
+          "semantic": "upper balcony entrance",
+          "location_m": [
+            -2.325,
+            -2.85,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Row -1 reserved stair opening",
+          "semantic": "reserved stair connection",
+          "location_m": [
+            -1.395,
+            1.6,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.001",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            1.605,
+            -2.925,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            4.525,
+            -2.925,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor.001",
+          "semantic": "surface datum",
+          "location_m": [
+            4.525,
+            -3.535,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Entrance step foot",
+          "semantic": "sidewalk connection",
+          "location_m": [
+            1.605,
+            -3.875,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Entry top passage",
+          "semantic": "building connection",
+          "location_m": [
+            1.605,
+            -2.975,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Row 1 entrance threshold",
+          "semantic": "house entrance",
+          "location_m": [
+            1.605,
+            -2.85,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Row 1 vestibule",
+          "semantic": "interior room link",
+          "location_m": [
+            1.605,
+            -2.15,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Row 1 upper level",
+          "semantic": "upper floor link",
+          "location_m": [
+            3.425,
+            -1.2,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Row 1 balcony threshold",
+          "semantic": "upper balcony entrance",
+          "location_m": [
+            4.525,
+            -2.85,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Row 1 reserved stair opening",
+          "semantic": "reserved stair connection",
+          "location_m": [
+            5.455,
+            1.6,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Grid lot center.001",
+          "semantic": "10m grid plot origin",
+          "location_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | South sidewalk connection.001",
+          "semantic": "south lot edge",
+          "location_m": [
+            0.0,
+            -5.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing_plot_apartment_complete",
+      "description": "Complete modest three-storey apartments on 20×10m plot",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -10.0,
+          -5.0,
+          -0.24
+        ],
+        [
+          10.0,
+          5.0,
+          9.71
+        ]
+      ],
+      "evaluated_triangles": 260664,
+      "geometry_instances": 1018,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | brick",
+        "Housing | concrete",
+        "Housing | dark",
+        "Housing | doorblue",
+        "Housing | doorgreen",
+        "Housing | frame",
+        "Housing | gardenpath",
+        "Housing | leafdark",
+        "Housing | leaflight",
+        "Housing | limestone",
+        "Housing | metaltrim",
+        "Housing | mint",
+        "Housing | oak",
+        "Housing | plaster",
+        "Housing | plaster_mint",
+        "Housing | roofdark",
+        "Housing | soil",
+        "Housing | steel",
+        "Housing | window",
+        "Housing | window_dark",
+        "Housing | yardgrass"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            0.0,
+            -3.225,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -1.535,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            1.535,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Entrance step foot.001",
+          "semantic": "sidewalk connection",
+          "location_m": [
+            0.0,
+            -4.325,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Entry top passage.001",
+          "semantic": "building connection",
+          "location_m": [
+            0.0,
+            -3.275,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 1 hallway",
+          "semantic": "shared hallway center",
+          "location_m": [
+            0.0,
+            -2.22,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 1 entrance -1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            -1.46,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 1 neutral room -1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            -4.2,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 1 entrance 1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            1.46,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 1 neutral room 1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            4.2,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Ground arrival",
+          "semantic": "stair lower start",
+          "location_m": [
+            -0.69,
+            -1.33,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Upper arrival",
+          "semantic": "stair upper start",
+          "location_m": [
+            0.69,
+            -1.33,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Intermediate landing",
+          "semantic": "middle stair landing",
+          "location_m": [
+            0.0,
+            2.13,
+            1.605
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -2.95,
+            -3.225,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            2.95,
+            -3.225,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -1.535,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            1.535,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor",
+          "semantic": "surface datum",
+          "location_m": [
+            -2.95,
+            -3.765,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment floor 2 balcony -2.95",
+          "semantic": "balcony threshold",
+          "location_m": [
+            -2.95,
+            -3.15,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor",
+          "semantic": "surface datum",
+          "location_m": [
+            2.95,
+            -3.765,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment floor 2 balcony 2.95",
+          "semantic": "balcony threshold",
+          "location_m": [
+            2.95,
+            -3.15,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 2 hallway",
+          "semantic": "shared hallway center",
+          "location_m": [
+            0.0,
+            -2.22,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 2 entrance -1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            -1.46,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 2 neutral room -1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            -4.2,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 2 entrance 1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            1.46,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 2 neutral room 1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            4.2,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Ground arrival",
+          "semantic": "stair lower start",
+          "location_m": [
+            -0.69,
+            -1.33,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Upper arrival",
+          "semantic": "stair upper start",
+          "location_m": [
+            0.69,
+            -1.33,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Intermediate landing",
+          "semantic": "middle stair landing",
+          "location_m": [
+            0.0,
+            2.13,
+            4.455
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -2.95,
+            -3.225,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            2.95,
+            -3.225,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -1.535,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            1.535,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor",
+          "semantic": "surface datum",
+          "location_m": [
+            -2.95,
+            -3.765,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment floor 3 balcony -2.95",
+          "semantic": "balcony threshold",
+          "location_m": [
+            -2.95,
+            -3.15,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor",
+          "semantic": "surface datum",
+          "location_m": [
+            2.95,
+            -3.765,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment floor 3 balcony 2.95",
+          "semantic": "balcony threshold",
+          "location_m": [
+            2.95,
+            -3.15,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 3 hallway",
+          "semantic": "shared hallway center",
+          "location_m": [
+            0.0,
+            -2.22,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 3 entrance -1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            -1.46,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 3 neutral room -1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            -4.2,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 3 entrance 1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            1.46,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 3 neutral room 1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            4.2,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment shared threshold",
+          "semantic": "shared building entry",
+          "location_m": [
+            0.0,
+            -3.15,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment public sidewalk approach",
+          "semantic": "public pedestrian route",
+          "location_m": [
+            0.0,
+            -4.65,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Grid lot center.001",
+          "semantic": "10m grid plot origin",
+          "location_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | South sidewalk connection.001",
+          "semantic": "south lot edge",
+          "location_m": [
+            0.0,
+            -5.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  ],
+  "showcases": [
+    {
+      "id": "Showcase | detached garden house",
+      "bounds_m": [
+        [
+          -5.0,
+          -5.0,
+          -0.24
+        ],
+        [
+          5.0,
+          5.0,
+          4.82
+        ]
+      ],
+      "evaluated_triangles": 70740,
+      "geometry_instances": 313,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | brick",
+        "Housing | bricklight",
+        "Housing | concrete",
+        "Housing | dark",
+        "Housing | darkwood",
+        "Housing | doorblue",
+        "Housing | doorgreen",
+        "Housing | frame",
+        "Housing | gardenpath",
+        "Housing | leafdark",
+        "Housing | leaflight",
+        "Housing | limestone",
+        "Housing | metaltrim",
+        "Housing | mint",
+        "Housing | oak",
+        "Housing | plaster",
+        "Housing | plaster_mint",
+        "Housing | roofclay",
+        "Housing | soil",
+        "Housing | terracotta",
+        "Housing | window",
+        "Housing | window_dark",
+        "Housing | yardgrass"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -1.93,
+            -3.075,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Entrance step foot",
+          "semantic": "sidewalk connection",
+          "location_m": [
+            -1.93,
+            -4.02,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Entry top passage",
+          "semantic": "building connection",
+          "location_m": [
+            -1.93,
+            -3.12,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Detached entrance threshold",
+          "semantic": "interior entrance",
+          "location_m": [
+            -1.93,
+            -3.0,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Detached inside vestibule",
+          "semantic": "interior room link",
+          "location_m": [
+            -1.93,
+            -2.35,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Detached interior center",
+          "semantic": "neutral room center",
+          "location_m": [
+            0.9,
+            -0.2,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Grid lot center",
+          "semantic": "10m grid plot origin",
+          "location_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | South sidewalk connection",
+          "semantic": "south lot edge",
+          "location_m": [
+            0.0,
+            -5.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Showcase | two joined rowhomes",
+      "bounds_m": [
+        [
+          -10.0,
+          -5.0,
+          -0.24
+        ],
+        [
+          10.0,
+          5.0,
+          7.605
+        ]
+      ],
+      "evaluated_triangles": 155708,
+      "geometry_instances": 697,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | concrete",
+        "Housing | dark",
+        "Housing | doorblue",
+        "Housing | doorrose",
+        "Housing | frame",
+        "Housing | gardenpath",
+        "Housing | leafdark",
+        "Housing | leaflight",
+        "Housing | limestone",
+        "Housing | metaltrim",
+        "Housing | mint",
+        "Housing | oak",
+        "Housing | plaster",
+        "Housing | plaster_rose",
+        "Housing | roofblue",
+        "Housing | roofdark",
+        "Housing | soil",
+        "Housing | steel",
+        "Housing | window",
+        "Housing | window_dark",
+        "Housing | yardgrass"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Doorway floor center.002",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -5.245,
+            -2.925,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -2.325,
+            -2.925,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor.001",
+          "semantic": "surface datum",
+          "location_m": [
+            -2.325,
+            -3.535,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Entrance step foot",
+          "semantic": "sidewalk connection",
+          "location_m": [
+            -5.245,
+            -3.875,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Entry top passage",
+          "semantic": "building connection",
+          "location_m": [
+            -5.245,
+            -2.975,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Row -1 entrance threshold",
+          "semantic": "house entrance",
+          "location_m": [
+            -5.245,
+            -2.85,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Row -1 vestibule",
+          "semantic": "interior room link",
+          "location_m": [
+            -5.245,
+            -2.15,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Row -1 upper level",
+          "semantic": "upper floor link",
+          "location_m": [
+            -3.425,
+            -1.2,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Row -1 balcony threshold",
+          "semantic": "upper balcony entrance",
+          "location_m": [
+            -2.325,
+            -2.85,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Row -1 reserved stair opening",
+          "semantic": "reserved stair connection",
+          "location_m": [
+            -1.395,
+            1.6,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.001",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            1.605,
+            -2.925,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            4.525,
+            -2.925,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor.001",
+          "semantic": "surface datum",
+          "location_m": [
+            4.525,
+            -3.535,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Entrance step foot",
+          "semantic": "sidewalk connection",
+          "location_m": [
+            1.605,
+            -3.875,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Entry top passage",
+          "semantic": "building connection",
+          "location_m": [
+            1.605,
+            -2.975,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Row 1 entrance threshold",
+          "semantic": "house entrance",
+          "location_m": [
+            1.605,
+            -2.85,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Row 1 vestibule",
+          "semantic": "interior room link",
+          "location_m": [
+            1.605,
+            -2.15,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Row 1 upper level",
+          "semantic": "upper floor link",
+          "location_m": [
+            3.425,
+            -1.2,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Row 1 balcony threshold",
+          "semantic": "upper balcony entrance",
+          "location_m": [
+            4.525,
+            -2.85,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Row 1 reserved stair opening",
+          "semantic": "reserved stair connection",
+          "location_m": [
+            5.455,
+            1.6,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Grid lot center.001",
+          "semantic": "10m grid plot origin",
+          "location_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | South sidewalk connection.001",
+          "semantic": "south lot edge",
+          "location_m": [
+            0.0,
+            -5.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Showcase | small apartment block",
+      "bounds_m": [
+        [
+          -10.0,
+          -5.0,
+          -0.24
+        ],
+        [
+          10.0,
+          5.0,
+          9.71
+        ]
+      ],
+      "evaluated_triangles": 260664,
+      "geometry_instances": 1018,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | brick",
+        "Housing | concrete",
+        "Housing | dark",
+        "Housing | doorblue",
+        "Housing | doorgreen",
+        "Housing | frame",
+        "Housing | gardenpath",
+        "Housing | leafdark",
+        "Housing | leaflight",
+        "Housing | limestone",
+        "Housing | metaltrim",
+        "Housing | mint",
+        "Housing | oak",
+        "Housing | plaster",
+        "Housing | plaster_mint",
+        "Housing | roofdark",
+        "Housing | soil",
+        "Housing | steel",
+        "Housing | window",
+        "Housing | window_dark",
+        "Housing | yardgrass"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            0.0,
+            -3.225,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -1.535,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            1.535,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Entrance step foot.001",
+          "semantic": "sidewalk connection",
+          "location_m": [
+            0.0,
+            -4.325,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Entry top passage.001",
+          "semantic": "building connection",
+          "location_m": [
+            0.0,
+            -3.275,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 1 hallway",
+          "semantic": "shared hallway center",
+          "location_m": [
+            0.0,
+            -2.22,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 1 entrance -1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            -1.46,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 1 neutral room -1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            -4.2,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 1 entrance 1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            1.46,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 1 neutral room 1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            4.2,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Ground arrival",
+          "semantic": "stair lower start",
+          "location_m": [
+            -0.69,
+            -1.33,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Upper arrival",
+          "semantic": "stair upper start",
+          "location_m": [
+            0.69,
+            -1.33,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Intermediate landing",
+          "semantic": "middle stair landing",
+          "location_m": [
+            0.0,
+            2.13,
+            1.605
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -2.95,
+            -3.225,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            2.95,
+            -3.225,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -1.535,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            1.535,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor",
+          "semantic": "surface datum",
+          "location_m": [
+            -2.95,
+            -3.765,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment floor 2 balcony -2.95",
+          "semantic": "balcony threshold",
+          "location_m": [
+            -2.95,
+            -3.15,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor",
+          "semantic": "surface datum",
+          "location_m": [
+            2.95,
+            -3.765,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment floor 2 balcony 2.95",
+          "semantic": "balcony threshold",
+          "location_m": [
+            2.95,
+            -3.15,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 2 hallway",
+          "semantic": "shared hallway center",
+          "location_m": [
+            0.0,
+            -2.22,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 2 entrance -1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            -1.46,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 2 neutral room -1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            -4.2,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 2 entrance 1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            1.46,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 2 neutral room 1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            4.2,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Ground arrival",
+          "semantic": "stair lower start",
+          "location_m": [
+            -0.69,
+            -1.33,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Upper arrival",
+          "semantic": "stair upper start",
+          "location_m": [
+            0.69,
+            -1.33,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Intermediate landing",
+          "semantic": "middle stair landing",
+          "location_m": [
+            0.0,
+            2.13,
+            4.455
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -2.95,
+            -3.225,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            2.95,
+            -3.225,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -1.535,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            1.535,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor",
+          "semantic": "surface datum",
+          "location_m": [
+            -2.95,
+            -3.765,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment floor 3 balcony -2.95",
+          "semantic": "balcony threshold",
+          "location_m": [
+            -2.95,
+            -3.15,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor",
+          "semantic": "surface datum",
+          "location_m": [
+            2.95,
+            -3.765,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment floor 3 balcony 2.95",
+          "semantic": "balcony threshold",
+          "location_m": [
+            2.95,
+            -3.15,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 3 hallway",
+          "semantic": "shared hallway center",
+          "location_m": [
+            0.0,
+            -2.22,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 3 entrance -1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            -1.46,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 3 neutral room -1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            -4.2,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 3 entrance 1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            1.46,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 3 neutral room 1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            4.2,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment shared threshold",
+          "semantic": "shared building entry",
+          "location_m": [
+            0.0,
+            -3.15,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment public sidewalk approach",
+          "semantic": "public pedestrian route",
+          "location_m": [
+            0.0,
+            -4.65,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Grid lot center.001",
+          "semantic": "10m grid plot origin",
+          "location_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | South sidewalk connection.001",
+          "semantic": "south lot edge",
+          "location_m": [
+            0.0,
+            -5.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Showcase | housing roof-off shells",
+      "bounds_m": [
+        [
+          -7.20822,
+          -4.325,
+          0.0
+        ],
+        [
+          7.20822,
+          3.43322,
+          8.7315
+        ]
+      ],
+      "evaluated_triangles": 217916,
+      "geometry_instances": 897,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | brick",
+        "Housing | concrete",
+        "Housing | doorblue",
+        "Housing | doorgreen",
+        "Housing | frame",
+        "Housing | limestone",
+        "Housing | metaltrim",
+        "Housing | oak",
+        "Housing | plaster",
+        "Housing | plaster_mint",
+        "Housing | steel",
+        "Housing | window",
+        "Housing | window_dark"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            0.0,
+            -3.225,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -1.535,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            1.535,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Entrance step foot.001",
+          "semantic": "sidewalk connection",
+          "location_m": [
+            0.0,
+            -4.325,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Entry top passage.001",
+          "semantic": "building connection",
+          "location_m": [
+            0.0,
+            -3.275,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 1 hallway",
+          "semantic": "shared hallway center",
+          "location_m": [
+            0.0,
+            -2.22,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 1 entrance -1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            -1.46,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 1 neutral room -1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            -4.2,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 1 entrance 1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            1.46,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 1 neutral room 1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            4.2,
+            -1.98,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Ground arrival",
+          "semantic": "stair lower start",
+          "location_m": [
+            -0.69,
+            -1.33,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Upper arrival",
+          "semantic": "stair upper start",
+          "location_m": [
+            0.69,
+            -1.33,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Intermediate landing",
+          "semantic": "middle stair landing",
+          "location_m": [
+            0.0,
+            2.13,
+            1.605
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -2.95,
+            -3.225,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            2.95,
+            -3.225,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -1.535,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            1.535,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor",
+          "semantic": "surface datum",
+          "location_m": [
+            -2.95,
+            -3.765,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment floor 2 balcony -2.95",
+          "semantic": "balcony threshold",
+          "location_m": [
+            -2.95,
+            -3.15,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor",
+          "semantic": "surface datum",
+          "location_m": [
+            2.95,
+            -3.765,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment floor 2 balcony 2.95",
+          "semantic": "balcony threshold",
+          "location_m": [
+            2.95,
+            -3.15,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 2 hallway",
+          "semantic": "shared hallway center",
+          "location_m": [
+            0.0,
+            -2.22,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 2 entrance -1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            -1.46,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 2 neutral room -1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            -4.2,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 2 entrance 1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            1.46,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 2 neutral room 1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            4.2,
+            -1.98,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Ground arrival",
+          "semantic": "stair lower start",
+          "location_m": [
+            -0.69,
+            -1.33,
+            3.03
+          ]
+        },
+        {
+          "name": "ANCHOR | Upper arrival",
+          "semantic": "stair upper start",
+          "location_m": [
+            0.69,
+            -1.33,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Intermediate landing",
+          "semantic": "middle stair landing",
+          "location_m": [
+            0.0,
+            2.13,
+            4.455
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -2.95,
+            -3.225,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            2.95,
+            -3.225,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            -1.535,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            1.535,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor",
+          "semantic": "surface datum",
+          "location_m": [
+            -2.95,
+            -3.765,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment floor 3 balcony -2.95",
+          "semantic": "balcony threshold",
+          "location_m": [
+            -2.95,
+            -3.15,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor",
+          "semantic": "surface datum",
+          "location_m": [
+            2.95,
+            -3.765,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment floor 3 balcony 2.95",
+          "semantic": "balcony threshold",
+          "location_m": [
+            2.95,
+            -3.15,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 3 hallway",
+          "semantic": "shared hallway center",
+          "location_m": [
+            0.0,
+            -2.22,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 3 entrance -1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            -1.46,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 3 neutral room -1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            -4.2,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 3 entrance 1",
+          "semantic": "independent dwelling entrance",
+          "location_m": [
+            1.46,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment level 3 neutral room 1",
+          "semantic": "unit interior connection",
+          "location_m": [
+            4.2,
+            -1.98,
+            5.88
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment shared threshold",
+          "semantic": "shared building entry",
+          "location_m": [
+            0.0,
+            -3.15,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Apartment public sidewalk approach",
+          "semantic": "public pedestrian route",
+          "location_m": [
+            0.0,
+            -4.65,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Showcase | modular housing components",
+      "bounds_m": [
+        [
+          -6.65,
+          -3.59,
+          -0.18
+        ],
+        [
+          6.65,
+          3.59,
+          3.75887
+        ]
+      ],
+      "evaluated_triangles": 66976,
+      "geometry_instances": 202,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Housing | concrete",
+        "Housing | dark",
+        "Housing | doorblue",
+        "Housing | doorgreen",
+        "Housing | frame",
+        "Housing | leafdark",
+        "Housing | leaflight",
+        "Housing | limestone",
+        "Housing | metaltrim",
+        "Housing | mint",
+        "Housing | oak",
+        "Housing | plaster",
+        "Housing | soil",
+        "Housing | steel",
+        "Housing | window",
+        "Housing | window_dark"
+      ],
+      "connection_anchors": [
+        {
+          "name": "ANCHOR | Doorway floor center",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            1.6,
+            1.925,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Ground arrival",
+          "semantic": "stair lower start",
+          "location_m": [
+            3.81,
+            -0.33,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Upper arrival",
+          "semantic": "stair upper start",
+          "location_m": [
+            5.19,
+            -0.33,
+            2.85
+          ]
+        },
+        {
+          "name": "ANCHOR | Intermediate landing",
+          "semantic": "middle stair landing",
+          "location_m": [
+            4.5,
+            3.13,
+            1.425
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor",
+          "semantic": "surface datum",
+          "location_m": [
+            -4.95,
+            -0.06,
+            0.2
+          ]
+        },
+        {
+          "name": "ANCHOR | Balcony walkable floor.001",
+          "semantic": "surface datum",
+          "location_m": [
+            -1.74,
+            -0.13,
+            0.2
+          ]
+        },
+        {
+          "name": "ANCHOR | Entrance step foot",
+          "semantic": "sidewalk connection",
+          "location_m": [
+            1.6,
+            0.99,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Entry top passage",
+          "semantic": "building connection",
+          "location_m": [
+            1.6,
+            1.89,
+            0.18
+          ]
+        },
+        {
+          "name": "ANCHOR | Doorway floor center.003",
+          "semantic": "doorway clear-opening datum",
+          "location_m": [
+            3.8,
+            -1.43,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Entrance step foot.001",
+          "semantic": "sidewalk connection",
+          "location_m": [
+            1.23,
+            -3.06,
+            0.0
+          ]
+        },
+        {
+          "name": "ANCHOR | Entry top passage.001",
+          "semantic": "building connection",
+          "location_m": [
+            1.23,
+            -2.01,
+            0.18
+          ]
+        }
+      ]
+    }
+  ],
+  "views": [
+    "detached-house-overview.png",
+    "detached-entry-detail.png",
+    "rowhomes-overview.png",
+    "apartment-overview.png",
+    "apartment-facade-detail.png",
+    "apartment-roof-off.png",
+    "modular-housing-components.png"
+  ],
+  "view_collections": {
+    "detached-house-overview.png": "Showcase | detached garden house",
+    "detached-entry-detail.png": "Showcase | detached garden house",
+    "rowhomes-overview.png": "Showcase | two joined rowhomes",
+    "apartment-overview.png": "Showcase | small apartment block",
+    "apartment-facade-detail.png": "Showcase | small apartment block",
+    "apartment-roof-off.png": "Showcase | housing roof-off shells",
+    "modular-housing-components.png": "Showcase | modular housing components"
+  },
+  "checks": [
+    "Saved file reopened, all collections asset marked.",
+    "Each marked collection appended into empty Blender scene, evaluated geometry extents, triangles, materials and connection empties measured.",
+    "No external library links, font objects, unpacked file images.",
+    "Genuine segmented shell apertures with independently editable doors/windows and neutral floor structures; roofs separately appendable."
+  ],
+  "limits": [
+    "Static editable art only. No animation, collision, material baking, physics, LOD or engine export tests. Not a construction/architectural engineering specification."
+  ]
+}

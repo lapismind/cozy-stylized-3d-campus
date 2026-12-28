@@ -1,115 +1,120 @@
-# Cozy Stylized 3D — Modular Campus PBR Asset Pack
+# Cozy Stylized 3D — Modular Town PBR Asset Pack
 
-<p align="center"><strong>治愈系微缩手作风 · 校园模块化资产库</strong><br>Blender · Stylized 3D · Modular PBR · v1.2.0</p>
+<p align="center"><strong>治愈系手作微缩风 · 可编辑城镇模块化 3D 资产库</strong><br>
+Blender 4.5 LTS · Stylized Tactile PBR · Modular Collections · v2.0.0</p>
 
 <p align="center">
-  <a href="_out/campus.png"><img src="docs/media/hero-campus.jpg" alt="Original rendered miniature Chinese campus overview with school buildings, green courtyards and sports fields" width="100%"></a><br>
-  <em>校园微缩全景 · Miniature campus overview</em>
+  <a href="docs/media/town-release/world-overview.png"><img src="docs/media/town-release/hero.jpg" width="100%" alt="Actual Blender rendered combination of a compact town with a campus, streets, parks, public facilities and office tower"></a><br>
+  <em>城镇组合示例，真实 Blender 渲染 / Actual Blender combination example</em>
 </p>
+<p align="center"><strong>75</strong> editable modular Blender files &nbsp;·&nbsp; <strong>5</strong> thematic packs &nbsp;·&nbsp; <strong>183</strong> gallery exhibits &nbsp;·&nbsp; <strong>7</strong> campus GLB samples</p>
+<p align="center"><a href="https://github.com/lapismind/cozy-stylized-3d-town/releases/tag/v2.0.0"><strong>Download / 下载完整合集</strong></a> &nbsp;·&nbsp; <a href="ASSET_CATALOG.md">资产图鉴 / Asset catalog</a> &nbsp;·&nbsp; <a href="#quick-start">快速开始 / Quick start</a> &nbsp;·&nbsp; <a href="LICENSE.md">许可 / License</a></p>
 
-<p align="center"><strong>38</strong> editable .blend files &nbsp;·&nbsp; <strong>7</strong> GLB samples &nbsp;·&nbsp; <strong>48</strong> gallery exhibits &nbsp;·&nbsp; <strong>134</strong> original previews</p>
+熟悉的教室、街角面包店、书屋、商场、河岸、住宅与公共设施。我们用统一的温暖色调、柔和比例、触感材质塑造日常生活中的小空间，从一套椅子到一条街，都可以独立取用。
 
-<p align="center"><a href="ASSET_CATALOG.md">资产图鉴 / Asset catalog</a> &nbsp;·&nbsp; <a href="#quick-start">使用方法 / Quick start</a> &nbsp;·&nbsp; <a href="LICENSE.md">许可 / License</a></p>
+A consistent, handcrafted miniature style for everyday Chinese-inspired spaces. Build dioramas, animation sets, cozy life-sim scenes or your own games using editable meshes, materials, asset-marked collections and reusable prop sets. **This is an asset library, not a finished game.**
 
-在熟悉的校园里，午后阳光落在旧木课桌上，宿舍的床铺刚刚整理过，食堂的饭菜和超市货架都带着生活气息。本资产库以 **Cozy Stylized-Tactile PBR** 为美术方向，强调温暖、圆润、细腻而统一的手作模型质感。可用于生活模拟游戏、微缩场景、动画布景或自由二次创作。
-
-A cozy, handcrafted collection of stylized Chinese campus environments and everyday objects. Warm colors, tactile materials and modular Blender geometry, made for life-sim scenes, dioramas, animation sets and creative reuse. This is an editable asset library, not a playable game.
-
-> 主图为早期示范校园；后续独立场景不等于已全部拼入总模。The hero image is an early campus demonstration, not a fully integrated version of every later kit.
+> 本项目由先前公开的校园资产库扩展而来，v1.2.0 完整保留，包括原有目录兼容性。v2.0.0 adds neighborhood, mall, office and town infrastructure kits. The town overview is an actual composition preview, not a promise that every kit is placed or interactive.
 
 ---
 
-## 从整体空间到生活场景 / Environments
-
-不同空间共享比例、材质与色彩语言。每个样板既能独立展示，也可以拆取其中的模型。点击任一图片查看未经缩放的原始渲染。
-
-Consistent handcrafted proportions, materials and color across independent dioramas. Click any image to open the original full-size render.
+## 01 · 生活空间 / Everyday places
 
 <table>
-  <tr>
-    <td width="50%" align="center" valign="top"><a href="_out/round7/showcase/class-dusk-dry.png"><img src="docs/media/scene-classroom.jpg" alt="Warm miniature classroom with chalkboard and desks in evening light" width="440"></a><br><strong>暮色教室</strong><br>Classroom at dusk</td>
-    <td width="50%" align="center" valign="top"><a href="_out/round6/dorm/used.png"><img src="docs/media/scene-dorm.jpg" alt="Student bunk bed, shared furniture, desk and personal belongings" width="440"></a><br><strong>学生宿舍</strong><br>Dorm room</td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top"><a href="_out/round9/cafeteria/overview.png"><img src="docs/media/scene-cafeteria.jpg" alt="Independent cafeteria display with food counters and dining furniture" width="440"></a><br><strong>校园食堂</strong><br>Cafeteria</td>
-    <td width="50%" align="center" valign="top"><a href="_out/round9/supermarket/supermarket-overview.png"><img src="docs/media/scene-market.jpg" alt="Stocked modular grocery shelves, chilled display and checkout desk" width="440"></a><br><strong>校园超市</strong><br>Campus supermarket</td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top"><a href="_out/round8/music/music_classroom_overview.png"><img src="docs/media/scene-music.jpg" alt="A miniature music room with piano, stands and classroom furniture" width="440"></a><br><strong>音乐教室</strong><br>Music classroom</td>
-    <td width="50%" align="center" valign="top"><a href="_out/round10/garden/overview.png"><img src="docs/media/scene-garden.jpg" alt="Landscaped diorama with pavilion, greenery and decorative pond" width="440"></a><br><strong>校园花园</strong><br>Quiet garden</td>
-  </tr>
+<tr>
+<td width="50%" align="center"><a href="_out/campus.png"><img src="docs/media/hero-campus.jpg" width="440" alt="Miniature Chinese campus"></a><br><strong>校园 Campus</strong><br>教学楼、宿舍、食堂、运动场</td>
+<td width="50%" align="center"><a href="_out/neighborhood/morning_street/morning-overview.png"><img src="docs/media/town-release/neighborhood.jpg" width="440" alt="Morning neighborhood market and shops"></a><br><strong>街区 Neighborhood</strong><br>小店、餐点、居家、交通</td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="_out/mall/atrium/atrium-overview.png"><img src="docs/media/town-release/mall.jpg" width="440" alt="Mall atrium and escalators"></a><br><strong>商场 Shopping Mall</strong><br>中庭、影院、零售、餐饮</td>
+<td width="50%" align="center"><a href="_out/office/planning_office/office-cutaway-overview.png"><img src="docs/media/town-release/office.jpg" width="440" alt="Cutaway planning office"></a><br><strong>办公室 Office</strong><br>中庭办公、规划桌、玻璃塔楼</td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="_out/town/housing_types/apartment-overview.png"><img src="docs/media/town-release/housing.jpg" width="440" alt="Residential building and exterior assets"></a><br><strong>住宅 Residential</strong><br>公寓、排屋、住宅构件</td>
+<td width="50%" align="center"><a href="_out/town/riverside/riverside-overview.png"><img src="docs/media/town-release/landscape.jpg" width="440" alt="Riverside urban landscape with pedestrian bridge"></a><br><strong>自然与公共空间 Public Space</strong><br>河岸、绿化、庭院、桥梁</td>
+</tr>
 </table>
 
-更多独立空间，包括美术与科学教室、小礼堂、医务室、洗衣房、户外运动设施、文化展廊及校园生活服务角，见 [中英双语资产图鉴](ASSET_CATALOG.md)。
+## 02 · 细节与质感 / Close-up craftsmanship
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="_out/neighborhood/bakery/pastry-counter-detail.png"><img src="docs/media/town-release/bakery.jpg" width="292" alt="Detailed handmade bread and pastry display"></a><br>面包与点心<br>Bakery display</td>
+<td width="33%" align="center"><a href="_out/neighborhood/bookshop/books-and-reading-detail.png"><img src="docs/media/town-release/books.jpg" width="292" alt="Detailed books and reading table"></a><br>书本与阅读<br>Books & reading</td>
+<td width="33%" align="center"><a href="_out/mall/toy_shop/plush-and-play-detail.png"><img src="docs/media/town-release/toy.jpg" width="292" alt="Original plush toys and play items"></a><br>玩具与毛绒<br>Toys & plush</td>
+</tr>
+<tr>
+<td width="33%" align="center"><a href="_out/round6/food/served_detail.png"><img src="docs/media/detail-food.jpg" width="292" alt="Food tray with carefully modeled ingredients"></a><br>食物与餐具<br>Food & tray</td>
+<td width="33%" align="center"><a href="_out/office/planning_office/city-model-detail.png"><img src="docs/media/town-release/office-detail.jpg" width="292" alt="City scale model on planning table"></a><br>规划桌模型<br>Planning model</td>
+<td width="33%" align="center"><a href="_out/mall/fashion/fashion-shop-overview.png"><img src="docs/media/town-release/fashion.jpg" width="292" alt="Fashion merchandising and clothing rails"></a><br>衣物与陈列<br>Fashion display</td>
+</tr>
+</table>
+
+## 03 · 不止场景 / Modular building blocks
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="_out/town/building_shells/shop-cutaway.png"><img src="docs/media/town-release/building.jpg" width="440" alt="Reusable shop exterior and cutaway building modules"></a><br>建筑壳体与开口 / Building shells</td>
+<td width="50%" align="center"><a href="_out/town/roads/connected-roads.png"><img src="docs/media/town-release/roads.jpg" width="440" alt="Connected modular roads and intersections"></a><br>路网与转角 / Road modules</td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="_out/town/roads/traffic-fixtures-detail.png"><img src="docs/media/town-release/props.jpg" width="440" alt="Miniature traffic and street fixtures"></a><br>路面小物件 / Street fixtures</td>
+<td width="50%" align="center"><a href="_out/town/community_courtyards/courtyards-play-overview.png"><img src="docs/media/town-release/park.jpg" width="440" alt="Modular courtyard and community play fixtures"></a><br>社区休憩 / Community fixtures</td>
+</tr>
+</table>
+
+每个套件都是独立、可编辑的 Blender 文件。可使用 Blender 的 Append Collection，自由组合场景，按自己的项目调整比例、材质、LOD 和碰撞。
+
+Each set is independently editable. Composition collections and individual asset collections are designed to be appended into new scenes. Model scale is generally metres, Z-up; inspect each kit's manifest and dimensions before assembly.
 
 ---
 
-## 细节与质感 / Close-up craftsmanship
+## 04 · 组成一座城 / Putting a town together
 
-不只是一间房的轮廓；书桌、布料、琴键、餐盘、商品与景石也具有自己的材质层次和生活细节。
+[**Open the independent static town composition / 下载静态组合示例**](examples/CozyTown-Static-Example.blend) · [Details](examples/README.md)
 
-Individual objects hold up in close-up shots: wood grain and fabric, piano details, food, product packaging and familiar campus ornaments.
+<p align="center"><a href="docs/media/town-release/street-level.png"><img src="docs/media/town-release/street.jpg" width="100%" alt="Actual Blender street-level render of integrated town"></a><br><em>真实相同资产街景 / Actual assembled street render</em></p>
 
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top"><a href="_out/round7/classroom/desk-detail.png"><img src="docs/media/detail-desk.jpg" alt="Close-up of a wooden school desk, bag and books" width="292"></a><br><strong>木桌、书包与书本</strong><br>Wood & everyday props</td>
-    <td width="33%" align="center" valign="top"><a href="_out/round6/dorm/bed-detail.png"><img src="docs/media/detail-dorm.jpg" alt="Layered bedding, textile shading and metal bunk bed" width="292"></a><br><strong>被褥与宿舍床铺</strong><br>Cloth & dorm furnishings</td>
-    <td width="33%" align="center" valign="top"><a href="_out/round8/music/piano_detail.png"><img src="docs/media/detail-piano.jpg" alt="Rendered close-up of piano keys, cabinet and stool" width="292"></a><br><strong>钢琴与琴键</strong><br>Piano & fine geometry</td>
-  </tr>
-  <tr>
-    <td width="33%" align="center" valign="top"><a href="_out/round6/food/served_detail.png"><img src="docs/media/detail-food.jpg" alt="Rendered rice, vegetables, meat and metal compartmentalized tray" width="292"></a><br><strong>一份食堂餐盘</strong><br>Food & metal tray</td>
-    <td width="33%" align="center" valign="top"><a href="_out/round9/supermarket/supermarket-produce-detail.png"><img src="docs/media/detail-market.jpg" alt="Fruit baskets and individually modeled grocery packages" width="292"></a><br><strong>商品与包装</strong><br>Packaged goods</td>
-    <td width="33%" align="center" valign="top"><a href="_out/round10/landmarks/motto-detail.png"><img src="docs/media/detail-landmark.jpg" alt="Neutral stone sculpture with red Chinese lettering and planters" width="292"></a><br><strong>熟悉的校训景石</strong><br>Motto stone</td>
-  </tr>
-</table>
-
----
-
-## 模块化与材质变体 / Reusable kits
-
-模型以可编辑 Blender 几何与集合为主体。支持直接从样板中追加独立家具、食品、公用设施及其他组件；部分材质具有整洁、日常使用、磨旧三档，部分动态组件保留转轴。以下为实际材质与组件目录。
-
-Reusable collections, editable geometry and selected material states. These renders illustrate the components available for scene-building, not a promise of full engine compatibility.
+The same modular style can support larger connected scenes. The optional editable static example is a separate native file, excluded from the 75 independent kit count. The images above and below are original Blender render outputs. They are not AI-generated concept images or screenshots of a finished game.
 
 <table>
-  <tr>
-    <td width="50%" align="center" valign="top"><a href="_out/round7/materials/overview.png"><img src="docs/media/kit-materials.jpg" alt="Material sample cards in clean, daily use and aged states" width="440"></a><br><strong>材质样卡 · 整洁 / 使用 / 磨旧</strong><br>Material variations</td>
-    <td width="50%" align="center" valign="top"><a href="_out/round9/supermarket/supermarket-catalog.jpg"><img src="docs/media/kit-market.jpg" alt="Catalog of independent supermarket furniture, packages and groceries" width="440"></a><br><strong>超市组件一览</strong><br>Reusable prop kit</td>
-  </tr>
+<tr>
+<td width="50%" align="center"><a href="docs/media/town-release/bookshop-hero.png"><img src="docs/media/town-release/bookshop-hero.png" width="440" alt="Original bookshop interior render"></a><br>书屋近景 / Bookshop close-up</td>
+<td width="50%" align="center"><a href="docs/media/town-release/bakery-hero.png"><img src="docs/media/town-release/bakery-hero.png" width="440" alt="Original bakery display render"></a><br>面包店近景 / Bakery close-up</td>
+</tr>
 </table>
-
-所有展示图片均来自项目已有 Blender 渲染，README 展图仅做缩放、透明背景衬色与压缩。原图及模型保持不变。All thumbnails are derived from existing Blender renders; the originals remain included.
 
 ---
 
 <a id="quick-start"></a>
 ## Quick start / 使用方法
 
-1. **Browse / 浏览** — Windows 双击 [Start-AssetViewer.cmd](Start-AssetViewer.cmd)，选择场景即可查看现有渲染，也可点击打开 Blender 检查副本。
-2. **Open / 打开模型** — Install Blender 4.5 LTS separately. 打开 [资产图鉴](ASSET_CATALOG.md) 中的任意 `.blend`。未检测到 Blender 时，可在查看器选择本机已安装的 `blender.exe`，或设置 `BLENDER_BIN`。
-3. **Reuse / 复用** — Blender 通过 **File → Append → Collection** 将需要的模型集合追加到自己的场景。建议保留米制、+Z 向上与已有材质，不需要复制完整展示校园。
-4. **Export / 导出** — 提供 7 个早期 GLB 样本。完整材质以 Blender 为准；各引擎导入、LOD、实时性能与碰撞仍需按项目验证。
+1. 下载并解压 Release ZIP；Windows 双击 [Start-AssetViewer.cmd](Start-AssetViewer.cmd) 浏览全部展项及渲染图。Viewer requires Windows PowerShell/WinForms.
+2. 独立安装 Blender 4.5 LTS。通过目录直接打开 `.blend`，也可在浏览器中打开 Blender 临时检查副本。若未发现 Blender，请配置 `BLENDER_BIN` 或选择已安装的 blender.exe。
+3. 在自己的 Blender 项目使用 **File → Append → Collection**，选择需要的独立集合。可自由修改模型和材质，无需加载完整的展示场景。
+4. 部分校园 GLB 作为格式示例。游戏引擎的材质、LOD、道路连接、碰撞与交互请按实际项目验证。并非所有物品已具备运行时逻辑。
 
-### Package / 文件结构
+| 资产包 / Pack | 原生模型 / Editable .blend | 展项 / Gallery |
+|---|---:|---:|
+| Campus 校园（原 v1.2.0） | 38 | 48 |
+| Neighborhood 街区 | 13 | 36 |
+| Mall 商场 | 6 | 22 |
+| Office 办公室 | 1 | 5 |
+| Town 城镇与公共设施 | 17 | 72 |
+| **Total** | **75** | **183** |
 
-- [`ASSET_CATALOG.md`](ASSET_CATALOG.md) — clickable bilingual catalog of all 48 gallery exhibits / 双语展项索引。
-- [`_out/`](_out/) — editable Blender models, original previews, selected model manifests and 7 GLB samples / 可编辑模型、原图与部分资产清单。
-- [`viewer/`](viewer/README.md) — lightweight Windows gallery and optional Blender inspection helper / 本地查看器；Blender 本身跨平台可用。
-- [`docs/media/`](docs/media/) — lightweight README images / 轻量化展示图，均来源于上述原图。
+展项可共享同一 Blender 文件并展示不同集合或机位；展项不等于独立物体数量。四个新包总计 1,534 个资产标记集合（包括独立和组合集合），不是网格物体数。
 
-**Scope / 范围**：模型源为可编辑 `.blend`，原始生成脚本及本地工具依赖没有作为可独立复现流程发布。后续组件是独立素材，不保证合入示范校园；本包不含完整游戏、真实校园数据、角色行动系统、功能性设施仿真或完整引擎验证。现有校训等文字为虚构场景用通用装饰。校园总览及早期超市中文字已替换为独立 OFL 字体子集，新增其他汉字需使用获许可字体。See [release notes](RELEASE_NOTES.md) for verification and limitations.
+- [ASSET_CATALOG.md](ASSET_CATALOG.md) — 双语资产目录。
+- [`_out/`](_out/) — 原校园文件保留在原目录；新增 `neighborhood/`、`mall/`、`office/`、`town/`。
+- [examples/](examples/) — 单列静态城镇组合示例（非可玩游戏）。
+- [viewer/](viewer/) — 本地浏览与 Blender 检查工具。
+- [LICENSE.md](LICENSE.md)、[THIRD_PARTY.md](THIRD_PARTY.md) — 许可与第三方声明。
+- [RELEASE_NOTES.md](RELEASE_NOTES.md) — 版本说明。
 
----
+## Licensing / 许可与署名
 
-## License & attribution / 许可与署名
+**MIT** for original viewer software and associated software documentation. **CC BY 4.0** for original art assets and rendered outputs, to the extent Lapismind holds the rights to grant it. Commercial use, modification and redistribution are welcome under the license terms. Third-party fonts retain their own license; see [THIRD_PARTY.md](THIRD_PARTY.md).
 
-**Cozy Stylized 3D — Campus Asset Pack by Lapismind, CC BY 4.0.** ([source / 项目主页](https://github.com/lapismind/cozy-stylized-3d-campus))
+建议署名：**Cozy Stylized 3D — Modular Town PBR Asset Pack by Lapismind, CC BY 4.0**。附项目链接、许可链接并说明是否修改。AI-assisted procedural modeling, human-directed art and quality review.
 
-- Original editable models, materials and render images / 原创模型、材质及渲染图：**CC BY 4.0** ([license](licenses/CC-BY-4.0.txt)).
-- Original viewer and launcher code / 原创查看器及启动代码：**MIT** ([license](licenses/MIT.txt)).
-- Third-party font data retains its own **OFL 1.1** terms / 第三方字体遵循独立许可，见 [THIRD_PARTY.md](THIRD_PARTY.md)。
-- Commercial reuse and modifications are permitted under the applicable licenses; preserve attribution, license links and modification notices. See [LICENSE.md](LICENSE.md) for precise scope.
-
-Human-directed, AI-assisted procedural modeling. 原创作品采用 AI 辅助程序化建模和人工指导；授权仅涵盖作者有权授予的部分，不包含第三方软件及商标权利。
-
-<sub>Keywords: cozy campus, stylized 3D, handcrafted, tactile PBR, modular environment, Blender asset library, classroom, dormitory, campus props, diorama, 治愈系、微缩手作、校园场景、模块化3D资产、PBR材质。 Release v1.2.0 · 开源资产库。</sub>

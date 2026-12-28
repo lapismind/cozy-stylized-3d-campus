@@ -1,0 +1,1149 @@
+{
+  "pack": "Neighborhood breakfast nook",
+  "source": "src/food_street.py",
+  "blend": "breakfast-neighborhood.blend",
+  "assets": [
+    {
+      "id": "breakfast_bowl_empty",
+      "description": "Empty rim-striped ceramic bowl",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.095,
+          -0.095,
+          0.001
+        ],
+        [
+          0.095,
+          0.095,
+          0.073
+        ]
+      ],
+      "evaluated_triangles": 3596,
+      "geometry_instances": 5,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | porcelain",
+        "Breakfast | teal"
+      ]
+    },
+    {
+      "id": "breakfast_plate_empty",
+      "description": "Shallow blue-green rim plate",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.118,
+          -0.118,
+          0.001
+        ],
+        [
+          0.118,
+          0.118,
+          0.033
+        ]
+      ],
+      "evaluated_triangles": 1996,
+      "geometry_instances": 3,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | porcelain",
+        "Breakfast | teal"
+      ]
+    },
+    {
+      "id": "breakfast_bao_plate",
+      "description": "Three pleated bao on a small plate",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.118,
+          -0.118,
+          0.001
+        ],
+        [
+          0.118,
+          0.118,
+          0.08381
+        ]
+      ],
+      "evaluated_triangles": 6544,
+      "geometry_instances": 66,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | bun",
+        "Breakfast | bunshade",
+        "Breakfast | porcelain",
+        "Breakfast | teal"
+      ]
+    },
+    {
+      "id": "breakfast_dumplings_plate",
+      "description": "Six folded dumplings in a dish",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.118,
+          -0.118,
+          0.001
+        ],
+        [
+          0.118,
+          0.118,
+          0.06
+        ]
+      ],
+      "evaluated_triangles": 9700,
+      "geometry_instances": 93,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | bunshade",
+        "Breakfast | dumpling",
+        "Breakfast | porcelain",
+        "Breakfast | teal"
+      ]
+    },
+    {
+      "id": "breakfast_noodle_bowl",
+      "description": "Beef and egg breakfast noodle bowl",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.12,
+          -0.12,
+          0.00126
+        ],
+        [
+          0.12,
+          0.12,
+          0.09221
+        ]
+      ],
+      "evaluated_triangles": 24760,
+      "geometry_instances": 60,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | broth",
+        "Breakfast | egg",
+        "Breakfast | leaf2",
+        "Breakfast | noodle",
+        "Breakfast | porcelain",
+        "Breakfast | teal",
+        "Breakfast | vinegar",
+        "Breakfast | yolk"
+      ]
+    },
+    {
+      "id": "breakfast_fried_dough_plate",
+      "description": "Golden twisted fried dough side plate",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.118,
+          -0.118,
+          0.001
+        ],
+        [
+          0.118,
+          0.118,
+          0.05857
+        ]
+      ],
+      "evaluated_triangles": 5788,
+      "geometry_instances": 15,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | amber",
+        "Breakfast | porcelain",
+        "Breakfast | teal"
+      ]
+    },
+    {
+      "id": "breakfast_steamer_open",
+      "description": "Open bamboo steamer seven bao",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.1633,
+          -0.1633,
+          0.0
+        ],
+        [
+          0.1633,
+          0.1633,
+          0.09061
+        ]
+      ],
+      "evaluated_triangles": 18768,
+      "geometry_instances": 174,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | bamboo",
+        "Breakfast | bamboo_l",
+        "Breakfast | bun",
+        "Breakfast | bunshade"
+      ]
+    },
+    {
+      "id": "breakfast_steamer_stack",
+      "description": "Four-tier closed bamboo steamer",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.164,
+          -0.164,
+          0.0
+        ],
+        [
+          0.164,
+          0.164,
+          0.332
+        ]
+      ],
+      "evaluated_triangles": 40452,
+      "geometry_instances": 121,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | bamboo",
+        "Breakfast | bamboo_l"
+      ]
+    },
+    {
+      "id": "breakfast_steamer_lid",
+      "description": "Separate bamboo steamer lid",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.164,
+          -0.164,
+          0.0
+        ],
+        [
+          0.164,
+          0.164,
+          0.08
+        ]
+      ],
+      "evaluated_triangles": 7828,
+      "geometry_instances": 13,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | bamboo",
+        "Breakfast | bamboo_l"
+      ]
+    },
+    {
+      "id": "breakfast_thermos",
+      "description": "Insulated flask with side handle",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.075,
+          -0.075,
+          0.001
+        ],
+        [
+          0.10971,
+          0.075,
+          0.328
+        ]
+      ],
+      "evaluated_triangles": 3220,
+      "geometry_instances": 9,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | cream",
+        "Breakfast | dark",
+        "Breakfast | label",
+        "Breakfast | red",
+        "Breakfast | steel"
+      ]
+    },
+    {
+      "id": "breakfast_tea_cup",
+      "description": "Ceramic cup with amber tea",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.033,
+          -0.033,
+          0.001
+        ],
+        [
+          0.033,
+          0.033,
+          0.063
+        ]
+      ],
+      "evaluated_triangles": 2152,
+      "geometry_instances": 4,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | porcelain",
+        "Breakfast | tea",
+        "Breakfast | teal"
+      ]
+    },
+    {
+      "id": "breakfast_chopsticks",
+      "description": "Bamboo chopstick pair",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.115,
+          -0.0116,
+          -0.0001
+        ],
+        [
+          0.113,
+          0.0116,
+          0.0071
+        ]
+      ],
+      "evaluated_triangles": 2032,
+      "geometry_instances": 4,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | bamboo",
+        "Breakfast | teal"
+      ]
+    },
+    {
+      "id": "breakfast_soy_bottle",
+      "description": "Soy condiment bottle",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.032,
+          -0.035,
+          0.001
+        ],
+        [
+          0.032,
+          0.032,
+          0.178
+        ]
+      ],
+      "evaluated_triangles": 1628,
+      "geometry_instances": 5,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | label",
+        "Breakfast | red",
+        "Breakfast | soy",
+        "Breakfast | teal"
+      ]
+    },
+    {
+      "id": "breakfast_chili_bottle",
+      "description": "Chili condiment bottle",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.032,
+          -0.035,
+          0.001
+        ],
+        [
+          0.032,
+          0.032,
+          0.1985
+        ]
+      ],
+      "evaluated_triangles": 2136,
+      "geometry_instances": 6,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | chili",
+        "Breakfast | cream",
+        "Breakfast | label",
+        "Breakfast | teal"
+      ]
+    },
+    {
+      "id": "breakfast_vinegar_bottle",
+      "description": "Vinegar condiment bottle",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.032,
+          -0.035,
+          0.001
+        ],
+        [
+          0.032,
+          0.032,
+          0.178
+        ]
+      ],
+      "evaluated_triangles": 1628,
+      "geometry_instances": 5,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | cream",
+        "Breakfast | label",
+        "Breakfast | teal",
+        "Breakfast | vinegar"
+      ]
+    },
+    {
+      "id": "breakfast_condiment_caddy",
+      "description": "Three bottle instances in timber caddy",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.135,
+          -0.074,
+          0.001
+        ],
+        [
+          0.135,
+          0.074,
+          0.2285
+        ]
+      ],
+      "evaluated_triangles": 6332,
+      "geometry_instances": 21,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | chili",
+        "Breakfast | cream",
+        "Breakfast | label",
+        "Breakfast | oak",
+        "Breakfast | red",
+        "Breakfast | soy",
+        "Breakfast | teal",
+        "Breakfast | vinegar",
+        "Breakfast | walnut"
+      ]
+    },
+    {
+      "id": "breakfast_chopstick_crock",
+      "description": "Ceramic chopstick crock",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.046,
+          -0.046,
+          0.001
+        ],
+        [
+          0.04616,
+          0.046,
+          0.24256
+        ]
+      ],
+      "evaluated_triangles": 7504,
+      "geometry_instances": 14,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | bamboo",
+        "Breakfast | cream",
+        "Breakfast | teal"
+      ]
+    },
+    {
+      "id": "breakfast_tissues",
+      "description": "Paper tissue dispenser",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0955,
+          -0.051,
+          -0.0005
+        ],
+        [
+          0.0955,
+          0.051,
+          0.1451
+        ]
+      ],
+      "evaluated_triangles": 584,
+      "geometry_instances": 4,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | cream",
+        "Breakfast | dark",
+        "Breakfast | paper",
+        "Breakfast | terracotta"
+      ]
+    },
+    {
+      "id": "breakfast_steel_tray",
+      "description": "Pressed shallow steel tray",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.1725,
+          -0.127,
+          0.0
+        ],
+        [
+          0.1725,
+          0.127,
+          0.043
+        ]
+      ],
+      "evaluated_triangles": 940,
+      "geometry_instances": 5,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | steel",
+        "Breakfast | tin"
+      ]
+    },
+    {
+      "id": "breakfast_tray_stack",
+      "description": "Six reusable steel tray instances",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.1725,
+          -0.127,
+          0.0
+        ],
+        [
+          0.1725,
+          0.127,
+          0.258
+        ]
+      ],
+      "evaluated_triangles": 5640,
+      "geometry_instances": 30,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | steel",
+        "Breakfast | tin"
+      ]
+    },
+    {
+      "id": "breakfast_dough_board",
+      "description": "Dough prep board and rolling pin",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.245,
+          -0.175,
+          0.0005
+        ],
+        [
+          0.245,
+          0.175,
+          0.08053
+        ]
+      ],
+      "evaluated_triangles": 12768,
+      "geometry_instances": 96,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | bamboo",
+        "Breakfast | bun",
+        "Breakfast | bunshade",
+        "Breakfast | dumpling",
+        "Breakfast | oak"
+      ]
+    },
+    {
+      "id": "breakfast_market_basket",
+      "description": "Bamboo market basket",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.12599,
+          -0.12142,
+          0.001
+        ],
+        [
+          0.12599,
+          0.12142,
+          0.226
+        ]
+      ],
+      "evaluated_triangles": 27172,
+      "geometry_instances": 49,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | bamboo",
+        "Breakfast | bamboo_l"
+      ]
+    },
+    {
+      "id": "breakfast_stockpot",
+      "description": "Lidded soup pot",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.2185,
+          -0.162,
+          0.001
+        ],
+        [
+          0.2185,
+          0.162,
+          0.3325
+        ]
+      ],
+      "evaluated_triangles": 3268,
+      "geometry_instances": 9,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | dark",
+        "Breakfast | steel"
+      ]
+    },
+    {
+      "id": "breakfast_ladle",
+      "description": "Soup ladle laid flat",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.037,
+          -0.157,
+          0.005
+        ],
+        [
+          0.037,
+          0.19553,
+          0.04693
+        ]
+      ],
+      "evaluated_triangles": 864,
+      "geometry_instances": 4,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | dark",
+        "Breakfast | steel"
+      ]
+    },
+    {
+      "id": "breakfast_stool",
+      "description": "Low wooden stool",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.17,
+          -0.165,
+          -0.00095
+        ],
+        [
+          0.17,
+          0.165,
+          0.4475
+        ]
+      ],
+      "evaluated_triangles": 4252,
+      "geometry_instances": 9,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | oak",
+        "Breakfast | walnut"
+      ]
+    },
+    {
+      "id": "breakfast_table",
+      "description": "Compact oak breakfast table",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.42,
+          -0.33,
+          0.0
+        ],
+        [
+          0.42,
+          0.33,
+          0.7625
+        ]
+      ],
+      "evaluated_triangles": 2068,
+      "geometry_instances": 11,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | oak",
+        "Breakfast | rubber",
+        "Breakfast | teal"
+      ]
+    },
+    {
+      "id": "breakfast_prep_table",
+      "description": "Steel prep bench and rack",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.71,
+          -0.33,
+          0.0
+        ],
+        [
+          0.71,
+          0.33,
+          1.012
+        ]
+      ],
+      "evaluated_triangles": 2068,
+      "geometry_instances": 11,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | rubber",
+        "Breakfast | steel",
+        "Breakfast | tin"
+      ]
+    },
+    {
+      "id": "breakfast_service_counter",
+      "description": "Three-door sage serving counter",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -1.08,
+          -0.3985,
+          0.0
+        ],
+        [
+          1.08,
+          0.395,
+          1.0555
+        ]
+      ],
+      "evaluated_triangles": 5264,
+      "geometry_instances": 28,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | cream",
+        "Breakfast | cream2",
+        "Breakfast | sage",
+        "Breakfast | steel",
+        "Breakfast | teal"
+      ]
+    },
+    {
+      "id": "breakfast_storage_shelf",
+      "description": "Open steel and oak shelf",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.501,
+          -0.1725,
+          0.0
+        ],
+        [
+          0.501,
+          0.1725,
+          1.34
+        ]
+      ],
+      "evaluated_triangles": 1316,
+      "geometry_instances": 7,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | oak",
+        "Breakfast | teal"
+      ]
+    },
+    {
+      "id": "breakfast_pushcart",
+      "description": "Four-wheel serving pushcart",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.58,
+          -0.41,
+          0.001
+        ],
+        [
+          0.72571,
+          0.41,
+          0.846
+        ]
+      ],
+      "evaluated_triangles": 7408,
+      "geometry_instances": 20,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | cream2",
+        "Breakfast | dark",
+        "Breakfast | red",
+        "Breakfast | rubber",
+        "Breakfast | steel",
+        "Breakfast | terracotta"
+      ]
+    },
+    {
+      "id": "breakfast_pictogram_menu",
+      "description": "Three geometric meal pictograms",
+      "kind": "fixture",
+      "bounds_m": [
+        [
+          -0.725,
+          -0.0765,
+          0.0
+        ],
+        [
+          0.725,
+          0.03,
+          0.56
+        ]
+      ],
+      "evaluated_triangles": 11400,
+      "geometry_instances": 34,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | apricot",
+        "Breakfast | bun",
+        "Breakfast | cream",
+        "Breakfast | paper",
+        "Breakfast | teal",
+        "Breakfast | terracotta",
+        "Breakfast | walnut"
+      ]
+    },
+    {
+      "id": "breakfast_hook_rail",
+      "description": "Wall rail with rounded hooks",
+      "kind": "fixture",
+      "bounds_m": [
+        [
+          -0.27,
+          -0.0536,
+          -0.00497
+        ],
+        [
+          0.27,
+          0.014,
+          0.095
+        ]
+      ],
+      "evaluated_triangles": 644,
+      "geometry_instances": 7,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | steel",
+        "Breakfast | teal"
+      ]
+    },
+    {
+      "id": "breakfast_striped_awning",
+      "description": "Striped canvas awning and frame",
+      "kind": "fixture",
+      "bounds_m": [
+        [
+          -1.19,
+          -0.515,
+          0.0
+        ],
+        [
+          1.19,
+          0.235,
+          2.525
+        ]
+      ],
+      "evaluated_triangles": 4680,
+      "geometry_instances": 30,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | cream",
+        "Breakfast | teal",
+        "Breakfast | terracotta"
+      ]
+    },
+    {
+      "id": "breakfast_pot_plant",
+      "description": "Leafy clay pot",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.15197,
+          -0.14473,
+          0.001
+        ],
+        [
+          0.15197,
+          0.14473,
+          0.35477
+        ]
+      ],
+      "evaluated_triangles": 12464,
+      "geometry_instances": 22,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | darkwood",
+        "Breakfast | leaf",
+        "Breakfast | leaf2",
+        "Breakfast | terracotta"
+      ]
+    },
+    {
+      "id": "breakfast_enamel_kettle",
+      "description": "Cream enamel kettle with carry handle",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.119,
+          -0.119,
+          0.001
+        ],
+        [
+          0.20917,
+          0.119,
+          0.24741
+        ]
+      ],
+      "evaluated_triangles": 3276,
+      "geometry_instances": 9,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | cream",
+        "Breakfast | dark",
+        "Breakfast | teal"
+      ]
+    },
+    {
+      "id": "breakfast_soy_drink",
+      "description": "Unbranded takeaway soy drink cup and straw",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.041,
+          -0.041,
+          0.001
+        ],
+        [
+          0.041,
+          0.041,
+          0.17452
+        ]
+      ],
+      "evaluated_triangles": 2028,
+      "geometry_instances": 5,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | cream",
+        "Breakfast | sage",
+        "Breakfast | terracotta",
+        "Breakfast | white"
+      ]
+    },
+    {
+      "id": "breakfast_bowl_stack",
+      "description": "Four reusable ceramic bowl instances",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.095,
+          -0.095,
+          0.001
+        ],
+        [
+          0.095,
+          0.095,
+          0.169
+        ]
+      ],
+      "evaluated_triangles": 14384,
+      "geometry_instances": 20,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | porcelain",
+        "Breakfast | teal"
+      ]
+    },
+    {
+      "id": "breakfast_plastic_stool",
+      "description": "Small red molded plastic stool",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.1515,
+          -0.15,
+          0.004
+        ],
+        [
+          0.1515,
+          0.15,
+          0.3855
+        ]
+      ],
+      "evaluated_triangles": 1692,
+      "geometry_instances": 9,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | red"
+      ]
+    },
+    {
+      "id": "breakfast_cash_tin",
+      "description": "Counter cash box",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.1085,
+          -0.0825,
+          0.0005
+        ],
+        [
+          0.1085,
+          0.078,
+          0.14166
+        ]
+      ],
+      "evaluated_triangles": 1004,
+      "geometry_instances": 5,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | sage",
+        "Breakfast | steel",
+        "Breakfast | teal"
+      ]
+    },
+    {
+      "id": "breakfast_tea_towel",
+      "description": "Hanging woven striped tea towel",
+      "kind": "fixture",
+      "bounds_m": [
+        [
+          -0.12,
+          -0.00959,
+          -9e-05
+        ],
+        [
+          0.12,
+          0.00899,
+          0.30006
+        ]
+      ],
+      "evaluated_triangles": 1488,
+      "geometry_instances": 5,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | cream",
+        "Breakfast | terracotta"
+      ]
+    }
+  ],
+  "showcases": [
+    {
+      "id": "Showcase | neighborhood breakfast nook",
+      "bounds_m": [
+        [
+          -2.9575,
+          -2.4375,
+          -0.2065
+        ],
+        [
+          2.9575,
+          2.4375,
+          2.58
+        ]
+      ],
+      "evaluated_triangles": 372276,
+      "geometry_instances": 1470,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | amber",
+        "Breakfast | apricot",
+        "Breakfast | bamboo",
+        "Breakfast | bamboo_l",
+        "Breakfast | broth",
+        "Breakfast | bun",
+        "Breakfast | bunshade",
+        "Breakfast | chili",
+        "Breakfast | cream",
+        "Breakfast | cream2",
+        "Breakfast | dark",
+        "Breakfast | darkwood",
+        "Breakfast | dumpling",
+        "Breakfast | egg",
+        "Breakfast | glass",
+        "Breakfast | grout",
+        "Breakfast | label",
+        "Breakfast | leaf",
+        "Breakfast | leaf2",
+        "Breakfast | noodle",
+        "Breakfast | oak",
+        "Breakfast | paper",
+        "Breakfast | porcelain",
+        "Breakfast | red",
+        "Breakfast | rubber",
+        "Breakfast | sage",
+        "Breakfast | soy",
+        "Breakfast | steel",
+        "Breakfast | tea",
+        "Breakfast | teal",
+        "Breakfast | terracotta",
+        "Breakfast | tile",
+        "Breakfast | tile2",
+        "Breakfast | tin",
+        "Breakfast | vinegar",
+        "Breakfast | wall",
+        "Breakfast | walnut",
+        "Breakfast | white",
+        "Breakfast | yolk"
+      ]
+    },
+    {
+      "id": "Showcase | breakfast tabletop and food kit",
+      "bounds_m": [
+        [
+          -0.99,
+          -1.065,
+          -0.11
+        ],
+        [
+          0.99,
+          0.935,
+          0.3325
+        ]
+      ],
+      "evaluated_triangles": 193072,
+      "geometry_instances": 778,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Breakfast | amber",
+        "Breakfast | bamboo",
+        "Breakfast | bamboo_l",
+        "Breakfast | broth",
+        "Breakfast | bun",
+        "Breakfast | bunshade",
+        "Breakfast | chili",
+        "Breakfast | cream",
+        "Breakfast | cream2",
+        "Breakfast | dark",
+        "Breakfast | dumpling",
+        "Breakfast | egg",
+        "Breakfast | label",
+        "Breakfast | leaf2",
+        "Breakfast | noodle",
+        "Breakfast | oak",
+        "Breakfast | paper",
+        "Breakfast | porcelain",
+        "Breakfast | red",
+        "Breakfast | sage",
+        "Breakfast | soy",
+        "Breakfast | steel",
+        "Breakfast | tea",
+        "Breakfast | teal",
+        "Breakfast | terracotta",
+        "Breakfast | vinegar",
+        "Breakfast | walnut",
+        "Breakfast | white",
+        "Breakfast | yolk"
+      ]
+    }
+  ],
+  "views": [
+    "overview.png",
+    "counter-detail.png",
+    "dining-detail.png",
+    "pushcart-detail.png",
+    "food-and-props-kit.png"
+  ],
+  "checks": [
+    "All marked collections appended into empty Blender file and evaluated geometry bounds measured.",
+    "Saved file reopened; no external libraries, unpacked image textures or font objects.",
+    "All ingredients are static authored meshes; no external dependencies."
+  ],
+  "limits": [
+    "No food physics, animated cooking, collision, baking, navmesh or engine validation.",
+    "Procedural PBR materials authored for Blender. Native editability and collection instances retained."
+  ]
+}

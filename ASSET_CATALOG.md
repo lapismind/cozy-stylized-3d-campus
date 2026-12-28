@@ -1,6 +1,8 @@
 # Asset Catalog / 双语资产目录
 
-Cozy Stylized 3D — Modular Campus PBR Asset Pack by Lapismind
+Cozy Stylized 3D — Modular Town PBR Asset Pack by Lapismind
+
+## Campus / 校园（v1.2.0）
 
 The following entries are gallery displays, not a count of unique model assets. 以下为展项，非独立模型数量。 Blender source links may repeat across separate collections. Image-only rows have no standalone model.
 
@@ -61,3 +63,167 @@ The following entries are gallery displays, not a count of unique model assets. 
 - R10: [Landmarks](_out/round10/landmarks/manifest.json), [Garden](_out/round10/garden/manifest.json), [Outdoor exercise](_out/round10/outdoor_sports/manifest.json), [Outdoor everyday life](_out/round10/outdoor_life/manifest.json).
 
 The manifests use original authoring references for provenance; generator scripts are not included. See LICENSE.md and THIRD_PARTY.md. 独立模型以 Blender 文件为准；未做全库实时引擎验证。
+
+
+## Neighborhood / 街区
+
+| Gallery / 展项 | Editable Blender file / 模型 | Render / 图 |
+|---|---|---|
+| 清晨街角｜跨套件组合 | [morning-street](_out/neighborhood/morning_street/morning-street.blend) | [3 renders](_out/neighborhood/morning_street/morning-overview.png) |
+| 客厅 | [home-life](_out/neighborhood/home/home-life.blend) | [2 renders](_out/neighborhood/home/living-room-overview.png) |
+| 厨房与餐厅 | [home-life](_out/neighborhood/home/home-life.blend) | [3 renders](_out/neighborhood/home/kitchen-room-overview.png) |
+| 客厅家具及小物件图录 | [home-life](_out/neighborhood/home/home-life.blend) | [1 renders](_out/neighborhood/home/living-object-gallery.png) |
+| 厨房电器和餐具图录 | [home-life](_out/neighborhood/home/home-life.blend) | [1 renders](_out/neighborhood/home/kitchen-object-gallery.png) |
+| 早餐铺与推车 | [breakfast-neighborhood](_out/neighborhood/food_street/breakfast-neighborhood.blend) | [4 renders](_out/neighborhood/food_street/overview.png) |
+| 菜品与生活物件图录 | [breakfast-neighborhood](_out/neighborhood/food_street/breakfast-neighborhood.blend) | [1 renders](_out/neighborhood/food_street/food-and-props-kit.png) |
+| 早市生鲜摊 | [market](_out/neighborhood/market/market.blend) | [2 renders](_out/neighborhood/market/market-overview.png) |
+| 邻里花店 | [market](_out/neighborhood/market/market.blend) | [2 renders](_out/neighborhood/market/flower-shop-overview.png) |
+| 果蔬和花艺图录 | Preview only / 仅预览 | [2 renders](_out/neighborhood/market/produce-catalog.png) |
+| 公交站亭与骑行 | [transit](_out/neighborhood/transit/transit.blend) | [3 renders](_out/neighborhood/transit/bus-stop-overview.png) |
+| 城市公交车内饰剖面 | [transit](_out/neighborhood/transit/transit.blend) | [3 renders](_out/neighborhood/transit/bus-interior-overview.png) |
+| 交通器具图录 | [transit](_out/neighborhood/transit/transit.blend) | [11 renders](_out/neighborhood/transit/commuter-props-overview.png) |
+| 缝纫与旧物修复 | [hobby-studio](_out/neighborhood/hobby/hobby-studio.blend) | [3 renders](_out/neighborhood/hobby/hobby-overview.png) |
+| 缝纫与修复物件图录 | Preview only / 仅预览 | [2 renders](_out/neighborhood/hobby/sewing-kit.png) |
+| 旧街店面与住家入口 | [street-modules](_out/neighborhood/street_modules/street-modules.blend) | [3 renders](_out/neighborhood/street_modules/lane-overview.png) |
+| 社区喝茶休憩角 | [street-modules](_out/neighborhood/street_modules/street-modules.blend) | [2 renders](_out/neighborhood/street_modules/courtyard-overview.png) |
+| 街道模块与日常用品 | Preview only / 仅预览 | [1 renders](_out/neighborhood/street_modules/street-props-catalog.png) |
+| 理发店｜完整场景 | [barbershop](_out/neighborhood/barbershop/barbershop.blend) | [3 renders](_out/neighborhood/barbershop/barbershop-overview.png) |
+| 理发小物件图录 | [barbershop](_out/neighborhood/barbershop/barbershop.blend) | [1 renders](_out/neighborhood/barbershop/grooming-props-catalog.png) |
+| 理发家具图录 | [barbershop](_out/neighborhood/barbershop/barbershop.blend) | [1 renders](_out/neighborhood/barbershop/barber-furniture-catalog.png) |
+| 照相馆｜完整场景 | [photo-studio](_out/neighborhood/photo_studio/photo-studio.blend) | [1 renders](_out/neighborhood/photo_studio/studio-overview.png) |
+| 布景和摄影机位 | [photo-studio](_out/neighborhood/photo_studio/photo-studio.blend) | [1 renders](_out/neighborhood/photo_studio/portrait-equipment-detail.png) |
+| 照片打印台 | [photo-studio](_out/neighborhood/photo_studio/photo-studio.blend) | [1 renders](_out/neighborhood/photo_studio/print-counter-detail.png) |
+| 摄影单件图录 | [photo-studio](_out/neighborhood/photo_studio/photo-studio.blend) | [1 renders](_out/neighborhood/photo_studio/photo-small-objects.png) |
+| 糕点售卖与制作 | [neighborhood-bakery](_out/neighborhood/bakery/neighborhood-bakery.blend) | [4 renders](_out/neighborhood/bakery/bakery-overview.png) |
+| 面包糕点图录 | [neighborhood-bakery](_out/neighborhood/bakery/neighborhood-bakery.blend) | [1 renders](_out/neighborhood/bakery/bread-pastry-catalog.png) |
+| 包装与工具图录 | [neighborhood-bakery](_out/neighborhood/bakery/neighborhood-bakery.blend) | [1 renders](_out/neighborhood/bakery/packaging-tools-catalog.png) |
+| 书报文具店 | [neighborhood-bookshop](_out/neighborhood/bookshop/neighborhood-bookshop.blend) | [3 renders](_out/neighborhood/bookshop/overview.png) |
+| 街边报刊亭 | [neighborhood-bookshop](_out/neighborhood/bookshop/neighborhood-bookshop.blend) | [1 renders](_out/neighborhood/bookshop/newsstand-overview.png) |
+| 书籍与文具图录 | [neighborhood-bookshop](_out/neighborhood/bookshop/neighborhood-bookshop.blend) | [1 renders](_out/neighborhood/bookshop/books-and-stationery-kit.png) |
+| 修车铺 | [bike-repair](_out/neighborhood/bike_repair/bike-repair.blend) | [3 renders](_out/neighborhood/bike_repair/bike-repair-overview.png) |
+| 修理及小工具图录 | [bike-repair](_out/neighborhood/bike_repair/bike-repair.blend) | [2 renders](_out/neighborhood/bike_repair/bike-repair-props.png) |
+| 茶叶铺与试茶角 | [tea-shop](_out/neighborhood/tea_shop/tea-shop.blend) | [3 renders](_out/neighborhood/tea_shop/tea-shop-overview.png) |
+| 茶叶及茶具图录 | [tea-shop](_out/neighborhood/tea_shop/tea-shop.blend) | [1 renders](_out/neighborhood/tea_shop/tea-goods-catalog.png) |
+| 包装与茶工具图录 | [tea-shop](_out/neighborhood/tea_shop/tea-shop.blend) | [1 renders](_out/neighborhood/tea_shop/tea-packing-tools-catalog.png) |
+
+
+## Shopping Mall / 商场
+
+| Gallery / 展项 | Editable Blender file / 模型 | Render / 图 |
+|---|---|---|
+| 双层中庭 | [mall-atrium](_out/mall/atrium/mall-atrium.blend) | [1 renders](_out/mall/atrium/atrium-overview.png) |
+| 双扶梯与通行 | [mall-atrium](_out/mall/atrium/mall-atrium.blend) | [1 renders](_out/mall/atrium/escalator-detail.png) |
+| 建筑拼接模块 | [mall-atrium](_out/mall/atrium/mall-atrium.blend) | [1 renders](_out/mall/atrium/architecture-kit.png) |
+| 公共设施图录 | [mall-atrium](_out/mall/atrium/mall-atrium.blend) | [1 renders](_out/mall/atrium/public-amenities.png) |
+| 服装店与试衣间 | [fashion-shop](_out/mall/fashion/fashion-shop.blend) | [4 renders](_out/mall/fashion/fashion-shop-overview.png) |
+| 服装图录 | [fashion-shop](_out/mall/fashion/fashion-shop.blend) | [1 renders](_out/mall/fashion/fashion-clothing-catalog.png) |
+| 鞋帽与配饰 | [fashion-shop](_out/mall/fashion/fashion-shop.blend) | [1 renders](_out/mall/fashion/fashion-accessories-catalog.png) |
+| 货架和收银台升级 | [fashion-shop](_out/mall/fashion/fashion-shop.blend) | [1 renders](_out/mall/fashion/fashion-upgrades-catalog.png) |
+| 数码实体店 | [electronics](_out/mall/electronics/electronics.blend) | [3 renders](_out/mall/electronics/electronics-overview.png) |
+| 电子小物件图录 | [electronics](_out/mall/electronics/electronics.blend) | [3 renders](_out/mall/electronics/electronics-props.png) |
+| 体验桌与收银升级 | [electronics](_out/mall/electronics/electronics.blend) | [1 renders](_out/mall/electronics/upgrade-tiers.png) |
+| 玩具店全景 | [mall-toy-shop](_out/mall/toy_shop/mall-toy-shop.blend) | [3 renders](_out/mall/toy_shop/overview.png) |
+| 原创毛绒玩具 | [mall-toy-shop](_out/mall/toy_shop/mall-toy-shop.blend) | [1 renders](_out/mall/toy_shop/plush-catalogue.png) |
+| 木制玩具及迷你家具 | [mall-toy-shop](_out/mall/toy_shop/mall-toy-shop.blend) | [1 renders](_out/mall/toy_shop/wooden-toy-catalogue.png) |
+| 展架三级升级 | [mall-toy-shop](_out/mall/toy_shop/mall-toy-shop.blend) | [1 renders](_out/mall/toy_shop/shelf-upgrade-0-1-2.png) |
+| 放映厅 | [cinema](_out/mall/cinema/cinema.blend) | [2 renders](_out/mall/cinema/cinema-auditorium-overview.png) |
+| 候场与售票小食 | [cinema](_out/mall/cinema/cinema.blend) | [2 renders](_out/mall/cinema/cinema-lobby-overview.png) |
+| 电影院小物件 | [cinema](_out/mall/cinema/cinema.blend) | [1 renders](_out/mall/cinema/cinema-props-catalog.png) |
+| 座椅和购票机升级 | [cinema](_out/mall/cinema/cinema.blend) | [1 renders](_out/mall/cinema/cinema-equipment-upgrades.png) |
+| 双档口与共享用餐区 | [mall-food-court](_out/mall/food_court/mall-food-court.blend) | [4 renders](_out/mall/food_court/food-court-overview.png) |
+| 档口设备升级 | [mall-food-court](_out/mall/food_court/mall-food-court.blend) | [1 renders](_out/mall/food_court/vendor-upgrades.png) |
+| 餐食饮料与托盘 | [mall-food-court](_out/mall/food_court/mall-food-court.blend) | [1 renders](_out/mall/food_court/food-drink-catalog.png) |
+
+
+## Planning Office / 办公室
+
+| Gallery / 展项 | Editable Blender file / 模型 | Render / 图 |
+|---|---|---|
+| 完整大楼（中部规划办公层） | [planning-office](_out/office/planning_office/planning-office.blend) | [1 renders](_out/office/planning_office/tower-exterior.png) |
+| 办公室结构剖面（展示用） | [planning-office](_out/office/planning_office/planning-office.blend) | [1 renders](_out/office/planning_office/office-cutaway-overview.png) |
+| 四面真实玻璃 / 四方向观察 | [planning-office](_out/office/planning_office/planning-office.blend) | [4 renders](_out/office/planning_office/eye-south.png) |
+| 城市沙盘规划桌 | [planning-office](_out/office/planning_office/planning-office.blend) | [1 renders](_out/office/planning_office/city-model-detail.png) |
+| 物件图录 | [planning-office](_out/office/planning_office/planning-office.blend) | [1 renders](_out/office/planning_office/physical-props-kit.png) |
+
+
+## Town / 城镇基础设施
+
+| Gallery / 展项 | Editable Blender file / 模型 | Render / 图 |
+|---|---|---|
+| 可拼接道路街区 | [roads](_out/town/roads/roads.blend) | [3 renders](_out/town/roads/connected-roads.png) |
+| 道路模块图录 | [roads](_out/town/roads/roads.blend) | [1 renders](_out/town/roads/road-module-catalog.png) |
+| 街道公共设施 | [roads](_out/town/roads/roads.blend) | [2 renders](_out/town/roads/street-furniture.png) |
+| 普通公寓卧室 | [residential-expansion](_out/town/residential/residential-expansion.blend) | [1 renders](_out/town/residential/bedroom.png) |
+| 公寓盥洗室 | [residential-expansion](_out/town/residential/residential-expansion.blend) | [1 renders](_out/town/residential/bathroom.png) |
+| 阳台角落 | [residential-expansion](_out/town/residential/residential-expansion.blend) | [1 renders](_out/town/residential/balcony.png) |
+| 公寓入口和楼梯间 | [residential-expansion](_out/town/residential/residential-expansion.blend) | [1 renders](_out/town/residential/entry-stairs.png) |
+| 家具升级形态 | [residential-expansion](_out/town/residential/residential-expansion.blend) | [1 renders](_out/town/residential/residential-upgrades.png) |
+| 社区邮政服务 | [community-services](_out/town/community/community-services.blend) | [2 renders](_out/town/community/community-postal-overview.png) |
+| 社区诊所候诊接待 | [community-services](_out/town/community/community-services.blend) | [2 renders](_out/town/community/community-clinic-overview.png) |
+| 邮政小物件 | [community-services](_out/town/community/community-services.blend) | [1 renders](_out/town/community/community-postal-catalog.png) |
+| 公用家具图录 | [community-services](_out/town/community/community-services.blend) | [1 renders](_out/town/community/community-furniture-catalog.png) |
+| 社区电玩城 | [town-leisure](_out/town/leisure/town-leisure.blend) | [2 renders](_out/town/leisure/arcade-overview.png) |
+| 温暖的网咖 | [town-leisure](_out/town/leisure/town-leisure.blend) | [2 renders](_out/town/leisure/internet-cafe-overview.png) |
+| 娱乐设施图录 | [town-leisure](_out/town/leisure/town-leisure.blend) | [1 renders](_out/town/leisure/equipment-catalogue.png) |
+| 网咖工位升级 | [town-leisure](_out/town/leisure/town-leisure.blend) | [1 renders](_out/town/leisure/workstation-upgrade-0-1-2.png) |
+| 物流收发站 | [town-logistics-hub](_out/town/logistics/town-logistics-hub.blend) | [3 renders](_out/town/logistics/logistics-overview.png) |
+| 打包与货架升级 | [town-logistics-hub](_out/town/logistics/town-logistics-hub.blend) | [1 renders](_out/town/logistics/logistics-upgrades.png) |
+| 包裹和小工具图录 | [town-logistics-hub](_out/town/logistics/town-logistics-hub.blend) | [1 renders](_out/town/logistics/parcel-tools-catalog.png) |
+| 绿道与河岸步行桥 | [riverside](_out/town/riverside/riverside.blend) | [2 renders](_out/town/riverside/riverside-overview.png) |
+| 口袋公园 | [riverside](_out/town/riverside/riverside.blend) | [1 renders](_out/town/riverside/riverside-pocket-park.png) |
+| 景观小物图录 | [riverside](_out/town/riverside/riverside.blend) | [1 renders](_out/town/riverside/riverside-landscape-catalog.png) |
+| 桥和河岸模块图录 | [riverside](_out/town/riverside/riverside.blend) | [1 renders](_out/town/riverside/riverside-modules-catalog.png) |
+| 街边小店 · 外观 | [building-shells](_out/town/building_shells/building-shells.blend) | [1 renders](_out/town/building_shells/shop-exterior.png) |
+| 街边小店 · 拆顶 | [building-shells](_out/town/building_shells/building-shells.blend) | [1 renders](_out/town/building_shells/shop-cutaway.png) |
+| 校园附楼 · 外观 | [building-shells](_out/town/building_shells/building-shells.blend) | [1 renders](_out/town/building_shells/school-exterior.png) |
+| 校园附楼 · 拆顶 | [building-shells](_out/town/building_shells/building-shells.blend) | [1 renders](_out/town/building_shells/school-cutaway.png) |
+| 小型商场 · 外观 | [building-shells](_out/town/building_shells/building-shells.blend) | [1 renders](_out/town/building_shells/mall-exterior.png) |
+| 小型商场 · 拆顶 | [building-shells](_out/town/building_shells/building-shells.blend) | [1 renders](_out/town/building_shells/mall-cutaway.png) |
+| 立面基础构件 | [building-shells](_out/town/building_shells/building-shells.blend) | [1 renders](_out/town/building_shells/facade-components.png) |
+| 带庭院独栋 | [town-housing-types](_out/town/housing_types/town-housing-types.blend) | [2 renders](_out/town/housing_types/detached-house-overview.png) |
+| 联排住宅 | [town-housing-types](_out/town/housing_types/town-housing-types.blend) | [1 renders](_out/town/housing_types/rowhomes-overview.png) |
+| 三层公寓楼 | [town-housing-types](_out/town/housing_types/town-housing-types.blend) | [2 renders](_out/town/housing_types/apartment-overview.png) |
+| 住宅拆顶结构 | [town-housing-types](_out/town/housing_types/town-housing-types.blend) | [1 renders](_out/town/housing_types/apartment-roof-off.png) |
+| 住宅构件图录 | [town-housing-types](_out/town/housing_types/town-housing-types.blend) | [1 renders](_out/town/housing_types/modular-housing-components.png) |
+| 六类交通工具 | [vehicles](_out/town/vehicles/vehicles.blend) | [4 renders](_out/town/vehicles/fleet-overview.png) |
+| 停车场 | [vehicles](_out/town/vehicles/vehicles.blend) | [1 renders](_out/town/vehicles/parking-lot.png) |
+| 公交候车站 | [vehicles](_out/town/vehicles/vehicles.blend) | [2 renders](_out/town/vehicles/bus-waiting-station.png) |
+| 社区图书馆 | [public-facilities](_out/town/public_facilities/public-facilities.blend) | [2 renders](_out/town/public_facilities/public-library-overview.png) |
+| 社区体育馆 | [public-facilities](_out/town/public_facilities/public-facilities.blend) | [2 renders](_out/town/public_facilities/public-sport-overview.png) |
+| 公共卫生间 | [public-facilities](_out/town/public_facilities/public-facilities.blend) | [1 renders](_out/town/public_facilities/public-restroom-overview.png) |
+| 垃圾分类站 | [public-facilities](_out/town/public_facilities/public-facilities.blend) | [1 renders](_out/town/public_facilities/public-recycling-overview.png) |
+| 图书馆设备图录 | [public-facilities](_out/town/public_facilities/public-facilities.blend) | [1 renders](_out/town/public_facilities/public-library-catalog.png) |
+| 公共服务组件 | [public-facilities](_out/town/public_facilities/public-facilities.blend) | [1 renders](_out/town/public_facilities/public-services-catalog.png) |
+| 生鲜批发市场 | [town-supply-facilities](_out/town/supply_facilities/town-supply-facilities.blend) | [2 renders](_out/town/supply_facilities/market-overview.png) |
+| 仓库与市政服务站 | [town-supply-facilities](_out/town/supply_facilities/town-supply-facilities.blend) | [2 renders](_out/town/supply_facilities/stockroom-site-overview.png) |
+| 市场和仓储组件 | [town-supply-facilities](_out/town/supply_facilities/town-supply-facilities.blend) | [1 renders](_out/town/supply_facilities/supply-module-catalog.png) |
+| 10米混合地块 | [land_modules](_out/town/land_modules/land_modules.blend) | [2 renders](_out/town/land_modules/land-parcel-overview.png) |
+| 高差花园地块 | [land_modules](_out/town/land_modules/land_modules.blend) | [1 renders](_out/town/land_modules/land-terrace-overview.png) |
+| 地表铺装图录 | [land_modules](_out/town/land_modules/land_modules.blend) | [1 renders](_out/town/land_modules/land-surface-catalog.png) |
+| 边界和绿化组件 | [land_modules](_out/town/land_modules/land_modules.blend) | [1 renders](_out/town/land_modules/land-boundary-catalog.png) |
+| 坡道和栈道组件 | [land_modules](_out/town/land_modules/land_modules.blend) | [1 renders](_out/town/land_modules/land-access-catalog.png) |
+| 跨路天桥 | [town-pedestrian-overpass](_out/town/pedestrian_overpass/town-pedestrian-overpass.blend) | [2 renders](_out/town/pedestrian_overpass/overpass-overview.png) |
+| 桥梁与接入模块 | [town-pedestrian-overpass](_out/town/pedestrian_overpass/town-pedestrian-overpass.blend) | [1 renders](_out/town/pedestrian_overpass/overpass-module-catalog.png) |
+| 标准街道绿化 | [urban-greenery](_out/town/urban_greenery/urban-greenery.blend) | [2 renders](_out/town/urban_greenery/standard-street-greenery.png) |
+| 宽路隔离带 | [urban-greenery](_out/town/urban_greenery/urban-greenery.blend) | [3 renders](_out/town/urban_greenery/wide-median-street.png) |
+| 树木与绿化组件 | [urban-greenery](_out/town/urban_greenery/urban-greenery.blend) | [3 renders](_out/town/urban_greenery/greenery-catalog.png) |
+| 中央绿化带图录 | [urban-greenery](_out/town/urban_greenery/urban-greenery.blend) | [1 renders](_out/town/urban_greenery/median-kit-catalog.png) |
+| 喷泉广场 | [civic-plaza](_out/town/civic_plaza/civic-plaza.blend) | [1 renders](_out/town/civic_plaza/fountain-plaza.png) |
+| 活动广场 | [civic-plaza](_out/town/civic_plaza/civic-plaza.blend) | [1 renders](_out/town/civic_plaza/event-plaza.png) |
+| 喷泉细节 | [civic-plaza](_out/town/civic_plaza/civic-plaza.blend) | [1 renders](_out/town/civic_plaza/fountain-detail.png) |
+| 开放凉亭 | [civic-plaza](_out/town/civic_plaza/civic-plaza.blend) | [1 renders](_out/town/civic_plaza/gazebo-detail.png) |
+| 广场配套构件 | [civic-plaza](_out/town/civic_plaza/civic-plaza.blend) | [1 renders](_out/town/civic_plaza/plaza-props.png) |
+| 双地块院落 | [community_courtyards](_out/town/community_courtyards/community_courtyards.blend) | [1 renders](_out/town/community_courtyards/courtyards-connected.png) |
+| 儿童游乐场 | [community_courtyards](_out/town/community_courtyards/community_courtyards.blend) | [1 renders](_out/town/community_courtyards/courtyards-play-overview.png) |
+| 生活院落 | [community_courtyards](_out/town/community_courtyards/community_courtyards.blend) | [1 renders](_out/town/community_courtyards/courtyards-daily-overview.png) |
+| 游乐器材 | [community_courtyards](_out/town/community_courtyards/community_courtyards.blend) | [1 renders](_out/town/community_courtyards/courtyards-play-catalog.png) |
+| 健身器材 | [community_courtyards](_out/town/community_courtyards/community_courtyards.blend) | [1 renders](_out/town/community_courtyards/courtyards-fitness-catalog.png) |
+| 晾晒与休息组件 | [community_courtyards](_out/town/community_courtyards/community_courtyards.blend) | [1 renders](_out/town/community_courtyards/courtyards-laundry-catalog.png) |
+| 公交总站 | [transit-interchange](_out/town/transit_interchange/transit-interchange.blend) | [2 renders](_out/town/transit_interchange/transit-terminal-overview.png) |
+| 出租车与车棚接驳 | [transit-interchange](_out/town/transit_interchange/transit-interchange.blend) | [2 renders](_out/town/transit_interchange/transit-transfer-overview.png) |
+| 车站及接驳组件 | [transit-interchange](_out/town/transit_interchange/transit-interchange.blend) | [1 renders](_out/town/transit_interchange/transit-components.png) |
+
+
+## Static composition example / 静态组合示例
+
+[CozyTown-Static-Example.blend](examples/CozyTown-Static-Example.blend) · [Direct-open notes](examples/README.md) · [Overview](docs/media/town-release/world-overview.png). This composition is separate from the independent pack and gallery counts.

@@ -1,22 +1,28 @@
-# v1.2.0 · Release / 发行说明
+# Release notes / 版本说明
 
-## Verification
-- 38 editable Blender files reopened in Blender 4.5.13 LTS with automatic script execution disabled. No linked Blender libraries, external file images or text-script datablocks found. Render output paths were normalized to relative paths on candidate copies.
-- The two font-bearing files now use Campus Sans SC, a renamed OFL static bold display subset. Original system font binaries were removed. 34 text objects produced non-empty geometry; rendered representative CJK glyphs were visually checked after removing intersecting contours.
-- 7 GLB v2 examples checked for valid headers and embedded rather than external resource references. Original R4 export is not a comprehensive engine/material compatibility test.
-- Actual Windows launcher gallery self-test loaded 48 entries and 134 preview images. Existing render previews are illustrative; the two affected labels' replacement typography can differ. All previous original previews remain unmodified. Material preview, full-runtime game, every combination of collection or external engine, and the original procedural generation workflow are not exhaustively tested on a different machine.
-- The editable Blender models and display library are packaged independently of earlier working directories and original game projects. The original workspaces, cached builds, old archives, source logs, private plans, preview videos, walkthroughs, and external dependencies are excluded.
+## v2.0.0 — Modular Town PBR Asset Pack
 
-## Font change
-Source font metadata: Noto Sans SC version 2.04, Adobe copyright, OFL 1.1. Modified using FontTools 4.65 and skia-pathops 0.9.2: instantiate wght=700, rename, subset to 219 glyphs (existing labels + basic Latin), remove overlapping contours and hints. The font subset is not a complete Chinese font. See THIRD_PARTY.md for source, attribution, and separate licensing.
+本次是此前校园资产库的扩充，不是全新独立仓库。原 v1.2.0 校园文件、许可和历史版本保留。
 
-## Distribution boundary
-This is the v1.2.0 curated asset release, not a claim that all artwork is exclusively copyrightable. License asset rights only to the extent the author can grant them. License terms are in LICENSE.md and licenses/. No third-party tools are bundled. Do not distribute surrounding workstation preparation files.
+### New in v2.0.0
 
+- **Neighborhood** — 13 editable native files, 36 gallery exhibits, 79 original renders.
+- **Mall** — 6 editable native files, 22 gallery exhibits, 36 original renders.
+- **Office** — 1 editable native file, 5 gallery exhibits, 8 original renders.
+- **Town** — 17 editable native files, 72 gallery exhibits, 101 original renders.
+- Unified local viewer: 183 exhibits and 358 original render references, including the original campus gallery. Gallery rows may share a source model or be image-only.
+- Original campus 38 Blender files and 7 GLB samples are retained: total 75 independent native model files.
+- One optional static native town combination is provided separately in `examples/` (excluded from the 75 independent file count). Its embedded script texts were removed, drivers baked and local paths sanitized. Direct reopening and geometry/material count parity were verified.
+- New previews are actual render outputs of the authored asset meshes. Combination example previews show larger real Blender compositions, not a playable game.
 
-## v1.1.0 addition
-R9 adds five standalone lifestyle-space displays in four editable Blender files, with 17 curated images and four relative-path model manifests. The 34-file reopen/dependency/font checks cover the full candidate. R9 files contain no non-builtin font datablocks; cafeteria Chinese labels are original modeled outlines from Noto Sans SC (OFL 1.1). Five R9 display collections checked via the real viewer helper; actual GUI checked on the instance-heavy supermarket and infirmary. The earlier v1.0.0 candidate remains untouched.
+### Checks / 验证
 
+- The exact 37 new independent Blender files were inspected for linked libraries, external file images and external fonts; none found. Asset collections, distinct display compositions and manifests are authored for reuse.
+- Local Windows viewer catalog validation decoded all 358 preview images and verified all 72 referenced model paths. Representative native Blender opening/collection tests passed for each of the five thematic packs, including dotted asset collection names.
+- Existing published campus font subset remains OFL 1.1 with its license and attribution. Original art assets are CC BY 4.0, viewer code MIT, not a blanket license for third-party materials.
 
-## v1.2.0 addition
-R10 adds seven outdoor dioramas in four editable Blender files, with 25 curated images and four additional relative-path asset manifests. A landmarks: 17 new marked collections (16 components/variants, one composite), three displays, three reused sets; B garden: 22 marked new sets (13 components, one base, seven compositions, one scene), eight reused sets; C outdoor exercise: 13 new modules plus four reused; D outdoor life: 12 new prototypes, seven reused and additional variants, 25 marked collections. These categories are not summed as unique props. Each is a fictitious, static model display, not a functional or engine-tested real campus. Representative instance-based vignettes from each group were checked in actual Blender GUI. The full 38-file reopen check found no external image or linked library references, no executable text blocks and no newly embedded fonts. A lettering is Noto Sans SC-derived mesh geometry, retaining previous OFL notices. All other license scopes stay unchanged.
+Full scope: [README.md](README.md), [ASSET_CATALOG.md](ASSET_CATALOG.md), [LICENSE.md](LICENSE.md), [THIRD_PARTY.md](THIRD_PARTY.md). See [v1.2.0 campus notes](docs/campus-release-notes-v1.2.0.md) for the previous release's historical verification.
+
+### Limitations
+
+This is a reusable, editable model and display-render release. It does not distribute the unfinished first-person runtime, private project files, generation scripts, SDKs, or logs. Game engine integration, collision/navmesh setup and material conversion require project-specific work. Modular joints should be checked when recombining packs. The code involved in generating artistic assets is not a requirement for using the native Blender files.

@@ -1,0 +1,1223 @@
+{
+  "units": "m",
+  "axis": "+Z up",
+  "source": "src/roads.py",
+  "notes": "Exact 10m square snap cells; 6m lane width, road z=.08, walkway z=.18, static visuals. See snap-qa.json for actual measured road boundary intervals.",
+  "assets": {
+    "road_straight_tier0": {
+      "collection": "TownRoad_road_straight_tier0",
+      "kind": "standalone",
+      "min_m": [
+        -5.0,
+        -5.0,
+        0.0
+      ],
+      "max_m": [
+        5.0,
+        5.0,
+        0.193
+      ],
+      "size_m": [
+        10.0,
+        10.0,
+        0.193
+      ],
+      "evaluated_parts": 32,
+      "evaluated_triangles": 1440,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | curb",
+        "TownRoad | gutter",
+        "TownRoad | ivory",
+        "TownRoad | lane_old",
+        "TownRoad | pave2"
+      ]
+    },
+    "road_straight_tier1": {
+      "collection": "TownRoad_road_straight_tier1",
+      "kind": "variant",
+      "min_m": [
+        -5.0,
+        -5.0,
+        0.0
+      ],
+      "max_m": [
+        5.0,
+        5.0,
+        0.193
+      ],
+      "size_m": [
+        10.0,
+        10.0,
+        0.193
+      ],
+      "evaluated_parts": 195,
+      "evaluated_triangles": 32436,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | curb",
+        "TownRoad | gutter",
+        "TownRoad | ivory",
+        "TownRoad | lane",
+        "TownRoad | mark",
+        "TownRoad | pave",
+        "TownRoad | pave2"
+      ]
+    },
+    "road_straight_tier2": {
+      "collection": "TownRoad_road_straight_tier2",
+      "kind": "variant",
+      "min_m": [
+        -5.0,
+        -5.0,
+        0.0
+      ],
+      "max_m": [
+        5.0,
+        5.0,
+        0.196
+      ],
+      "size_m": [
+        10.0,
+        10.0,
+        0.196
+      ],
+      "evaluated_parts": 441,
+      "evaluated_triangles": 78684,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | amber",
+        "TownRoad | curb",
+        "TownRoad | deep",
+        "TownRoad | gold",
+        "TownRoad | gutter",
+        "TownRoad | ivory",
+        "TownRoad | lane_new",
+        "TownRoad | mark",
+        "TownRoad | pave",
+        "TownRoad | pave2",
+        "TownRoad | steel"
+      ]
+    },
+    "road_corner_NE": {
+      "collection": "TownRoad_road_corner_NE",
+      "kind": "standalone",
+      "min_m": [
+        -5.0,
+        -5.0,
+        0.0
+      ],
+      "max_m": [
+        5.0,
+        5.0,
+        0.193
+      ],
+      "size_m": [
+        10.0,
+        10.0,
+        0.193
+      ],
+      "evaluated_parts": 192,
+      "evaluated_triangles": 31872,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | curb",
+        "TownRoad | gutter",
+        "TownRoad | ivory",
+        "TownRoad | lane",
+        "TownRoad | mark",
+        "TownRoad | pave",
+        "TownRoad | pave2"
+      ]
+    },
+    "road_t_intersection_NEW": {
+      "collection": "TownRoad_road_t_intersection_NEW",
+      "kind": "standalone",
+      "min_m": [
+        -5.0,
+        -5.0,
+        0.0
+      ],
+      "max_m": [
+        5.0,
+        5.0,
+        0.193
+      ],
+      "size_m": [
+        10.0,
+        10.0,
+        0.193
+      ],
+      "evaluated_parts": 143,
+      "evaluated_triangles": 23188,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | curb",
+        "TownRoad | gutter",
+        "TownRoad | ivory",
+        "TownRoad | lane",
+        "TownRoad | mark",
+        "TownRoad | pave",
+        "TownRoad | pave2"
+      ]
+    },
+    "road_cross_intersection": {
+      "collection": "TownRoad_road_cross_intersection",
+      "kind": "standalone",
+      "min_m": [
+        -5.0,
+        -5.0,
+        0.0
+      ],
+      "max_m": [
+        5.0,
+        5.0,
+        0.193
+      ],
+      "size_m": [
+        10.0,
+        10.0,
+        0.193
+      ],
+      "evaluated_parts": 94,
+      "evaluated_triangles": 14504,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | curb",
+        "TownRoad | gutter",
+        "TownRoad | ivory",
+        "TownRoad | lane",
+        "TownRoad | mark",
+        "TownRoad | pave",
+        "TownRoad | pave2"
+      ]
+    },
+    "road_zebra_crossing": {
+      "collection": "TownRoad_road_zebra_crossing",
+      "kind": "standalone",
+      "min_m": [
+        -5.0,
+        -5.0,
+        0.0
+      ],
+      "max_m": [
+        5.0,
+        5.0,
+        0.2
+      ],
+      "size_m": [
+        10.0,
+        10.0,
+        0.2
+      ],
+      "evaluated_parts": 303,
+      "evaluated_triangles": 91492,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | amber",
+        "TownRoad | curb",
+        "TownRoad | gold",
+        "TownRoad | gutter",
+        "TownRoad | ivory",
+        "TownRoad | lane",
+        "TownRoad | mark",
+        "TownRoad | pave",
+        "TownRoad | pave2"
+      ]
+    },
+    "road_bus_stop_curb": {
+      "collection": "TownRoad_road_bus_stop_curb",
+      "kind": "standalone",
+      "min_m": [
+        -5.0,
+        -5.0,
+        0.0
+      ],
+      "max_m": [
+        5.0,
+        5.0,
+        0.2
+      ],
+      "size_m": [
+        10.0,
+        10.0,
+        0.2
+      ],
+      "evaluated_parts": 316,
+      "evaluated_triangles": 89744,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | amber",
+        "TownRoad | curb",
+        "TownRoad | gold",
+        "TownRoad | gutter",
+        "TownRoad | ivory",
+        "TownRoad | lane",
+        "TownRoad | mark",
+        "TownRoad | pave",
+        "TownRoad | pave2"
+      ]
+    },
+    "parking_bays": {
+      "collection": "TownRoad_parking_bays",
+      "kind": "standalone",
+      "min_m": [
+        -5.0,
+        -5.0,
+        0.0
+      ],
+      "max_m": [
+        5.0,
+        5.0,
+        0.193
+      ],
+      "size_m": [
+        10.0,
+        10.0,
+        0.193
+      ],
+      "evaluated_parts": 114,
+      "evaluated_triangles": 16152,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | curb",
+        "TownRoad | gutter",
+        "TownRoad | ivory",
+        "TownRoad | lane",
+        "TownRoad | mark",
+        "TownRoad | pave",
+        "TownRoad | pave2"
+      ]
+    },
+    "paving_basic": {
+      "collection": "TownRoad_paving_basic",
+      "kind": "standalone",
+      "min_m": [
+        -1.0,
+        -1.0,
+        0.0
+      ],
+      "max_m": [
+        1.0,
+        1.0,
+        0.18
+      ],
+      "size_m": [
+        2.0,
+        2.0,
+        0.18
+      ],
+      "evaluated_parts": 2,
+      "evaluated_triangles": 24,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | ivory",
+        "TownRoad | pave2"
+      ]
+    },
+    "paving_tiled": {
+      "collection": "TownRoad_paving_tiled",
+      "kind": "variant",
+      "min_m": [
+        -1.0,
+        -1.0,
+        0.0
+      ],
+      "max_m": [
+        1.0,
+        1.0,
+        0.18
+      ],
+      "size_m": [
+        2.0,
+        2.0,
+        0.18
+      ],
+      "evaluated_parts": 18,
+      "evaluated_triangles": 3032,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | gutter",
+        "TownRoad | ivory",
+        "TownRoad | pave",
+        "TownRoad | pave2"
+      ]
+    },
+    "paving_tactile": {
+      "collection": "TownRoad_paving_tactile",
+      "kind": "variant",
+      "min_m": [
+        -1.0,
+        -1.0,
+        0.0
+      ],
+      "max_m": [
+        1.0,
+        1.0,
+        0.2
+      ],
+      "size_m": [
+        2.0,
+        2.0,
+        0.2
+      ],
+      "evaluated_parts": 73,
+      "evaluated_triangles": 30652,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | amber",
+        "TownRoad | gold",
+        "TownRoad | gutter",
+        "TownRoad | ivory",
+        "TownRoad | pave",
+        "TownRoad | pave2"
+      ]
+    },
+    "curb_straight": {
+      "collection": "TownRoad_curb_straight",
+      "kind": "standalone",
+      "min_m": [
+        -0.12,
+        -1.0,
+        0.0
+      ],
+      "max_m": [
+        0.12,
+        1.0,
+        0.193
+      ],
+      "size_m": [
+        0.24,
+        2.0,
+        0.193
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 212,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | curb",
+        "TownRoad | gutter",
+        "TownRoad | ivory"
+      ]
+    },
+    "curb_corner": {
+      "collection": "TownRoad_curb_corner",
+      "kind": "standalone",
+      "min_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_m": [
+        0.96,
+        0.96,
+        0.192
+      ],
+      "size_m": [
+        0.96,
+        0.96,
+        0.192
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 388,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | curb",
+        "TownRoad | ivory"
+      ]
+    },
+    "access_ramp": {
+      "collection": "TownRoad_access_ramp",
+      "kind": "standalone",
+      "min_m": [
+        -0.75,
+        -0.78,
+        0.0
+      ],
+      "max_m": [
+        1.2,
+        0.78,
+        0.2
+      ],
+      "size_m": [
+        1.95,
+        1.56,
+        0.2
+      ],
+      "evaluated_parts": 40,
+      "evaluated_triangles": 18512,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | amber",
+        "TownRoad | gold",
+        "TownRoad | ivory",
+        "TownRoad | pave2"
+      ]
+    },
+    "tactile_tile": {
+      "collection": "TownRoad_tactile_tile",
+      "kind": "standalone",
+      "min_m": [
+        -0.3,
+        -0.3,
+        0.0
+      ],
+      "max_m": [
+        0.3,
+        0.3,
+        0.02
+      ],
+      "size_m": [
+        0.6,
+        0.6,
+        0.02
+      ],
+      "evaluated_parts": 26,
+      "evaluated_triangles": 12888,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | amber",
+        "TownRoad | gold"
+      ]
+    },
+    "zebra_marking": {
+      "collection": "TownRoad_zebra_marking",
+      "kind": "standalone",
+      "min_m": [
+        -2.735,
+        -0.74,
+        0.0
+      ],
+      "max_m": [
+        2.735,
+        0.74,
+        0.004
+      ],
+      "size_m": [
+        5.47,
+        1.48,
+        0.004
+      ],
+      "evaluated_parts": 9,
+      "evaluated_triangles": 1692,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | mark"
+      ]
+    },
+    "parking_marking": {
+      "collection": "TownRoad_parking_marking",
+      "kind": "standalone",
+      "min_m": [
+        -1.295,
+        -2.4,
+        0.0
+      ],
+      "max_m": [
+        1.295,
+        2.45,
+        0.004
+      ],
+      "size_m": [
+        2.59,
+        4.85,
+        0.004
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 564,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | mark"
+      ]
+    },
+    "drain_grate": {
+      "collection": "TownRoad_drain_grate",
+      "kind": "standalone",
+      "min_m": [
+        -0.27,
+        -0.17,
+        0.0
+      ],
+      "max_m": [
+        0.27,
+        0.17,
+        0.077
+      ],
+      "size_m": [
+        0.54,
+        0.34,
+        0.077
+      ],
+      "evaluated_parts": 14,
+      "evaluated_triangles": 2632,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | black",
+        "TownRoad | deep",
+        "TownRoad | steel"
+      ]
+    },
+    "manhole": {
+      "collection": "TownRoad_manhole",
+      "kind": "standalone",
+      "min_m": [
+        -0.3,
+        -0.3,
+        0.0
+      ],
+      "max_m": [
+        0.3,
+        0.3,
+        0.0746
+      ],
+      "size_m": [
+        0.6,
+        0.6,
+        0.0746
+      ],
+      "evaluated_parts": 29,
+      "evaluated_triangles": 8276,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | deep",
+        "TownRoad | steel"
+      ]
+    },
+    "parking_stop": {
+      "collection": "TownRoad_parking_stop",
+      "kind": "standalone",
+      "min_m": [
+        -0.77,
+        -0.08,
+        0.002
+      ],
+      "max_m": [
+        0.77,
+        0.08,
+        0.149
+      ],
+      "size_m": [
+        1.54,
+        0.16,
+        0.147
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 564,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | curb",
+        "TownRoad | ochre"
+      ]
+    },
+    "street_lamp": {
+      "collection": "TownRoad_street_lamp",
+      "kind": "standalone",
+      "min_m": [
+        -0.155,
+        -0.97,
+        0.0
+      ],
+      "max_m": [
+        0.155,
+        0.14,
+        3.5425
+      ],
+      "size_m": [
+        0.31,
+        1.11,
+        3.5425
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 1584,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | deep",
+        "TownRoad | light",
+        "TownRoad | teal"
+      ]
+    },
+    "double_street_lamp": {
+      "collection": "TownRoad_double_street_lamp",
+      "kind": "variant",
+      "min_m": [
+        -0.155,
+        -0.97,
+        0.0
+      ],
+      "max_m": [
+        0.155,
+        0.97,
+        3.8925
+      ],
+      "size_m": [
+        0.31,
+        1.94,
+        3.8925
+      ],
+      "evaluated_parts": 10,
+      "evaluated_triangles": 2152,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | deep",
+        "TownRoad | light",
+        "TownRoad | teal"
+      ]
+    },
+    "traffic_signal": {
+      "collection": "TownRoad_traffic_signal",
+      "kind": "standalone",
+      "min_m": [
+        -0.115,
+        -0.281,
+        0.0
+      ],
+      "max_m": [
+        0.415,
+        0.115,
+        2.75
+      ],
+      "size_m": [
+        0.53,
+        0.396,
+        2.75
+      ],
+      "evaluated_parts": 13,
+      "evaluated_triangles": 5324,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | black",
+        "TownRoad | deep",
+        "TownRoad | greensignal",
+        "TownRoad | redsignal",
+        "TownRoad | signalamber",
+        "TownRoad | steel",
+        "TownRoad | teal"
+      ]
+    },
+    "pedestrian_signal": {
+      "collection": "TownRoad_pedestrian_signal",
+      "kind": "standalone",
+      "min_m": [
+        -0.12,
+        -0.157,
+        0.0
+      ],
+      "max_m": [
+        0.12,
+        0.115,
+        2.15
+      ],
+      "size_m": [
+        0.24,
+        0.272,
+        2.15
+      ],
+      "evaluated_parts": 19,
+      "evaluated_triangles": 9036,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | black",
+        "TownRoad | deep",
+        "TownRoad | greensignal",
+        "TownRoad | mint",
+        "TownRoad | ochre",
+        "TownRoad | redsignal",
+        "TownRoad | teal"
+      ]
+    },
+    "pedestrian_sign": {
+      "collection": "TownRoad_pedestrian_sign",
+      "kind": "standalone",
+      "min_m": [
+        -0.275,
+        -0.119,
+        0.0
+      ],
+      "max_m": [
+        0.275,
+        0.115,
+        2.42
+      ],
+      "size_m": [
+        0.55,
+        0.234,
+        2.42
+      ],
+      "evaluated_parts": 10,
+      "evaluated_triangles": 4772,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | blue",
+        "TownRoad | cream",
+        "TownRoad | deep",
+        "TownRoad | teal"
+      ]
+    },
+    "direction_sign": {
+      "collection": "TownRoad_direction_sign",
+      "kind": "standalone",
+      "min_m": [
+        -0.35,
+        -0.115,
+        0.0
+      ],
+      "max_m": [
+        0.35,
+        0.115,
+        2.55
+      ],
+      "size_m": [
+        0.7,
+        0.23,
+        2.55
+      ],
+      "evaluated_parts": 10,
+      "evaluated_triangles": 1992,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | blue",
+        "TownRoad | cream",
+        "TownRoad | deep",
+        "TownRoad | teal"
+      ]
+    },
+    "bus_stop_marker": {
+      "collection": "TownRoad_bus_stop_marker",
+      "kind": "standalone",
+      "min_m": [
+        -0.23,
+        -0.115,
+        0.0
+      ],
+      "max_m": [
+        0.23,
+        0.115,
+        2.55
+      ],
+      "size_m": [
+        0.46,
+        0.23,
+        2.55
+      ],
+      "evaluated_parts": 13,
+      "evaluated_triangles": 3724,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | cream",
+        "TownRoad | deep",
+        "TownRoad | mint",
+        "TownRoad | teal"
+      ]
+    },
+    "bollard": {
+      "collection": "TownRoad_bollard",
+      "kind": "standalone",
+      "min_m": [
+        -0.105,
+        -0.105,
+        0.0
+      ],
+      "max_m": [
+        0.105,
+        0.105,
+        0.88
+      ],
+      "size_m": [
+        0.21,
+        0.21,
+        0.88
+      ],
+      "evaluated_parts": 5,
+      "evaluated_triangles": 2540,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | deep",
+        "TownRoad | ochre",
+        "TownRoad | teal"
+      ]
+    },
+    "bike_stands": {
+      "collection": "TownRoad_bike_stands",
+      "kind": "standalone",
+      "min_m": [
+        -0.49,
+        -0.25,
+        0.0
+      ],
+      "max_m": [
+        0.49,
+        0.25,
+        0.571
+      ],
+      "size_m": [
+        0.98,
+        0.5,
+        0.571
+      ],
+      "evaluated_parts": 10,
+      "evaluated_triangles": 1448,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | deep",
+        "TownRoad | steel",
+        "TownRoad | teal"
+      ]
+    },
+    "planter": {
+      "collection": "TownRoad_planter",
+      "kind": "standalone",
+      "min_m": [
+        -0.43,
+        -0.38,
+        0.0
+      ],
+      "max_m": [
+        0.43,
+        0.38,
+        0.96
+      ],
+      "size_m": [
+        0.86,
+        0.76,
+        0.96
+      ],
+      "evaluated_parts": 21,
+      "evaluated_triangles": 14688,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | clay",
+        "TownRoad | ivory",
+        "TownRoad | leaf",
+        "TownRoad | leaf2",
+        "TownRoad | soil"
+      ]
+    },
+    "tree_grate": {
+      "collection": "TownRoad_tree_grate",
+      "kind": "standalone",
+      "min_m": [
+        -0.43,
+        -0.43,
+        0.0
+      ],
+      "max_m": [
+        0.43,
+        0.43,
+        0.0844
+      ],
+      "size_m": [
+        0.86,
+        0.86,
+        0.0844
+      ],
+      "evaluated_parts": 28,
+      "evaluated_triangles": 15448,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | deep",
+        "TownRoad | soil",
+        "TownRoad | steel"
+      ]
+    },
+    "bench": {
+      "collection": "TownRoad_bench",
+      "kind": "standalone",
+      "min_m": [
+        -0.825,
+        -0.221,
+        0.0
+      ],
+      "max_m": [
+        0.825,
+        0.2856,
+        0.86
+      ],
+      "size_m": [
+        1.65,
+        0.5066,
+        0.86
+      ],
+      "evaluated_parts": 16,
+      "evaluated_triangles": 3360,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | deep",
+        "TownRoad | teal",
+        "TownRoad | wood"
+      ]
+    },
+    "litter_bin": {
+      "collection": "TownRoad_litter_bin",
+      "kind": "standalone",
+      "min_m": [
+        -0.21,
+        -0.213,
+        0.0
+      ],
+      "max_m": [
+        0.21,
+        0.21,
+        0.8375
+      ],
+      "size_m": [
+        0.42,
+        0.423,
+        0.8375
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 1128,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | cream",
+        "TownRoad | deep",
+        "TownRoad | mint",
+        "TownRoad | teal"
+      ]
+    },
+    "bus_shelter": {
+      "collection": "TownRoad_bus_shelter",
+      "kind": "standalone",
+      "min_m": [
+        -1.62,
+        -0.594,
+        0.0
+      ],
+      "max_m": [
+        1.62,
+        0.59,
+        2.6475
+      ],
+      "size_m": [
+        3.24,
+        1.184,
+        2.6475
+      ],
+      "evaluated_parts": 25,
+      "evaluated_triangles": 4700,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | cream",
+        "TownRoad | deep",
+        "TownRoad | glass",
+        "TownRoad | light",
+        "TownRoad | mint",
+        "TownRoad | teal"
+      ]
+    },
+    "bus_shelter_set": {
+      "collection": "TownRoad_bus_shelter_set",
+      "kind": "composition",
+      "min_m": [
+        -1.62,
+        -0.594,
+        0.0
+      ],
+      "max_m": [
+        1.62,
+        0.59,
+        2.6475
+      ],
+      "size_m": [
+        3.24,
+        1.184,
+        2.6475
+      ],
+      "evaluated_parts": 41,
+      "evaluated_triangles": 8060,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | cream",
+        "TownRoad | deep",
+        "TownRoad | glass",
+        "TownRoad | light",
+        "TownRoad | mint",
+        "TownRoad | teal",
+        "TownRoad | wood"
+      ]
+    },
+    "showcase_connected_road_block": {
+      "collection": "TownRoad_showcase_connected_road_block",
+      "kind": "composition",
+      "min_m": [
+        -15.025,
+        -15.025,
+        -0.265
+      ],
+      "max_m": [
+        15.025,
+        15.025,
+        4.0725
+      ],
+      "size_m": [
+        30.05,
+        30.05,
+        4.3375
+      ],
+      "evaluated_parts": 2415,
+      "evaluated_triangles": 547480,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | amber",
+        "TownRoad | black",
+        "TownRoad | blue",
+        "TownRoad | clay",
+        "TownRoad | cream",
+        "TownRoad | curb",
+        "TownRoad | deep",
+        "TownRoad | glass",
+        "TownRoad | gold",
+        "TownRoad | greensignal",
+        "TownRoad | gutter",
+        "TownRoad | ivory",
+        "TownRoad | lane",
+        "TownRoad | lane_new",
+        "TownRoad | leaf",
+        "TownRoad | leaf2",
+        "TownRoad | light",
+        "TownRoad | mark",
+        "TownRoad | mint",
+        "TownRoad | ochre",
+        "TownRoad | pave",
+        "TownRoad | pave2",
+        "TownRoad | redsignal",
+        "TownRoad | signalamber",
+        "TownRoad | soil",
+        "TownRoad | steel",
+        "TownRoad | teal",
+        "TownRoad | wood"
+      ]
+    },
+    "showcase_road_tile_catalog": {
+      "collection": "TownRoad_showcase_road_tile_catalog",
+      "kind": "composition",
+      "min_m": [
+        -16.6,
+        -16.6,
+        -0.265
+      ],
+      "max_m": [
+        16.6,
+        16.6,
+        2.8275
+      ],
+      "size_m": [
+        33.2,
+        33.2,
+        3.0925
+      ],
+      "evaluated_parts": 1901,
+      "evaluated_triangles": 397384,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | amber",
+        "TownRoad | blue",
+        "TownRoad | cream",
+        "TownRoad | curb",
+        "TownRoad | deep",
+        "TownRoad | glass",
+        "TownRoad | gold",
+        "TownRoad | gutter",
+        "TownRoad | ivory",
+        "TownRoad | lane",
+        "TownRoad | lane_new",
+        "TownRoad | lane_old",
+        "TownRoad | light",
+        "TownRoad | mark",
+        "TownRoad | mint",
+        "TownRoad | pave",
+        "TownRoad | pave2",
+        "TownRoad | steel",
+        "TownRoad | teal",
+        "TownRoad | wood"
+      ]
+    },
+    "showcase_street_furniture": {
+      "collection": "TownRoad_showcase_street_furniture",
+      "kind": "composition",
+      "min_m": [
+        -5.8,
+        -3.85,
+        -0.265
+      ],
+      "max_m": [
+        5.8,
+        3.85,
+        4.0725
+      ],
+      "size_m": [
+        11.6,
+        7.7,
+        4.3375
+      ],
+      "evaluated_parts": 428,
+      "evaluated_triangles": 154848,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownRoad | amber",
+        "TownRoad | black",
+        "TownRoad | blue",
+        "TownRoad | clay",
+        "TownRoad | cream",
+        "TownRoad | curb",
+        "TownRoad | deep",
+        "TownRoad | glass",
+        "TownRoad | gold",
+        "TownRoad | greensignal",
+        "TownRoad | gutter",
+        "TownRoad | ivory",
+        "TownRoad | leaf",
+        "TownRoad | leaf2",
+        "TownRoad | light",
+        "TownRoad | mint",
+        "TownRoad | ochre",
+        "TownRoad | pave",
+        "TownRoad | pave2",
+        "TownRoad | redsignal",
+        "TownRoad | signalamber",
+        "TownRoad | soil",
+        "TownRoad | steel",
+        "TownRoad | teal",
+        "TownRoad | wood"
+      ]
+    }
+  }
+}

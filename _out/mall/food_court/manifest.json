@@ -1,0 +1,286 @@
+{
+  "file": "mall-food-court.blend",
+  "units": "m",
+  "up": "+Z",
+  "source": "src/food_court.py",
+  "assets": [
+    {
+      "collection": "FoodCourt | curry_rice",
+      "description": "Curry rice platter with vegetables and individually modelled grain detail",
+      "kind": "food"
+    },
+    {
+      "collection": "FoodCourt | chicken_rice_bowl",
+      "description": "Grilled chicken rice bowl with greens",
+      "kind": "food"
+    },
+    {
+      "collection": "FoodCourt | ramen_bowl",
+      "description": "Broth noodles with eggs, nori, pork and curled strands",
+      "kind": "food"
+    },
+    {
+      "collection": "FoodCourt | omelette_rice",
+      "description": "Folded omelette lunch plate with sauce",
+      "kind": "food"
+    },
+    {
+      "collection": "FoodCourt | sandwich",
+      "description": "Layered diagonally cut sandwich wedge",
+      "kind": "food"
+    },
+    {
+      "collection": "FoodCourt | fries",
+      "description": "Crisp fries in folded takeaway sleeve",
+      "kind": "food"
+    },
+    {
+      "collection": "FoodCourt | nuggets",
+      "description": "Fried chicken bites and dipping sauce",
+      "kind": "food"
+    },
+    {
+      "collection": "FoodCourt | bubble_tea",
+      "description": "Pearl milk tea and sealed cup with straw",
+      "kind": "food"
+    },
+    {
+      "collection": "FoodCourt | fruit_tea",
+      "description": "Fruit tea with citrus slices",
+      "kind": "food"
+    },
+    {
+      "collection": "FoodCourt | paper_drink",
+      "description": "Paper soda cup and lid",
+      "kind": "food"
+    },
+    {
+      "collection": "FoodCourt | popcorn",
+      "description": "Striped popcorn snack tub",
+      "kind": "food"
+    },
+    {
+      "collection": "FoodCourt | empty_bowl",
+      "description": "Empty glazed noodle bowl",
+      "kind": "prop"
+    },
+    {
+      "collection": "FoodCourt | lunch_plate",
+      "description": "Ceramic lunch plate",
+      "kind": "prop"
+    },
+    {
+      "collection": "FoodCourt | tray",
+      "description": "Food court service tray",
+      "kind": "prop"
+    },
+    {
+      "collection": "FoodCourt | chopsticks",
+      "description": "Pair of long chopsticks",
+      "kind": "prop"
+    },
+    {
+      "collection": "FoodCourt | spoon",
+      "description": "Serving spoon",
+      "kind": "prop"
+    },
+    {
+      "collection": "FoodCourt | napkin_dispenser",
+      "description": "Tabletop tissue dispenser",
+      "kind": "prop"
+    },
+    {
+      "collection": "FoodCourt | sauce_bottle",
+      "description": "Squeeze condiment bottle",
+      "kind": "prop"
+    },
+    {
+      "collection": "FoodCourt | rice_vendor_counter",
+      "description": "Teal rice/noodle stall counter",
+      "kind": "fixture"
+    },
+    {
+      "collection": "FoodCourt | drink_vendor_counter",
+      "description": "Coral drinks/snacks stall counter",
+      "kind": "variant"
+    },
+    {
+      "collection": "FoodCourt | rice_portal",
+      "description": "Rice vendor open portal frame with original pictogram",
+      "kind": "fixture"
+    },
+    {
+      "collection": "FoodCourt | drink_portal",
+      "description": "Drink vendor portal with original cup pictogram",
+      "kind": "variant"
+    },
+    {
+      "collection": "FoodCourt | rice_menu",
+      "description": "Three-panel rice/menu pictograms",
+      "kind": "prop"
+    },
+    {
+      "collection": "FoodCourt | drink_menu",
+      "description": "Three-panel drink/menu pictograms",
+      "kind": "variant"
+    },
+    {
+      "collection": "FoodCourt | pos_register",
+      "description": "Countertop POS terminal",
+      "kind": "prop"
+    },
+    {
+      "collection": "FoodCourt | order_display",
+      "description": "Neutral pickup ticket-status display",
+      "kind": "prop"
+    },
+    {
+      "collection": "FoodCourt | self_service_kiosk",
+      "description": "Standing touchscreen kiosk with receipt",
+      "kind": "fixture"
+    },
+    {
+      "collection": "FoodCourt | prep_station",
+      "description": "Commercial metal prep table",
+      "kind": "fixture"
+    },
+    {
+      "collection": "FoodCourt | hot_pan",
+      "description": "Stainless hot food pan with prepared pieces",
+      "kind": "prop"
+    },
+    {
+      "collection": "FoodCourt | rice_warmer",
+      "description": "Commercial rice warmer, static visual asset",
+      "kind": "prop"
+    },
+    {
+      "collection": "FoodCourt | drink_dispenser",
+      "description": "Three tap drink fountain",
+      "kind": "prop"
+    },
+    {
+      "collection": "FoodCourt | paper_cup_stack",
+      "description": "Nested takeaway cup stack",
+      "kind": "prop"
+    },
+    {
+      "collection": "FoodCourt | straw_caddy",
+      "description": "Counter straw holder with individual straws",
+      "kind": "prop"
+    },
+    {
+      "collection": "FoodCourt | snack_warmer",
+      "description": "Transparent shelf warmer display",
+      "kind": "fixture"
+    },
+    {
+      "collection": "FoodCourt | dining_table",
+      "description": "Four-seat laminate dining table",
+      "kind": "furniture"
+    },
+    {
+      "collection": "FoodCourt | dining_chair",
+      "description": "Sage molded food court chair",
+      "kind": "furniture"
+    },
+    {
+      "collection": "FoodCourt | coral_chair",
+      "description": "Coral food court chair",
+      "kind": "variant"
+    },
+    {
+      "collection": "FoodCourt | booth_seat",
+      "description": "Padded double booth seat",
+      "kind": "furniture"
+    },
+    {
+      "collection": "FoodCourt | tray_return",
+      "description": "Tray return and two sorting cabinets",
+      "kind": "fixture"
+    },
+    {
+      "collection": "FoodCourt | tray_trolley",
+      "description": "Rolling tray return rack",
+      "kind": "furniture"
+    },
+    {
+      "collection": "FoodCourt | queue_post",
+      "description": "Retractable queue post",
+      "kind": "prop"
+    },
+    {
+      "collection": "FoodCourt | mall_planter",
+      "description": "Freestanding rectangular mall planter",
+      "kind": "prop"
+    },
+    {
+      "collection": "FoodCourt | rice_service_upgraded",
+      "description": "Enhanced service station: real hot pans, protective shield, warmer and POS on reusable base",
+      "kind": "upgrade"
+    },
+    {
+      "collection": "FoodCourt | drink_service_upgraded",
+      "description": "Enhanced snack/beverage station: warmer, drinks fountain, cup supplies and POS",
+      "kind": "upgrade"
+    },
+    {
+      "collection": "FoodCourt | curry_set",
+      "description": "Loaded tray with separate meal, drink and utensils",
+      "kind": "assembly"
+    },
+    {
+      "collection": "FoodCourt | ramen_set",
+      "description": "Loaded tray with separate meal, drink and utensils",
+      "kind": "assembly"
+    },
+    {
+      "collection": "FoodCourt | chicken_set",
+      "description": "Loaded tray with separate meal, drink and utensils",
+      "kind": "assembly"
+    },
+    {
+      "collection": "FoodCourt | snack_set",
+      "description": "Loaded takeaway snack tray",
+      "kind": "assembly"
+    },
+    {
+      "collection": "FoodCourt Showcase | Two vendor food court",
+      "description": "Open cutaway mall food court with two modular stalls, dining zone, kiosk and tray return",
+      "kind": "showcase"
+    },
+    {
+      "collection": "FoodCourt Showcase | Vendor upgrade comparison",
+      "description": "Two basic counters and independently reusable enhanced versions with visible equipment upgrades",
+      "kind": "showcase"
+    },
+    {
+      "collection": "FoodCourt Showcase | Meals drinks and trays",
+      "description": "Food and utensil product gallery",
+      "kind": "showcase"
+    }
+  ],
+  "showcases": [
+    {
+      "collection": "FoodCourt Showcase | Two vendor food court",
+      "images": [
+        "food-court-overview.png",
+        "rice-stall-detail.png",
+        "drink-stall-detail.png",
+        "dining-return-detail.png"
+      ]
+    },
+    {
+      "collection": "FoodCourt Showcase | Vendor upgrade comparison",
+      "images": [
+        "vendor-upgrades.png"
+      ]
+    },
+    {
+      "collection": "FoodCourt Showcase | Meals drinks and trays",
+      "images": [
+        "food-drink-catalog.png"
+      ]
+    }
+  ]
+}

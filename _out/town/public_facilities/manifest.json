@@ -1,0 +1,2187 @@
+{
+  "name": "Cozy Stylized 3D - Town Public Facilities",
+  "units": "metres",
+  "up": "+Z",
+  "origin": "floor or mounting edge; wall fixtures placed by host",
+  "source": "src/public_facilities.py",
+  "planning": {
+    "grid_m": 10,
+    "street_top_z_m": 0,
+    "finished_floor_m": 0.18,
+    "front_facing": "-Y",
+    "library_scene": {
+      "lot_bounds_xy_m": [
+        -5,
+        -5,
+        5,
+        5
+      ],
+      "street_entrance_anchor_m": [
+        -2.92,
+        -5,
+        0
+      ],
+      "door_threshold_m": [
+        -2.92,
+        -3.58,
+        0.18
+      ]
+    },
+    "sports_scene": {
+      "lot_bounds_xy_m": [
+        -5,
+        -5,
+        5,
+        5
+      ],
+      "street_entrance_anchor_m": [
+        -2.92,
+        -5,
+        0
+      ],
+      "door_threshold_m": [
+        -2.92,
+        -3.58,
+        0.18
+      ]
+    },
+    "wc_scene": {
+      "street_anchor_m": [
+        -0.1,
+        -2.1,
+        0
+      ],
+      "threshold_m": [
+        -0.1,
+        -1.83,
+        0.18
+      ]
+    },
+    "recycle_station": {
+      "site_clearance_note": "Place in plan with clear front approach; no verified regulatory or engineering dimensions."
+    }
+  },
+  "assets": {
+    "library_sign": {
+      "collection": "public_library_sign",
+      "description": "Original civic open-book pictogram sign",
+      "category": "fixture",
+      "min_m": [
+        -0.56,
+        -0.057,
+        0.0
+      ],
+      "max_m": [
+        0.56,
+        0.0275,
+        0.32
+      ],
+      "size_m": [
+        1.12,
+        0.0845,
+        0.32
+      ],
+      "evaluated_parts": 11,
+      "evaluated_triangles": 3300,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookink",
+        "Public Facility - librarygreen",
+        "Public Facility - offwhite",
+        "Public Facility - wood"
+      ]
+    },
+    "sport_sign": {
+      "collection": "public_sport_sign",
+      "description": "Original recreation pictogram sign",
+      "category": "fixture",
+      "min_m": [
+        -0.56,
+        -0.063,
+        0.0
+      ],
+      "max_m": [
+        0.56,
+        0.0275,
+        0.32
+      ],
+      "size_m": [
+        1.12,
+        0.0905,
+        0.32
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 3108,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - hallblue",
+        "Public Facility - offwhite",
+        "Public Facility - wood"
+      ]
+    },
+    "wc_sign": {
+      "collection": "public_wc_sign",
+      "description": "Generic public restroom pictograms",
+      "category": "fixture",
+      "min_m": [
+        -0.32,
+        -0.054,
+        0.0
+      ],
+      "max_m": [
+        0.32,
+        0.0275,
+        0.28
+      ],
+      "size_m": [
+        0.64,
+        0.0815,
+        0.28
+      ],
+      "evaluated_parts": 11,
+      "evaluated_triangles": 3972,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookink",
+        "Public Facility - hallblue",
+        "Public Facility - offwhite",
+        "Public Facility - wood"
+      ]
+    },
+    "recycling_sign": {
+      "collection": "public_recycling_sign",
+      "description": "Generic sorting cycle pictogram",
+      "category": "fixture",
+      "min_m": [
+        -0.32,
+        -0.058,
+        0.0
+      ],
+      "max_m": [
+        0.32,
+        0.0275,
+        0.29
+      ],
+      "size_m": [
+        0.64,
+        0.0855,
+        0.29
+      ],
+      "evaluated_parts": 8,
+      "evaluated_triangles": 4416,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - offwhite",
+        "Public Facility - wastegreen",
+        "Public Facility - wood"
+      ]
+    },
+    "library_door": {
+      "collection": "public_library_door",
+      "description": "Recessed library entrance with open passage, fixed glazed sidelights and canopy",
+      "category": "module",
+      "min_m": [
+        -1.32,
+        -0.86,
+        0.0
+      ],
+      "max_m": [
+        1.32,
+        0.18,
+        3.1
+      ],
+      "size_m": [
+        2.64,
+        1.04,
+        3.1
+      ],
+      "evaluated_parts": 26,
+      "evaluated_triangles": 7800,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookink",
+        "Public Facility - librarygreen",
+        "Public Facility - offwhite",
+        "Public Facility - screenblue",
+        "Public Facility - wall",
+        "Public Facility - wood"
+      ]
+    },
+    "sport_door": {
+      "collection": "public_sport_door",
+      "description": "Sports public entrance with blue framing and sports signage",
+      "category": "variant",
+      "min_m": [
+        -1.32,
+        -0.86,
+        0.0
+      ],
+      "max_m": [
+        1.32,
+        0.18,
+        3.1
+      ],
+      "size_m": [
+        2.64,
+        1.04,
+        3.1
+      ],
+      "evaluated_parts": 22,
+      "evaluated_triangles": 7608,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - hallblue",
+        "Public Facility - offwhite",
+        "Public Facility - screenblue",
+        "Public Facility - wall",
+        "Public Facility - wood"
+      ]
+    },
+    "entry_mat": {
+      "collection": "public_entry_mat",
+      "description": "Grounded ribbed doorway mat",
+      "category": "prop",
+      "min_m": [
+        -0.68,
+        -0.36,
+        0.0
+      ],
+      "max_m": [
+        0.68,
+        0.36,
+        0.033
+      ],
+      "size_m": [
+        1.36,
+        0.72,
+        0.033
+      ],
+      "evaluated_parts": 16,
+      "evaluated_triangles": 4800,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - librarymint",
+        "Public Facility - rubber"
+      ]
+    },
+    "entry_step": {
+      "collection": "public_entry_step",
+      "description": "Street-to-raised-floor visual step module",
+      "category": "module",
+      "min_m": [
+        -0.825,
+        -0.27,
+        0.0
+      ],
+      "max_m": [
+        0.825,
+        0.355,
+        0.18
+      ],
+      "size_m": [
+        1.65,
+        0.625,
+        0.18
+      ],
+      "evaluated_parts": 2,
+      "evaluated_triangles": 600,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - plaza"
+      ]
+    },
+    "library_window": {
+      "collection": "public_library_window",
+      "description": "Public-facility glazed wall module",
+      "category": "fixture",
+      "min_m": [
+        -0.875,
+        -0.265,
+        0.0
+      ],
+      "max_m": [
+        0.875,
+        0.075,
+        1.36
+      ],
+      "size_m": [
+        1.75,
+        0.34,
+        1.36
+      ],
+      "evaluated_parts": 8,
+      "evaluated_triangles": 2400,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - lightwood",
+        "Public Facility - offwhite",
+        "Public Facility - screenblue",
+        "Public Facility - wood"
+      ]
+    },
+    "library_shelf": {
+      "collection": "public_library_shelf",
+      "description": "Empty civic library shelf",
+      "category": "furniture",
+      "min_m": [
+        -0.6075,
+        -0.16,
+        0.0
+      ],
+      "max_m": [
+        0.6075,
+        0.16,
+        2.14
+      ],
+      "size_m": [
+        1.215,
+        0.32,
+        2.14
+      ],
+      "evaluated_parts": 10,
+      "evaluated_triangles": 3000,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - librarygreen",
+        "Public Facility - lightwood",
+        "Public Facility - wood"
+      ]
+    },
+    "book_a": {
+      "collection": "public_book_a",
+      "description": "Library clothbound book",
+      "category": "prop",
+      "min_m": [
+        -0.022,
+        -0.0855,
+        0.0
+      ],
+      "max_m": [
+        0.022,
+        0.0765,
+        0.25
+      ],
+      "size_m": [
+        0.044,
+        0.162,
+        0.25
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 212,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookcream",
+        "Public Facility - bookgreen",
+        "Public Facility - bookpaper"
+      ]
+    },
+    "book_b": {
+      "collection": "public_book_b",
+      "description": "Blue tall bound book",
+      "category": "variant",
+      "min_m": [
+        -0.0265,
+        -0.0875,
+        0.0
+      ],
+      "max_m": [
+        0.0265,
+        0.0785,
+        0.28
+      ],
+      "size_m": [
+        0.053,
+        0.166,
+        0.28
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 212,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookblue",
+        "Public Facility - bookcream",
+        "Public Facility - bookpaper"
+      ]
+    },
+    "book_c": {
+      "collection": "public_book_c",
+      "description": "Salmon clothbound book",
+      "category": "variant",
+      "min_m": [
+        -0.0235,
+        -0.085,
+        0.0
+      ],
+      "max_m": [
+        0.0235,
+        0.076,
+        0.25
+      ],
+      "size_m": [
+        0.047,
+        0.161,
+        0.25
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 212,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookcream",
+        "Public Facility - bookpaper",
+        "Public Facility - booksalmon"
+      ]
+    },
+    "book_d": {
+      "collection": "public_book_d",
+      "description": "Ochre tall bound book",
+      "category": "variant",
+      "min_m": [
+        -0.026,
+        -0.0855,
+        0.0
+      ],
+      "max_m": [
+        0.026,
+        0.0765,
+        0.28
+      ],
+      "size_m": [
+        0.052,
+        0.162,
+        0.28
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 212,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookcream",
+        "Public Facility - bookpaper",
+        "Public Facility - bookyellow"
+      ]
+    },
+    "book_e": {
+      "collection": "public_book_e",
+      "description": "Cream short book",
+      "category": "variant",
+      "min_m": [
+        -0.021,
+        -0.079,
+        0.0
+      ],
+      "max_m": [
+        0.021,
+        0.07,
+        0.22
+      ],
+      "size_m": [
+        0.042,
+        0.149,
+        0.22
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 212,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookcream",
+        "Public Facility - bookpaper"
+      ]
+    },
+    "book_row": {
+      "collection": "public_book_row",
+      "description": "Varied book spines on shelf",
+      "category": "composition",
+      "min_m": [
+        -0.24524,
+        -0.08721,
+        0.0
+      ],
+      "max_m": [
+        0.24544,
+        0.07811,
+        0.2786
+      ],
+      "size_m": [
+        0.49068,
+        0.16532,
+        0.2786
+      ],
+      "evaluated_parts": 56,
+      "evaluated_triangles": 1696,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookblue",
+        "Public Facility - bookcream",
+        "Public Facility - bookgreen",
+        "Public Facility - bookpaper",
+        "Public Facility - booksalmon",
+        "Public Facility - bookyellow"
+      ]
+    },
+    "stocked_shelf": {
+      "collection": "public_stocked_shelf",
+      "description": "Original stocked full library bookcase",
+      "category": "composition",
+      "min_m": [
+        -0.6075,
+        -0.16,
+        0.0
+      ],
+      "max_m": [
+        0.6075,
+        0.16,
+        2.14
+      ],
+      "size_m": [
+        1.215,
+        0.32,
+        2.14
+      ],
+      "evaluated_parts": 570,
+      "evaluated_triangles": 19960,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookblue",
+        "Public Facility - bookcream",
+        "Public Facility - bookgreen",
+        "Public Facility - bookpaper",
+        "Public Facility - booksalmon",
+        "Public Facility - bookyellow",
+        "Public Facility - librarygreen",
+        "Public Facility - lightwood",
+        "Public Facility - wood"
+      ]
+    },
+    "open_book": {
+      "collection": "public_open_book",
+      "description": "Open bound book with curved reading pages",
+      "category": "prop",
+      "min_m": [
+        -0.1505,
+        -0.1075,
+        0.0
+      ],
+      "max_m": [
+        0.15204,
+        0.1075,
+        0.03891
+      ],
+      "size_m": [
+        0.30254,
+        0.215,
+        0.03891
+      ],
+      "evaluated_parts": 14,
+      "evaluated_triangles": 7080,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookblue",
+        "Public Facility - bookink",
+        "Public Facility - bookpaper"
+      ]
+    },
+    "magazine": {
+      "collection": "public_magazine",
+      "description": "Abstract library periodical",
+      "category": "prop",
+      "min_m": [
+        -0.098,
+        -0.13,
+        0.0
+      ],
+      "max_m": [
+        0.098,
+        0.13,
+        0.02
+      ],
+      "size_m": [
+        0.196,
+        0.26,
+        0.02
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 1800,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookgreen",
+        "Public Facility - bookpaper",
+        "Public Facility - bookyellow",
+        "Public Facility - offwhite"
+      ]
+    },
+    "magazine_rack": {
+      "collection": "public_magazine_rack",
+      "description": "Periodical display rack with reading matter",
+      "category": "composition",
+      "min_m": [
+        -0.32,
+        -0.2125,
+        0.0
+      ],
+      "max_m": [
+        0.32,
+        0.19,
+        1.02
+      ],
+      "size_m": [
+        0.64,
+        0.4025,
+        1.02
+      ],
+      "evaluated_parts": 45,
+      "evaluated_triangles": 13500,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookgreen",
+        "Public Facility - bookpaper",
+        "Public Facility - bookyellow",
+        "Public Facility - librarygreen",
+        "Public Facility - librarymint",
+        "Public Facility - lightwood",
+        "Public Facility - offwhite"
+      ]
+    },
+    "reading_table": {
+      "collection": "public_reading_table",
+      "description": "Rounded four-reader table",
+      "category": "furniture",
+      "min_m": [
+        -0.74,
+        -0.415,
+        0.0
+      ],
+      "max_m": [
+        0.74,
+        0.415,
+        0.783
+      ],
+      "size_m": [
+        1.48,
+        0.83,
+        0.783
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 1800,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - lightwood",
+        "Public Facility - wood"
+      ]
+    },
+    "reading_chair": {
+      "collection": "public_reading_chair",
+      "description": "Tactile library reading chair",
+      "category": "furniture",
+      "min_m": [
+        -0.24242,
+        -0.215,
+        0.00907
+      ],
+      "max_m": [
+        0.24242,
+        0.25962,
+        0.88183
+      ],
+      "size_m": [
+        0.48483,
+        0.47462,
+        0.87276
+      ],
+      "evaluated_parts": 9,
+      "evaluated_triangles": 4716,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - librarymint",
+        "Public Facility - wood"
+      ]
+    },
+    "task_lamp": {
+      "collection": "public_task_lamp",
+      "description": "Library brass shade table lamp",
+      "category": "fixture",
+      "min_m": [
+        -0.105,
+        -0.185,
+        0.0
+      ],
+      "max_m": [
+        0.105,
+        0.09,
+        0.38
+      ],
+      "size_m": [
+        0.21,
+        0.275,
+        0.38
+      ],
+      "evaluated_parts": 5,
+      "evaluated_triangles": 2784,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - gold",
+        "Public Facility - librarygreen",
+        "Public Facility - offwhite"
+      ]
+    },
+    "reading_group": {
+      "collection": "public_reading_group",
+      "description": "Four-seat reading table with lamp and books",
+      "category": "composition",
+      "min_m": [
+        -0.74,
+        -0.92962,
+        0.0
+      ],
+      "max_m": [
+        0.74,
+        0.92962,
+        1.164
+      ],
+      "size_m": [
+        1.48,
+        1.85924,
+        1.164
+      ],
+      "evaluated_parts": 67,
+      "evaluated_triangles": 32328,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookblue",
+        "Public Facility - bookgreen",
+        "Public Facility - bookink",
+        "Public Facility - bookpaper",
+        "Public Facility - bookyellow",
+        "Public Facility - gold",
+        "Public Facility - librarygreen",
+        "Public Facility - librarymint",
+        "Public Facility - lightwood",
+        "Public Facility - offwhite",
+        "Public Facility - wood"
+      ]
+    },
+    "library_counter": {
+      "collection": "public_library_counter",
+      "description": "Civic library staffed reception counter",
+      "category": "furniture",
+      "min_m": [
+        -0.77,
+        -0.4336,
+        0.0
+      ],
+      "max_m": [
+        0.77,
+        0.415,
+        0.9785
+      ],
+      "size_m": [
+        1.54,
+        0.8486,
+        0.9785
+      ],
+      "evaluated_parts": 11,
+      "evaluated_triangles": 3300,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookink",
+        "Public Facility - librarygreen",
+        "Public Facility - librarymint",
+        "Public Facility - lightwood",
+        "Public Facility - offwhite",
+        "Public Facility - wood"
+      ]
+    },
+    "book_return": {
+      "collection": "public_book_return",
+      "description": "Distinct book-return drop cabinet",
+      "category": "fixture",
+      "min_m": [
+        -0.33,
+        -0.3115,
+        0.0
+      ],
+      "max_m": [
+        0.33,
+        0.255,
+        1.125
+      ],
+      "size_m": [
+        0.66,
+        0.5665,
+        1.125
+      ],
+      "evaluated_parts": 12,
+      "evaluated_triangles": 3600,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookink",
+        "Public Facility - darkopening",
+        "Public Facility - librarygreen",
+        "Public Facility - lightwood",
+        "Public Facility - metal",
+        "Public Facility - offwhite"
+      ]
+    },
+    "book_cart": {
+      "collection": "public_book_cart",
+      "description": "Mobile book reshelving trolley",
+      "category": "furniture",
+      "min_m": [
+        -0.291,
+        -0.224,
+        -0.001
+      ],
+      "max_m": [
+        0.291,
+        0.224,
+        0.934
+      ],
+      "size_m": [
+        0.582,
+        0.448,
+        0.935
+      ],
+      "evaluated_parts": 20,
+      "evaluated_triangles": 10704,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - librarymint",
+        "Public Facility - lightwood",
+        "Public Facility - metal",
+        "Public Facility - rubber",
+        "Public Facility - slate"
+      ]
+    },
+    "stocked_cart": {
+      "collection": "public_stocked_cart",
+      "description": "Three-tier reshelving cart with volumes",
+      "category": "composition",
+      "min_m": [
+        -0.291,
+        -0.224,
+        -0.001
+      ],
+      "max_m": [
+        0.291,
+        0.224,
+        1.06624
+      ],
+      "size_m": [
+        0.582,
+        0.448,
+        1.06724
+      ],
+      "evaluated_parts": 188,
+      "evaluated_triangles": 15792,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookblue",
+        "Public Facility - bookcream",
+        "Public Facility - bookgreen",
+        "Public Facility - bookpaper",
+        "Public Facility - booksalmon",
+        "Public Facility - bookyellow",
+        "Public Facility - librarymint",
+        "Public Facility - lightwood",
+        "Public Facility - metal",
+        "Public Facility - rubber",
+        "Public Facility - slate"
+      ]
+    },
+    "register": {
+      "collection": "public_register",
+      "description": "Desktop catalog workstation, generic UI",
+      "category": "fixture",
+      "min_m": [
+        -0.175,
+        -0.215,
+        0.0
+      ],
+      "max_m": [
+        0.175,
+        0.075,
+        0.4055
+      ],
+      "size_m": [
+        0.35,
+        0.29,
+        0.4055
+      ],
+      "evaluated_parts": 38,
+      "evaluated_triangles": 11736,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - hallblue",
+        "Public Facility - librarygreen",
+        "Public Facility - metal",
+        "Public Facility - offwhite",
+        "Public Facility - screenblue",
+        "Public Facility - slate"
+      ]
+    },
+    "public_bench": {
+      "collection": "public_public_bench",
+      "description": "Long padded public waiting bench",
+      "category": "furniture",
+      "min_m": [
+        -0.715,
+        -0.25,
+        0.0
+      ],
+      "max_m": [
+        0.715,
+        0.25,
+        0.582
+      ],
+      "size_m": [
+        1.43,
+        0.5,
+        0.582
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 1800,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - lightwood",
+        "Public Facility - palecloth",
+        "Public Facility - wood"
+      ]
+    },
+    "planter": {
+      "collection": "public_planter",
+      "description": "Tactile terracotta leafy planter",
+      "category": "prop",
+      "min_m": [
+        -0.27148,
+        -0.25585,
+        0.0
+      ],
+      "max_m": [
+        0.2521,
+        0.19,
+        0.77893
+      ],
+      "size_m": [
+        0.52358,
+        0.44585,
+        0.77893
+      ],
+      "evaluated_parts": 26,
+      "evaluated_triangles": 16136,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - green",
+        "Public Facility - green2",
+        "Public Facility - leaf",
+        "Public Facility - soil",
+        "Public Facility - terracotta"
+      ]
+    },
+    "locker_bank": {
+      "collection": "public_locker_bank",
+      "description": "Three-door recreation locker unit",
+      "category": "fixture",
+      "min_m": [
+        -0.58,
+        -0.263,
+        0.0
+      ],
+      "max_m": [
+        0.58,
+        0.24,
+        2.02
+      ],
+      "size_m": [
+        1.16,
+        0.503,
+        2.02
+      ],
+      "evaluated_parts": 20,
+      "evaluated_triangles": 6000,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - darkopening",
+        "Public Facility - hallblue",
+        "Public Facility - hallmint",
+        "Public Facility - lightwood",
+        "Public Facility - metal",
+        "Public Facility - offwhite"
+      ]
+    },
+    "sport_bench": {
+      "collection": "public_sport_bench",
+      "description": "Long slatted sports changing bench",
+      "category": "furniture",
+      "min_m": [
+        -0.795,
+        -0.2125,
+        0.0
+      ],
+      "max_m": [
+        0.795,
+        0.2125,
+        0.507
+      ],
+      "size_m": [
+        1.59,
+        0.425,
+        0.507
+      ],
+      "evaluated_parts": 8,
+      "evaluated_triangles": 2400,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - hallblue",
+        "Public Facility - lightwood"
+      ]
+    },
+    "sports_net": {
+      "collection": "public_sports_net",
+      "description": "Original weighted recreational practice net, modelled strands",
+      "category": "fixture",
+      "min_m": [
+        -0.235,
+        -2.065,
+        0.0
+      ],
+      "max_m": [
+        0.235,
+        2.065,
+        1.5825
+      ],
+      "size_m": [
+        0.47,
+        4.13,
+        1.5825
+      ],
+      "evaluated_parts": 50,
+      "evaluated_triangles": 29784,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - hallblue",
+        "Public Facility - metal",
+        "Public Facility - net",
+        "Public Facility - offwhite"
+      ]
+    },
+    "practice_court": {
+      "collection": "public_practice_court",
+      "description": "Reduced-scale non-regulation badminton practice zone mat",
+      "category": "module",
+      "min_m": [
+        -3.09,
+        -2.065,
+        0.0
+      ],
+      "max_m": [
+        3.09,
+        2.065,
+        0.0435
+      ],
+      "size_m": [
+        6.18,
+        4.13,
+        0.0435
+      ],
+      "evaluated_parts": 9,
+      "evaluated_triangles": 2700,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - court",
+        "Public Facility - courtline"
+      ]
+    },
+    "court_furnished": {
+      "collection": "public_court_furnished",
+      "description": "Practice court with fixed net",
+      "category": "composition",
+      "min_m": [
+        -3.09,
+        -2.065,
+        0.0
+      ],
+      "max_m": [
+        3.09,
+        2.065,
+        1.6265
+      ],
+      "size_m": [
+        6.18,
+        4.13,
+        1.6265
+      ],
+      "evaluated_parts": 59,
+      "evaluated_triangles": 32484,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - court",
+        "Public Facility - courtline",
+        "Public Facility - hallblue",
+        "Public Facility - metal",
+        "Public Facility - net",
+        "Public Facility - offwhite"
+      ]
+    },
+    "racket": {
+      "collection": "public_racket",
+      "description": "Static sports racket with modelled strings",
+      "category": "prop",
+      "min_m": [
+        -0.149,
+        -0.35,
+        0.001
+      ],
+      "max_m": [
+        0.149,
+        0.32562,
+        0.035
+      ],
+      "size_m": [
+        0.298,
+        0.67562,
+        0.034
+      ],
+      "evaluated_parts": 33,
+      "evaluated_triangles": 21552,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - hallblue",
+        "Public Facility - hallmint",
+        "Public Facility - metal",
+        "Public Facility - net",
+        "Public Facility - rubber"
+      ]
+    },
+    "shuttle": {
+      "collection": "public_shuttle",
+      "description": "Static shuttlecock",
+      "category": "prop",
+      "min_m": [
+        -0.03916,
+        -0.04156,
+        0.0
+      ],
+      "max_m": [
+        0.03916,
+        0.04156,
+        0.09219
+      ],
+      "size_m": [
+        0.07831,
+        0.08311,
+        0.09219
+      ],
+      "evaluated_parts": 26,
+      "evaluated_triangles": 12736,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookcream",
+        "Public Facility - offwhite"
+      ]
+    },
+    "shuttle_tube": {
+      "collection": "public_shuttle_tube",
+      "description": "Practice shuttle container",
+      "category": "prop",
+      "min_m": [
+        -0.052,
+        -0.054,
+        0.0
+      ],
+      "max_m": [
+        0.052,
+        0.052,
+        0.28
+      ],
+      "size_m": [
+        0.104,
+        0.106,
+        0.28
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 1572,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - hallblue",
+        "Public Facility - hallmint",
+        "Public Facility - offwhite"
+      ]
+    },
+    "basketball": {
+      "collection": "public_basketball",
+      "description": "Textured basketball with curved seam geometry",
+      "category": "prop",
+      "min_m": [
+        -0.122,
+        -0.122,
+        -0.00265
+      ],
+      "max_m": [
+        0.122,
+        0.122,
+        0.24065
+      ],
+      "size_m": [
+        0.244,
+        0.244,
+        0.24329
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 3664,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - ballorange",
+        "Public Facility - walnut"
+      ]
+    },
+    "ball_basket": {
+      "collection": "public_ball_basket",
+      "description": "Open sports ball storage basket with balls",
+      "category": "composition",
+      "min_m": [
+        -0.285,
+        -0.2,
+        0.0
+      ],
+      "max_m": [
+        0.285,
+        0.2,
+        0.631
+      ],
+      "size_m": [
+        0.57,
+        0.4,
+        0.631
+      ],
+      "evaluated_parts": 37,
+      "evaluated_triangles": 26556,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - ballorange",
+        "Public Facility - hallblue",
+        "Public Facility - metal",
+        "Public Facility - walnut"
+      ]
+    },
+    "water_bottle": {
+      "collection": "public_water_bottle",
+      "description": "Public sports water flask",
+      "category": "prop",
+      "min_m": [
+        -0.05,
+        -0.0545,
+        0.0
+      ],
+      "max_m": [
+        0.05,
+        0.05,
+        0.258
+      ],
+      "size_m": [
+        0.1,
+        0.1045,
+        0.258
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 1292,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - hallblue",
+        "Public Facility - hallmint",
+        "Public Facility - offwhite"
+      ]
+    },
+    "fountain": {
+      "collection": "public_fountain",
+      "description": "Static public drinking fountain visual fixture",
+      "category": "fixture",
+      "min_m": [
+        -0.275,
+        -0.23,
+        0.0
+      ],
+      "max_m": [
+        0.275,
+        0.23,
+        1.04487
+      ],
+      "size_m": [
+        0.55,
+        0.46,
+        1.04487
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 3444,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - hallblue",
+        "Public Facility - metal",
+        "Public Facility - porcelain",
+        "Public Facility - screenblue"
+      ]
+    },
+    "towels": {
+      "collection": "public_towels",
+      "description": "Small soft stacked changing-room towels",
+      "category": "prop",
+      "min_m": [
+        -0.135,
+        -0.1025,
+        0.0075
+      ],
+      "max_m": [
+        0.135,
+        0.095,
+        0.1685
+      ],
+      "size_m": [
+        0.27,
+        0.1975,
+        0.161
+      ],
+      "evaluated_parts": 9,
+      "evaluated_triangles": 2700,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - hallmint",
+        "Public Facility - offwhite",
+        "Public Facility - palecloth"
+      ]
+    },
+    "sports_gear": {
+      "collection": "public_sports_gear",
+      "description": "Small mixed sports gear display",
+      "category": "composition",
+      "min_m": [
+        -0.36931,
+        -0.3685,
+        0.0
+      ],
+      "max_m": [
+        0.43123,
+        0.38102,
+        0.28
+      ],
+      "size_m": [
+        0.80054,
+        0.74952,
+        0.28
+      ],
+      "evaluated_parts": 124,
+      "evaluated_triangles": 71440,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookcream",
+        "Public Facility - hallblue",
+        "Public Facility - hallmint",
+        "Public Facility - metal",
+        "Public Facility - net",
+        "Public Facility - offwhite",
+        "Public Facility - rubber"
+      ]
+    },
+    "wc_toilet": {
+      "collection": "public_wc_toilet",
+      "description": "Static public WC porcelain bowl, pedestal and cistern",
+      "category": "fixture",
+      "min_m": [
+        -0.195,
+        -0.314,
+        0.0
+      ],
+      "max_m": [
+        0.195,
+        0.287,
+        0.8155
+      ],
+      "size_m": [
+        0.39,
+        0.601,
+        0.8155
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 2738,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - metal",
+        "Public Facility - offwhite",
+        "Public Facility - porcelain"
+      ]
+    },
+    "sink": {
+      "collection": "public_sink",
+      "description": "Static public wash basin and pedestal",
+      "category": "fixture",
+      "min_m": [
+        -0.27,
+        -0.23,
+        0.0
+      ],
+      "max_m": [
+        0.27,
+        0.19,
+        0.993
+      ],
+      "size_m": [
+        0.54,
+        0.42,
+        0.993
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 3688,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - metal",
+        "Public Facility - porcelain",
+        "Public Facility - screenblue"
+      ]
+    },
+    "restroom_mirror": {
+      "collection": "public_restroom_mirror",
+      "description": "Warm-framed stylized washroom mirror",
+      "category": "fixture",
+      "min_m": [
+        -0.25,
+        -0.055,
+        0.0
+      ],
+      "max_m": [
+        0.25,
+        0.0335,
+        0.75
+      ],
+      "size_m": [
+        0.5,
+        0.0885,
+        0.75
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 1200,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - offwhite",
+        "Public Facility - screenblue",
+        "Public Facility - wood"
+      ]
+    },
+    "soap_dispenser": {
+      "collection": "public_soap_dispenser",
+      "description": "Static wall soap dispenser",
+      "category": "fixture",
+      "min_m": [
+        -0.0575,
+        -0.0755,
+        0.0
+      ],
+      "max_m": [
+        0.0575,
+        0.043,
+        0.27
+      ],
+      "size_m": [
+        0.115,
+        0.1185,
+        0.27
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 900,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - hallblue",
+        "Public Facility - hallmint",
+        "Public Facility - offwhite"
+      ]
+    },
+    "hand_dryer": {
+      "collection": "public_hand_dryer",
+      "description": "Static hand dryer fixture",
+      "category": "fixture",
+      "min_m": [
+        -0.125,
+        -0.088,
+        0.0
+      ],
+      "max_m": [
+        0.125,
+        0.0725,
+        0.32
+      ],
+      "size_m": [
+        0.25,
+        0.1605,
+        0.32
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 900,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - metal",
+        "Public Facility - offwhite",
+        "Public Facility - slate"
+      ]
+    },
+    "toilet_roll": {
+      "collection": "public_toilet_roll",
+      "description": "Wall-mounted neutral paper roll",
+      "category": "fixture",
+      "min_m": [
+        -0.075,
+        -0.139,
+        0.0
+      ],
+      "max_m": [
+        0.075,
+        0.0135,
+        0.14
+      ],
+      "size_m": [
+        0.15,
+        0.1525,
+        0.14
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 2208,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookcream",
+        "Public Facility - metal",
+        "Public Facility - offwhite"
+      ]
+    },
+    "stall_partition": {
+      "collection": "public_stall_partition",
+      "description": "Public stall, fixed partly open visual door",
+      "category": "module",
+      "min_m": [
+        -0.6,
+        -0.83178,
+        0.0
+      ],
+      "max_m": [
+        0.62617,
+        0.785,
+        2.14
+      ],
+      "size_m": [
+        1.22617,
+        1.61678,
+        2.14
+      ],
+      "evaluated_parts": 9,
+      "evaluated_triangles": 2700,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - hallblue",
+        "Public Facility - hallmint",
+        "Public Facility - metal"
+      ]
+    },
+    "restroom_bin": {
+      "collection": "public_restroom_bin",
+      "description": "Neutral pedestal restroom bin",
+      "category": "prop",
+      "min_m": [
+        -0.145,
+        -0.1835,
+        0.0
+      ],
+      "max_m": [
+        0.145,
+        0.145,
+        0.4935
+      ],
+      "size_m": [
+        0.29,
+        0.3285,
+        0.4935
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 1220,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - hallblue",
+        "Public Facility - hallmint",
+        "Public Facility - metal"
+      ]
+    },
+    "bin_food": {
+      "collection": "public_bin_food",
+      "description": "Green organic-sorting static bin",
+      "category": "fixture",
+      "min_m": [
+        -0.335,
+        -0.32,
+        0.0
+      ],
+      "max_m": [
+        0.335,
+        0.295,
+        1.06224
+      ],
+      "size_m": [
+        0.67,
+        0.615,
+        1.06224
+      ],
+      "evaluated_parts": 9,
+      "evaluated_triangles": 3360,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - darkopening",
+        "Public Facility - offwhite",
+        "Public Facility - slate",
+        "Public Facility - wastegreen"
+      ]
+    },
+    "bin_recycle": {
+      "collection": "public_bin_recycle",
+      "description": "Blue recycling sort pictogram bin",
+      "category": "variant",
+      "min_m": [
+        -0.335,
+        -0.317,
+        0.0
+      ],
+      "max_m": [
+        0.335,
+        0.295,
+        1.06224
+      ],
+      "size_m": [
+        0.67,
+        0.612,
+        1.06224
+      ],
+      "evaluated_parts": 9,
+      "evaluated_triangles": 2700,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - darkopening",
+        "Public Facility - offwhite",
+        "Public Facility - slate",
+        "Public Facility - wasteblue"
+      ]
+    },
+    "bin_paper": {
+      "collection": "public_bin_paper",
+      "description": "Ochre paper-sorting pictogram bin",
+      "category": "variant",
+      "min_m": [
+        -0.335,
+        -0.3215,
+        0.0
+      ],
+      "max_m": [
+        0.335,
+        0.295,
+        1.06224
+      ],
+      "size_m": [
+        0.67,
+        0.6165,
+        1.06224
+      ],
+      "evaluated_parts": 11,
+      "evaluated_triangles": 3300,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - darkopening",
+        "Public Facility - offwhite",
+        "Public Facility - slate",
+        "Public Facility - wasteochre"
+      ]
+    },
+    "bin_residual": {
+      "collection": "public_bin_residual",
+      "description": "Muted residual waste sorting bin",
+      "category": "variant",
+      "min_m": [
+        -0.335,
+        -0.316,
+        0.0
+      ],
+      "max_m": [
+        0.335,
+        0.295,
+        1.06224
+      ],
+      "size_m": [
+        0.67,
+        0.611,
+        1.06224
+      ],
+      "evaluated_parts": 9,
+      "evaluated_triangles": 2700,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - darkopening",
+        "Public Facility - offwhite",
+        "Public Facility - slate",
+        "Public Facility - wastegrey"
+      ]
+    },
+    "recycle_shelter": {
+      "collection": "public_recycle_shelter",
+      "description": "Modular public recycling station rain shelter",
+      "category": "module",
+      "min_m": [
+        -1.775,
+        -0.74,
+        0.0
+      ],
+      "max_m": [
+        1.775,
+        0.74,
+        2.37
+      ],
+      "size_m": [
+        3.55,
+        1.48,
+        2.37
+      ],
+      "evaluated_parts": 18,
+      "evaluated_triangles": 7416,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - librarygreen",
+        "Public Facility - librarymint",
+        "Public Facility - offwhite",
+        "Public Facility - plaza",
+        "Public Facility - wall",
+        "Public Facility - wastegreen",
+        "Public Facility - wood"
+      ]
+    },
+    "recycle_station": {
+      "collection": "public_recycle_station",
+      "description": "Community waste sorting station with four bins",
+      "category": "scene",
+      "min_m": [
+        -1.775,
+        -0.74,
+        0.0
+      ],
+      "max_m": [
+        1.775,
+        0.74,
+        2.37
+      ],
+      "size_m": [
+        3.55,
+        1.48,
+        2.37
+      ],
+      "evaluated_parts": 56,
+      "evaluated_triangles": 19476,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - darkopening",
+        "Public Facility - librarygreen",
+        "Public Facility - librarymint",
+        "Public Facility - offwhite",
+        "Public Facility - plaza",
+        "Public Facility - slate",
+        "Public Facility - wall",
+        "Public Facility - wasteblue",
+        "Public Facility - wastegreen",
+        "Public Facility - wastegrey",
+        "Public Facility - wasteochre",
+        "Public Facility - wood"
+      ]
+    },
+    "library_shell": {
+      "collection": "public_library_shell",
+      "description": "10m plaza tile and raised library cutaway shell",
+      "category": "module",
+      "min_m": [
+        -5.0,
+        -5.0,
+        -0.204
+      ],
+      "max_m": [
+        5.0,
+        5.0,
+        3.4525
+      ],
+      "size_m": [
+        10.0,
+        10.0,
+        3.6565
+      ],
+      "evaluated_parts": 310,
+      "evaluated_triangles": 93000,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - cream",
+        "Public Facility - librarygreen",
+        "Public Facility - plaza",
+        "Public Facility - tile",
+        "Public Facility - wall",
+        "Public Facility - wood"
+      ]
+    },
+    "sport_shell": {
+      "collection": "public_sport_shell",
+      "description": "10m raised sports hall shell with wood boards",
+      "category": "variant",
+      "min_m": [
+        -5.0,
+        -5.0,
+        -0.204
+      ],
+      "max_m": [
+        5.0,
+        5.0,
+        3.4525
+      ],
+      "size_m": [
+        10.0,
+        10.0,
+        3.6565
+      ],
+      "evaluated_parts": 54,
+      "evaluated_triangles": 16200,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - cream",
+        "Public Facility - hallblue",
+        "Public Facility - lightwood",
+        "Public Facility - plaza",
+        "Public Facility - wall",
+        "Public Facility - wood"
+      ]
+    },
+    "wc_shell": {
+      "collection": "public_wc_shell",
+      "description": "Compact stand-alone public restroom cutaway shell",
+      "category": "module",
+      "min_m": [
+        -2.21,
+        -2.1,
+        -0.18
+      ],
+      "max_m": [
+        2.21,
+        2.1,
+        2.92
+      ],
+      "size_m": [
+        4.42,
+        4.2,
+        3.1
+      ],
+      "evaluated_parts": 69,
+      "evaluated_triangles": 20700,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - cream",
+        "Public Facility - hallmint",
+        "Public Facility - plaza",
+        "Public Facility - tile",
+        "Public Facility - wall",
+        "Public Facility - wood"
+      ]
+    },
+    "library_scene": {
+      "collection": "public_library_scene",
+      "description": "Compact standalone civic library with reading room and entrance",
+      "category": "scene",
+      "min_m": [
+        -5.0,
+        -5.0,
+        -0.204
+      ],
+      "max_m": [
+        5.0,
+        5.0,
+        3.4525
+      ],
+      "size_m": [
+        10.0,
+        10.0,
+        3.6565
+      ],
+      "evaluated_parts": 4852,
+      "evaluated_triangles": 402056,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookblue",
+        "Public Facility - bookcream",
+        "Public Facility - bookgreen",
+        "Public Facility - bookink",
+        "Public Facility - bookpaper",
+        "Public Facility - booksalmon",
+        "Public Facility - bookyellow",
+        "Public Facility - cream",
+        "Public Facility - darkopening",
+        "Public Facility - gold",
+        "Public Facility - green",
+        "Public Facility - green2",
+        "Public Facility - hallblue",
+        "Public Facility - leaf",
+        "Public Facility - librarygreen",
+        "Public Facility - librarymint",
+        "Public Facility - lightwood",
+        "Public Facility - metal",
+        "Public Facility - offwhite",
+        "Public Facility - palecloth",
+        "Public Facility - plaza",
+        "Public Facility - rubber",
+        "Public Facility - screenblue",
+        "Public Facility - slate",
+        "Public Facility - soil",
+        "Public Facility - terracotta",
+        "Public Facility - tile",
+        "Public Facility - wall",
+        "Public Facility - wood"
+      ]
+    },
+    "sports_scene": {
+      "collection": "public_sports_scene",
+      "description": "Community sports hall with public entrance and recreational activity zone",
+      "category": "scene",
+      "min_m": [
+        -5.0,
+        -5.0,
+        -0.204
+      ],
+      "max_m": [
+        5.0,
+        5.0,
+        3.4525
+      ],
+      "size_m": [
+        10.0,
+        10.0,
+        3.6565
+      ],
+      "evaluated_parts": 405,
+      "evaluated_triangles": 191060,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - ballorange",
+        "Public Facility - bookcream",
+        "Public Facility - court",
+        "Public Facility - courtline",
+        "Public Facility - cream",
+        "Public Facility - darkopening",
+        "Public Facility - green",
+        "Public Facility - green2",
+        "Public Facility - hallblue",
+        "Public Facility - hallmint",
+        "Public Facility - leaf",
+        "Public Facility - librarymint",
+        "Public Facility - lightwood",
+        "Public Facility - metal",
+        "Public Facility - net",
+        "Public Facility - offwhite",
+        "Public Facility - palecloth",
+        "Public Facility - plaza",
+        "Public Facility - porcelain",
+        "Public Facility - rubber",
+        "Public Facility - screenblue",
+        "Public Facility - soil",
+        "Public Facility - terracotta",
+        "Public Facility - wall",
+        "Public Facility - walnut",
+        "Public Facility - wood"
+      ]
+    },
+    "wc_scene": {
+      "collection": "public_wc_scene",
+      "description": "Community public restroom service module",
+      "category": "scene",
+      "min_m": [
+        -2.21,
+        -2.1,
+        -0.18
+      ],
+      "max_m": [
+        2.21,
+        2.1,
+        2.92
+      ],
+      "size_m": [
+        4.42,
+        4.2,
+        3.1
+      ],
+      "evaluated_parts": 154,
+      "evaluated_triangles": 52672,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookcream",
+        "Public Facility - bookink",
+        "Public Facility - cream",
+        "Public Facility - hallblue",
+        "Public Facility - hallmint",
+        "Public Facility - librarymint",
+        "Public Facility - metal",
+        "Public Facility - offwhite",
+        "Public Facility - plaza",
+        "Public Facility - porcelain",
+        "Public Facility - rubber",
+        "Public Facility - screenblue",
+        "Public Facility - slate",
+        "Public Facility - tile",
+        "Public Facility - wall",
+        "Public Facility - wood"
+      ]
+    },
+    "catalog_library": {
+      "collection": "public_catalog_library",
+      "description": "Library modular furniture and props catalog",
+      "category": "showcase",
+      "min_m": [
+        -3.125,
+        -1.95,
+        -0.14
+      ],
+      "max_m": [
+        3.125,
+        1.95,
+        2.14
+      ],
+      "size_m": [
+        6.25,
+        3.9,
+        2.28
+      ],
+      "evaluated_parts": 911,
+      "evaluated_triangles": 72728,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - bookblue",
+        "Public Facility - bookcream",
+        "Public Facility - bookgreen",
+        "Public Facility - bookink",
+        "Public Facility - bookpaper",
+        "Public Facility - booksalmon",
+        "Public Facility - bookyellow",
+        "Public Facility - gold",
+        "Public Facility - librarygreen",
+        "Public Facility - librarymint",
+        "Public Facility - lightwood",
+        "Public Facility - metal",
+        "Public Facility - offwhite",
+        "Public Facility - rubber",
+        "Public Facility - slate",
+        "Public Facility - wall",
+        "Public Facility - wood"
+      ]
+    },
+    "catalog_services": {
+      "collection": "public_catalog_services",
+      "description": "Public recreation, restroom and waste-sorting props catalog",
+      "category": "showcase",
+      "min_m": [
+        -3.6,
+        -2.7,
+        -0.145
+      ],
+      "max_m": [
+        3.6,
+        2.7,
+        3.1
+      ],
+      "size_m": [
+        7.2,
+        5.4,
+        3.245
+      ],
+      "evaluated_parts": 257,
+      "evaluated_triangles": 118654,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Public Facility - ballorange",
+        "Public Facility - bookcream",
+        "Public Facility - bookink",
+        "Public Facility - darkopening",
+        "Public Facility - hallblue",
+        "Public Facility - hallmint",
+        "Public Facility - librarygreen",
+        "Public Facility - lightwood",
+        "Public Facility - metal",
+        "Public Facility - net",
+        "Public Facility - offwhite",
+        "Public Facility - palecloth",
+        "Public Facility - porcelain",
+        "Public Facility - rubber",
+        "Public Facility - screenblue",
+        "Public Facility - slate",
+        "Public Facility - wall",
+        "Public Facility - walnut",
+        "Public Facility - wasteblue",
+        "Public Facility - wastegreen",
+        "Public Facility - wastegrey",
+        "Public Facility - wasteochre",
+        "Public Facility - wood"
+      ]
+    }
+  }
+}

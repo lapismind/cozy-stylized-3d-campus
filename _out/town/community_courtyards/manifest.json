@@ -1,0 +1,776 @@
+{
+  "units": "m",
+  "source": "src/community_courtyards.py",
+  "assets": [
+    {
+      "name": "Courtyard | Play rubber court tile",
+      "category": "component",
+      "description": "2 x 2 m courtyard surface, Z0..0.18 m, exact matching ground datum.",
+      "objects_direct": 1,
+      "expanded_meshes": 1,
+      "expanded_faces": 6,
+      "bounds_m": [
+        [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.18
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Exercise court tile",
+      "category": "component",
+      "description": "2 x 2 m courtyard surface, Z0..0.18 m, exact matching ground datum.",
+      "objects_direct": 1,
+      "expanded_meshes": 1,
+      "expanded_faces": 6,
+      "bounds_m": [
+        [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.18
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Laundry concrete pad tile",
+      "category": "component",
+      "description": "2 x 2 m courtyard surface, Z0..0.18 m, exact matching ground datum.",
+      "objects_direct": 1,
+      "expanded_meshes": 1,
+      "expanded_faces": 6,
+      "bounds_m": [
+        [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.18
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Small playground slide",
+      "category": "component",
+      "description": "Small children-sized stylized slide with platform, stair ladder, solid chute, side lips and visible support legs.",
+      "objects_direct": 40,
+      "expanded_meshes": 40,
+      "expanded_faces": 1346,
+      "bounds_m": [
+        [
+          -0.4963,
+          -2.03,
+          0.0
+        ],
+        [
+          0.4963,
+          1.74,
+          1.645
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Double playground swing",
+      "category": "component",
+      "description": "Two static hanging seats on a small A-frame, with bars, grounded feet and paired suspension rods. Not a functional swing rig.",
+      "objects_direct": 21,
+      "expanded_meshes": 21,
+      "expanded_faces": 1306,
+      "bounds_m": [
+        [
+          -1.41,
+          -0.86,
+          0.0
+        ],
+        [
+          1.41,
+          0.86,
+          2.091
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Playground sandbox",
+      "category": "component",
+      "description": "1.75 m square compact raised sandbox with real sand surface, softened timber edges and corner seats.",
+      "objects_direct": 10,
+      "expanded_meshes": 10,
+      "expanded_faces": 60,
+      "bounds_m": [
+        [
+          -0.89,
+          -0.89,
+          0.0
+        ],
+        [
+          0.89,
+          0.89,
+          0.3
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Sandbox scoop",
+      "category": "component",
+      "description": "Small original plastic toy scoop with rounded shallow bowl and chunky handle.",
+      "objects_direct": 2,
+      "expanded_meshes": 2,
+      "expanded_faces": 150,
+      "bounds_m": [
+        [
+          -0.086,
+          -0.161,
+          0.006
+        ],
+        [
+          0.086,
+          0.157,
+          0.0605
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Sandbox pail",
+      "category": "component",
+      "description": "Tiny two-tone open pail with rounded rim and stationary curved carry handle.",
+      "objects_direct": 2,
+      "expanded_meshes": 2,
+      "expanded_faces": 354,
+      "bounds_m": [
+        [
+          -0.101,
+          -0.092,
+          0.0
+        ],
+        [
+          0.101,
+          0.092,
+          0.24
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Low playground seesaw",
+      "category": "component",
+      "description": "Compact fixed-position seesaw on a softened pivot and rounded seats. No moving mechanism.",
+      "objects_direct": 9,
+      "expanded_meshes": 9,
+      "expanded_faces": 162,
+      "bounds_m": [
+        [
+          -1.18,
+          -0.275,
+          0.0
+        ],
+        [
+          1.18,
+          0.275,
+          0.9562
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Simple low climbing bars",
+      "category": "component",
+      "description": "Small freestanding child scale three-height bar frame, softened ends and grounded feet.",
+      "objects_direct": 17,
+      "expanded_meshes": 17,
+      "expanded_faces": 802,
+      "bounds_m": [
+        [
+          -0.8722,
+          -0.4422,
+          0.0
+        ],
+        [
+          0.8722,
+          0.4422,
+          1.201
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Balancing stepping logs",
+      "category": "component",
+      "description": "Set of four grounded low timber stepping discs with different heights, simple miniature playground element.",
+      "objects_direct": 16,
+      "expanded_meshes": 16,
+      "expanded_faces": 2480,
+      "bounds_m": [
+        [
+          -0.77,
+          -0.23,
+          0.0
+        ],
+        [
+          0.77,
+          0.23,
+          0.3225
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Spring playground rider",
+      "category": "component",
+      "description": "Original simplified animal rider with handholds and spring-like decorative base; static and unbranded.",
+      "objects_direct": 11,
+      "expanded_meshes": 11,
+      "expanded_faces": 1719,
+      "bounds_m": [
+        [
+          -0.27,
+          -0.4577,
+          0.0
+        ],
+        [
+          0.27,
+          0.325,
+          0.9975
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Outdoor air walker",
+      "category": "component",
+      "description": "Two grounded arch supports and two static swing pedal assemblies, stationary outdoor exercise station.",
+      "objects_direct": 21,
+      "expanded_meshes": 21,
+      "expanded_faces": 540,
+      "bounds_m": [
+        [
+          -0.7448,
+          -0.47,
+          0.0
+        ],
+        [
+          0.7448,
+          0.33,
+          1.455
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Outdoor waist twister",
+      "category": "component",
+      "description": "Two circular standing discs, direct central post and circular hand grip; static park fixture.",
+      "objects_direct": 29,
+      "expanded_meshes": 29,
+      "expanded_faces": 1026,
+      "bounds_m": [
+        [
+          -0.77,
+          -0.452,
+          0.0
+        ],
+        [
+          0.77,
+          0.452,
+          1.122
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Outdoor sit-up bench",
+      "category": "component",
+      "description": "Compact low inclined exercise bench, sculpted matte pads and fixed foot support.",
+      "objects_direct": 14,
+      "expanded_meshes": 14,
+      "expanded_faces": 352,
+      "bounds_m": [
+        [
+          -0.278,
+          -0.7783,
+          0.0
+        ],
+        [
+          0.278,
+          0.92,
+          0.784
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Outdoor parallel exercise bars",
+      "category": "component",
+      "description": "Two low parallel bars with four grounded support poles; compact static exercise station.",
+      "objects_direct": 10,
+      "expanded_meshes": 10,
+      "expanded_faces": 504,
+      "bounds_m": [
+        [
+          -0.4584,
+          -0.8,
+          0.0
+        ],
+        [
+          0.4584,
+          0.8,
+          1.1619
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Stretching ladder station",
+      "category": "component",
+      "description": "Single subdued green outdoor ladder-frame stretch station with stationary horizontal bars.",
+      "objects_direct": 12,
+      "expanded_meshes": 12,
+      "expanded_faces": 348,
+      "bounds_m": [
+        [
+          -0.5666,
+          -0.1066,
+          0.0
+        ],
+        [
+          0.5666,
+          0.1066,
+          1.86
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Outdoor step trainer",
+      "category": "component",
+      "description": "Two low round stepping platforms attached to a central handhold, compact stationary training fixture.",
+      "objects_direct": 15,
+      "expanded_meshes": 15,
+      "expanded_faces": 564,
+      "bounds_m": [
+        [
+          -0.68,
+          -0.24,
+          0.0
+        ],
+        [
+          0.68,
+          0.24,
+          1.196
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Fixed double clothesline frame",
+      "category": "component",
+      "description": "3.0 m double outdoor drying line with sturdy end supports and two parallel strings; grounded origin.",
+      "objects_direct": 12,
+      "expanded_meshes": 12,
+      "expanded_faces": 444,
+      "bounds_m": [
+        [
+          -1.5707,
+          -0.55,
+          0.0
+        ],
+        [
+          1.5707,
+          0.55,
+          1.887
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Folding laundry drying rack",
+      "category": "component",
+      "description": "Small unfolded X-frame rack with grounded feet, separate rails and slender horizontal lines.",
+      "objects_direct": 12,
+      "expanded_meshes": 12,
+      "expanded_faces": 144,
+      "bounds_m": [
+        [
+          -0.6568,
+          -0.467,
+          0.0139
+        ],
+        [
+          0.6568,
+          0.467,
+          0.987
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Hung bath towel",
+      "category": "component",
+      "description": "Soft blue folded towel with subtle hem and folds; anchor at clothesline height, extends downward.",
+      "objects_direct": 4,
+      "expanded_meshes": 4,
+      "expanded_faces": 756,
+      "bounds_m": [
+        [
+          -0.285,
+          -0.0469,
+          -0.759
+        ],
+        [
+          0.285,
+          0.0491,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Hung checked blanket",
+      "category": "component",
+      "description": "Muted warm blanket with woven fold relief, hanging-line anchor; decorative geometric stitched pattern.",
+      "objects_direct": 9,
+      "expanded_meshes": 9,
+      "expanded_faces": 1430,
+      "bounds_m": [
+        [
+          -0.38,
+          -0.0535,
+          -0.849
+        ],
+        [
+          0.38,
+          0.053,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Hung small hand towel",
+      "category": "component",
+      "description": "Short sage folded towel with soft mesh fold, hanging-line anchor.",
+      "objects_direct": 2,
+      "expanded_meshes": 2,
+      "expanded_faces": 576,
+      "bounds_m": [
+        [
+          -0.165,
+          -0.0339,
+          -0.419
+        ],
+        [
+          0.165,
+          0.0352,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Hanging shirt on hanger",
+      "category": "component",
+      "description": "Stylized original pastel shirt with sleeve silhouette, hanger and grounded hanging-line reference.",
+      "objects_direct": 5,
+      "expanded_meshes": 5,
+      "expanded_faces": 77,
+      "bounds_m": [
+        [
+          -0.4,
+          -0.0175,
+          -0.7
+        ],
+        [
+          0.4,
+          0.015,
+          0.0277
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Laundry clothespin",
+      "category": "component",
+      "description": "Small reusable wooden clip with twin tapered jaws and visible hinge; local origin centered on line.",
+      "objects_direct": 3,
+      "expanded_meshes": 3,
+      "expanded_faces": 62,
+      "bounds_m": [
+        [
+          -0.0317,
+          -0.017,
+          -0.0612
+        ],
+        [
+          0.0317,
+          0.017,
+          0.0132
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Laundry basket",
+      "category": "component",
+      "description": "Grounded open ventilated basket with molded rim, diagonal decorative openings and real hollow upper volume.",
+      "objects_direct": 28,
+      "expanded_meshes": 28,
+      "expanded_faces": 2198,
+      "bounds_m": [
+        [
+          -0.2574,
+          -0.227,
+          0.0
+        ],
+        [
+          0.2574,
+          0.227,
+          0.3648
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Folded laundry stack",
+      "category": "component",
+      "description": "Small short folded linen pile with a visible stripe hem, grounded for basket or bench display.",
+      "objects_direct": 6,
+      "expanded_meshes": 6,
+      "expanded_faces": 36,
+      "bounds_m": [
+        [
+          -0.175,
+          -0.12,
+          0.0
+        ],
+        [
+          0.175,
+          0.12,
+          0.14
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Courtyard perforated rest seat",
+      "category": "component",
+      "description": "Small ordinary painted-steel slat outdoor bench, quiet low-profile site furniture.",
+      "objects_direct": 14,
+      "expanded_meshes": 14,
+      "expanded_faces": 100,
+      "bounds_m": [
+        [
+          -0.765,
+          -0.2335,
+          0.0
+        ],
+        [
+          0.765,
+          0.2349,
+          0.8645
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Small courtyard dustpan bin",
+      "category": "component",
+      "description": "Compact lidded waste bin and side slot to place near seating; unbranded static prop.",
+      "objects_direct": 3,
+      "expanded_meshes": 3,
+      "expanded_faces": 150,
+      "bounds_m": [
+        [
+          -0.18,
+          -0.18,
+          0.0
+        ],
+        [
+          0.18,
+          0.18,
+          0.66
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Clothesline with daily laundry",
+      "category": "composition",
+      "description": "Independent fixed double clothesline loaded with folded towel, original shirt, blanket, paperless clips; static scene arrangement.",
+      "objects_direct": 17,
+      "expanded_meshes": 68,
+      "expanded_faces": 5235,
+      "bounds_m": [
+        [
+          -1.5707,
+          -0.5535,
+          0.0
+        ],
+        [
+          1.5707,
+          0.55,
+          1.887
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Folding rack with two towels",
+      "category": "composition",
+      "description": "Unfolded drying rack with separate hanging folded cloth and an open basket beside it.",
+      "objects_direct": 9,
+      "expanded_meshes": 64,
+      "expanded_faces": 3958,
+      "bounds_m": [
+        [
+          -0.6568,
+          -0.467,
+          0.0
+        ],
+        [
+          1.1674,
+          0.467,
+          0.987
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Ten metre children play courtyard",
+      "category": "scene",
+      "description": "10 x 10 m courtyard with compact play equipment on dedicated rubber pads and clear 2 m main walking cross.",
+      "objects_direct": 33,
+      "expanded_meshes": 180,
+      "expanded_faces": 4102,
+      "bounds_m": [
+        [
+          -5.0,
+          -5.0,
+          0.0
+        ],
+        [
+          5.0,
+          5.0,
+          2.271
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Ten metre community everyday courtyard",
+      "category": "scene",
+      "description": "10 x 10 m neighborhood daily courtyard with small exercise stations, stationary laundry drying area, rest seat, open public walking cross.",
+      "objects_direct": 32,
+      "expanded_meshes": 292,
+      "expanded_faces": 11835,
+      "bounds_m": [
+        [
+          -5.0,
+          -5.0,
+          0.0
+        ],
+        [
+          5.0,
+          5.0,
+          2.067
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Connected twenty metre courtyard pair",
+      "category": "composition",
+      "description": "Two actual adjacent 10 x 10 m ground cells form 20 x 10 m neighborhood community courtyard pair; open shared walkway at x=0, no buildings or simulation.",
+      "objects_direct": 2,
+      "expanded_meshes": 472,
+      "expanded_faces": 15937,
+      "bounds_m": [
+        [
+          -10.0,
+          -5.0,
+          0.0
+        ],
+        [
+          10.0,
+          5.0,
+          2.271
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Play equipment catalog",
+      "category": "composition",
+      "description": "Compact playground base equipment and small play props represented individually, static models only.",
+      "objects_direct": 10,
+      "expanded_meshes": 129,
+      "expanded_faces": 8385,
+      "bounds_m": [
+        [
+          -4.6,
+          -3.1,
+          -0.104
+        ],
+        [
+          4.6,
+          3.1,
+          1.7564
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Outdoor fitness equipment catalog",
+      "category": "composition",
+      "description": "Stationary outdoor fitness fixture assortment, grounded and separated. Not certified exercise apparatus.",
+      "objects_direct": 7,
+      "expanded_meshes": 102,
+      "expanded_faces": 3340,
+      "bounds_m": [
+        [
+          -3.9,
+          -2.6,
+          -0.104
+        ],
+        [
+          3.9,
+          2.6,
+          1.7112
+        ]
+      ]
+    },
+    {
+      "name": "Courtyard | Laundry and quiet rest catalog",
+      "category": "composition",
+      "description": "Separate cloth-line frame, loaded rack and daily props showing cloth anchors, baskets and rest seat.",
+      "objects_direct": 8,
+      "expanded_meshes": 187,
+      "expanded_faces": 11745,
+      "bounds_m": [
+        [
+          -3.69,
+          -2.5,
+          -0.104
+        ],
+        [
+          3.69,
+          2.5,
+          1.6983
+        ]
+      ]
+    }
+  ],
+  "embedded_references": [
+    "Land | Grass ground tile",
+    "Land | Paved paving tile"
+  ],
+  "preview_scenes": [
+    {
+      "name": "01 Connected two courtyards",
+      "file": "courtyards-connected.png"
+    },
+    {
+      "name": "02 Children playground overview",
+      "file": "courtyards-play-overview.png"
+    },
+    {
+      "name": "03 Everyday courtyard overview",
+      "file": "courtyards-daily-overview.png"
+    },
+    {
+      "name": "04 Play equipment catalog",
+      "file": "courtyards-play-catalog.png"
+    },
+    {
+      "name": "05 Fitness equipment catalog",
+      "file": "courtyards-fitness-catalog.png"
+    },
+    {
+      "name": "06 Laundry and quiet rest detail",
+      "file": "courtyards-laundry-catalog.png"
+    }
+  ]
+}

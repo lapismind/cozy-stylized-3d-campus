@@ -1,0 +1,904 @@
+{
+  "title": "Cozy Stylized 3D | Residential expansion",
+  "units": "metres, +Z up",
+  "assets": [
+    {
+      "id": "Basic wooden bed",
+      "collection": "Residence.Basic wooden bed",
+      "description": "1.56 x 2.12m basic bed, headboard +Y, duvet and pillows",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.79,
+          -1.085,
+          0.0
+        ],
+        [
+          0.79,
+          1.06,
+          1.24
+        ]
+      ],
+      "direct_objects": 15,
+      "instances": 0
+    },
+    {
+      "id": "Enhanced upholstered bed",
+      "collection": "Residence.Enhanced upholstered bed",
+      "description": "Same footprint/anchor; padded headboard and folded throw/storage",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.79,
+          -1.085,
+          0.0
+        ],
+        [
+          0.819,
+          1.06,
+          1.24
+        ]
+      ],
+      "direct_objects": 28,
+      "instances": 0
+    },
+    {
+      "id": "Bedside cabinet",
+      "collection": "Residence.Bedside cabinet",
+      "description": "Rounded bedside table with drawer",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.245,
+          -0.249,
+          0.0
+        ],
+        [
+          0.245,
+          0.235,
+          0.546
+        ]
+      ],
+      "direct_objects": 9,
+      "instances": 0
+    },
+    {
+      "id": "Basic wardrobe",
+      "collection": "Residence.Basic wardrobe",
+      "description": "1.45m wardrobe basic warm wood doors",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.725,
+          -0.367,
+          0.0
+        ],
+        [
+          0.725,
+          0.325,
+          1.9805
+        ]
+      ],
+      "direct_objects": 7,
+      "instances": 0
+    },
+    {
+      "id": "Enhanced wardrobe",
+      "collection": "Residence.Enhanced wardrobe",
+      "description": "Same anchored wardrobe with painted inset doors",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.725,
+          -0.367,
+          0.0
+        ],
+        [
+          0.725,
+          0.325,
+          1.9805
+        ]
+      ],
+      "direct_objects": 9,
+      "instances": 0
+    },
+    {
+      "id": "Bedroom dresser",
+      "collection": "Residence.Bedroom dresser",
+      "description": "Three-drawer dresser cabinet",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.55,
+          -0.295,
+          0.0
+        ],
+        [
+          0.55,
+          0.27,
+          0.9445
+        ]
+      ],
+      "direct_objects": 15,
+      "instances": 0
+    },
+    {
+      "id": "Bedside fabric lamp",
+      "collection": "Residence.Bedside fabric lamp",
+      "description": "Small fabric lampshade on warm stem",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.135,
+          -0.135,
+          0.0
+        ],
+        [
+          0.135,
+          0.135,
+          0.423
+        ]
+      ],
+      "direct_objects": 4,
+      "instances": 0
+    },
+    {
+      "id": "Bedside alarm clock",
+      "collection": "Residence.Bedside alarm clock",
+      "description": "Rounded bedside clock with geometric clockface",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0695,
+          -0.043,
+          0.0005
+        ],
+        [
+          0.0695,
+          0.028,
+          0.1355
+        ]
+      ],
+      "direct_objects": 16,
+      "instances": 0
+    },
+    {
+      "id": "Bedside books",
+      "collection": "Residence.Bedside books",
+      "description": "Three stacked cloth-bound books",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0845,
+          -0.1252,
+          0.003
+        ],
+        [
+          0.1233,
+          0.1252,
+          0.1335
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 0
+    },
+    {
+      "id": "Bedroom woven rug",
+      "collection": "Residence.Bedroom woven rug",
+      "description": "1.78m soft woven rug",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.89,
+          -0.56,
+          0.0
+        ],
+        [
+          0.89,
+          0.56,
+          0.0305
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 0
+    },
+    {
+      "id": "Lidded laundry hamper",
+      "collection": "Residence.Lidded laundry hamper",
+      "description": "Woven basket with lid",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.205,
+          -0.18,
+          0.0
+        ],
+        [
+          0.205,
+          0.18,
+          0.564
+        ]
+      ],
+      "direct_objects": 55,
+      "instances": 0
+    },
+    {
+      "id": "Pair of house slippers",
+      "collection": "Residence.Pair of house slippers",
+      "description": "Original cozy indoor slipper pair",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.1576,
+          -0.1208,
+          -0.0005
+        ],
+        [
+          0.1576,
+          0.1208,
+          0.0915
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 0
+    },
+    {
+      "id": "Open window curtains",
+      "collection": "Residence.Open window curtains",
+      "description": "Paired gathered curtains on rail",
+      "kind": "fixture",
+      "bounds_m": [
+        [
+          -1.0475,
+          -0.0438,
+          0.19
+        ],
+        [
+          1.0475,
+          0.0483,
+          2.2175
+        ]
+      ],
+      "direct_objects": 5,
+      "instances": 0
+    },
+    {
+      "id": "Apartment window facade bay",
+      "collection": "Residence.Apartment window facade bay",
+      "description": "3.6m modular bay with centered two-pane window",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.8,
+          -0.139,
+          0.0
+        ],
+        [
+          1.8,
+          0.111,
+          2.7
+        ]
+      ],
+      "direct_objects": 14,
+      "instances": 0
+    },
+    {
+      "id": "Bedroom open cutaway shell",
+      "collection": "Residence.Bedroom open cutaway shell",
+      "description": "4.8m x 4.0m warm oak bedroom shell",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -2.431,
+          -2.01,
+          -0.21
+        ],
+        [
+          2.41,
+          2.01,
+          2.7
+        ]
+      ],
+      "direct_objects": 54,
+      "instances": 1
+    },
+    {
+      "id": "Modest apartment bedroom",
+      "collection": "Residence.Modest apartment bedroom",
+      "description": "Cozy bedroom vignette with enhanced bed and basic wardrobe",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -2.431,
+          -2.01,
+          -0.21
+        ],
+        [
+          2.41,
+          2.01,
+          2.7
+        ]
+      ],
+      "direct_objects": 13,
+      "instances": 13
+    },
+    {
+      "id": "Basic wash vanity",
+      "collection": "Residence.Basic wash vanity",
+      "description": "0.98m wide vanity with modeled inset bowl and mixer",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.49,
+          -0.3275,
+          0.005
+        ],
+        [
+          0.49,
+          0.29,
+          1.0609
+        ]
+      ],
+      "direct_objects": 12,
+      "instances": 0
+    },
+    {
+      "id": "Enhanced wash vanity",
+      "collection": "Residence.Enhanced wash vanity",
+      "description": "Same footprint vanity with sage paint upgrade",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.49,
+          -0.3275,
+          0.005
+        ],
+        [
+          0.49,
+          0.29,
+          1.0609
+        ]
+      ],
+      "direct_objects": 12,
+      "instances": 0
+    },
+    {
+      "id": "Bathroom framed mirror",
+      "collection": "Residence.Bathroom framed mirror",
+      "description": "Rounded mirror and shelf, wall-mounted",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.38,
+          -0.145,
+          0.01
+        ],
+        [
+          0.38,
+          0.022,
+          0.79
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 0
+    },
+    {
+      "id": "Compact toilet",
+      "collection": "Residence.Compact toilet",
+      "description": "Short projection ceramic toilet with separate rounded seat",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.206,
+          -0.3846,
+          0.0
+        ],
+        [
+          0.206,
+          0.32,
+          0.896
+        ]
+      ],
+      "direct_objects": 5,
+      "instances": 0
+    },
+    {
+      "id": "Shower tray and half-open curtain",
+      "collection": "Residence.Shower tray and half-open curtain",
+      "description": "1m x 1.06m compact shower enclosure with fabric curtain",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.49,
+          -0.53,
+          0.0
+        ],
+        [
+          0.49,
+          0.53,
+          2.118
+        ]
+      ],
+      "direct_objects": 22,
+      "instances": 0
+    },
+    {
+      "id": "Wall shower fixture",
+      "collection": "Residence.Wall shower fixture",
+      "description": "Wall-supported mixer and overhead shower head",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.1,
+          -0.34,
+          0.72
+        ],
+        [
+          0.1,
+          0.0225,
+          2.013
+        ]
+      ],
+      "direct_objects": 17,
+      "instances": 0
+    },
+    {
+      "id": "Wall hand towel rail",
+      "collection": "Residence.Wall hand towel rail",
+      "description": "Mounted rail with folded cream hand towel",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.33,
+          -0.168,
+          -0.305
+        ],
+        [
+          0.33,
+          0.0,
+          0.138
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 0
+    },
+    {
+      "id": "Bath toiletries",
+      "collection": "Residence.Bath toiletries",
+      "description": "Shampoo bottles, brush cup and brushes, anonymous labels",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.2225,
+          -0.039,
+          0.0
+        ],
+        [
+          0.232,
+          0.067,
+          0.2705
+        ]
+      ],
+      "direct_objects": 16,
+      "instances": 0
+    },
+    {
+      "id": "Soap and dish",
+      "collection": "Residence.Soap and dish",
+      "description": "Small rounded pink soap and porcelain dish",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.07,
+          -0.05,
+          0.0
+        ],
+        [
+          0.07,
+          0.05,
+          0.0695
+        ]
+      ],
+      "direct_objects": 2,
+      "instances": 0
+    },
+    {
+      "id": "Ribbed bath mat",
+      "collection": "Residence.Ribbed bath mat",
+      "description": "Textured stylized bath mat",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.38,
+          -0.255,
+          0.0
+        ],
+        [
+          0.38,
+          0.255,
+          0.031
+        ]
+      ],
+      "direct_objects": 12,
+      "instances": 0
+    },
+    {
+      "id": "Bathroom tiled cutaway shell",
+      "collection": "Residence.Bathroom tiled cutaway shell",
+      "description": "3.2m x 3.1m open tiled room shell",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -1.625,
+          -1.575,
+          -0.2
+        ],
+        [
+          1.625,
+          1.575,
+          2.58
+        ]
+      ],
+      "direct_objects": 148,
+      "instances": 0
+    },
+    {
+      "id": "Modest apartment bathroom",
+      "collection": "Residence.Modest apartment bathroom",
+      "description": "Compact bathroom vignette, modeled fixtures and circulation",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -1.625,
+          -1.575,
+          -0.2
+        ],
+        [
+          1.625,
+          1.575,
+          2.58
+        ]
+      ],
+      "direct_objects": 11,
+      "instances": 10
+    },
+    {
+      "id": "Apartment sliding balcony door bay",
+      "collection": "Residence.Apartment sliding balcony door bay",
+      "description": "3.26m wide modular framed glazed balcony bay",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.63,
+          -0.105,
+          0.0
+        ],
+        [
+          1.63,
+          0.07,
+          2.6
+        ]
+      ],
+      "direct_objects": 11,
+      "instances": 0
+    },
+    {
+      "id": "Balcony railing 2m",
+      "collection": "Residence.Balcony railing 2m",
+      "description": "2m centered railing module with oak cap",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.005,
+          -0.06,
+          0.0
+        ],
+        [
+          1.005,
+          0.06,
+          1.1205
+        ]
+      ],
+      "direct_objects": 23,
+      "instances": 0
+    },
+    {
+      "id": "Compact balcony table",
+      "collection": "Residence.Compact balcony table",
+      "description": "Round folding table with oak top",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.35,
+          -0.35,
+          0.0281
+        ],
+        [
+          0.35,
+          0.35,
+          0.737
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 0
+    },
+    {
+      "id": "Compact balcony chair",
+      "collection": "Residence.Compact balcony chair",
+      "description": "Folding slatted wood and painted metal chair",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.21,
+          -0.2343,
+          0.0125
+        ],
+        [
+          0.21,
+          0.2219,
+          0.88
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 0
+    },
+    {
+      "id": "Folding laundry drying rack",
+      "collection": "Residence.Folding laundry drying rack",
+      "description": "Foldable drying rack, towels supported on actual rails",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.6,
+          -0.3714,
+          0.0215
+        ],
+        [
+          0.6,
+          0.3714,
+          0.859
+        ]
+      ],
+      "direct_objects": 23,
+      "instances": 0
+    },
+    {
+      "id": "Terracotta balcony planter",
+      "collection": "Residence.Terracotta balcony planter",
+      "description": "Original succulent-like potted foliage",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.2532,
+          -0.2532,
+          0.0
+        ],
+        [
+          0.2532,
+          0.2532,
+          0.6677
+        ]
+      ],
+      "direct_objects": 18,
+      "instances": 0
+    },
+    {
+      "id": "Balcony watering can",
+      "collection": "Residence.Balcony watering can",
+      "description": "Small painted original watering can",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.2692,
+          -0.126,
+          0.005
+        ],
+        [
+          0.3996,
+          0.126,
+          0.407
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 0
+    },
+    {
+      "id": "Apartment balcony shell",
+      "collection": "Residence.Apartment balcony shell",
+      "description": "3.7m x 2.45m balcony envelope with sliding bay and rails",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -1.86,
+          -1.24,
+          -0.18
+        ],
+        [
+          1.86,
+          1.24,
+          2.62
+        ]
+      ],
+      "direct_objects": 67,
+      "instances": 5
+    },
+    {
+      "id": "Apartment balcony nook",
+      "collection": "Residence.Apartment balcony nook",
+      "description": "Laundry, tea table and balcony plants",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -1.86,
+          -1.24,
+          -0.18
+        ],
+        [
+          1.86,
+          1.24,
+          2.62
+        ]
+      ],
+      "direct_objects": 7,
+      "instances": 7
+    },
+    {
+      "id": "Apartment entry door",
+      "collection": "Residence.Apartment entry door",
+      "description": "Framed 1.1m entrance door, panel detail and lever",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.55,
+          -0.102,
+          0.0
+        ],
+        [
+          0.55,
+          0.05,
+          2.15
+        ]
+      ],
+      "direct_objects": 9,
+      "instances": 0
+    },
+    {
+      "id": "Compact shoe rack",
+      "collection": "Residence.Compact shoe rack",
+      "description": "Open three shelf entry bench/storage",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.3525,
+          -0.16,
+          0.0
+        ],
+        [
+          0.3525,
+          0.16,
+          0.6
+        ]
+      ],
+      "direct_objects": 5,
+      "instances": 0
+    },
+    {
+      "id": "Entry key tray",
+      "collection": "Residence.Entry key tray",
+      "description": "Small keys and tray",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.13,
+          -0.1,
+          0.0
+        ],
+        [
+          0.13,
+          0.1,
+          0.079
+        ]
+      ],
+      "direct_objects": 5,
+      "instances": 0
+    },
+    {
+      "id": "Entry door mat",
+      "collection": "Residence.Entry door mat",
+      "description": "Small woven entry mat",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.41,
+          -0.22,
+          0.0
+        ],
+        [
+          0.41,
+          0.22,
+          0.0295
+        ]
+      ],
+      "direct_objects": 16,
+      "instances": 0
+    },
+    {
+      "id": "Half-level shared stair landing",
+      "collection": "Residence.Half-level shared stair landing",
+      "description": "Eight 180mm risers, 280mm treads, railings and upper landing; visual static",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.575,
+          -1.269,
+          0.0
+        ],
+        [
+          0.575,
+          1.67,
+          2.389
+        ]
+      ],
+      "direct_objects": 33,
+      "instances": 0
+    },
+    {
+      "id": "Shared apartment entrance and stairs",
+      "collection": "Residence.Shared apartment entrance and stairs",
+      "description": "Entry corridor with real short stairs, landing and residential door",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -2.35,
+          -1.9,
+          -0.2
+        ],
+        [
+          2.35,
+          1.9,
+          2.7
+        ]
+      ],
+      "direct_objects": 83,
+      "instances": 6
+    },
+    {
+      "id": "Residential furniture upgrades showcase",
+      "collection": "Residence.Residential furniture upgrades showcase",
+      "description": "Basic/enhanced furniture on matching anchors, bath and balcony prop samplers",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -2.87,
+          -1.82,
+          -0.11
+        ],
+        [
+          2.89,
+          2.075,
+          1.624
+        ]
+      ],
+      "direct_objects": 18,
+      "instances": 12
+    }
+  ],
+  "preview_scenes": [
+    "01 Bedroom",
+    "02 Bathroom",
+    "03 Balcony",
+    "04 Entrance and stairs",
+    "05 Upgrade and prop kit"
+  ],
+  "previews": [
+    "bedroom.png",
+    "bathroom.png",
+    "balcony.png",
+    "entry-stairs.png",
+    "residential-upgrades.png"
+  ],
+  "stair_rise_m": 0.18,
+  "stair_tread_m": 0.28,
+  "stair_count": 8,
+  "bounds_method": "evaluated isolated collection append mesh extents"
+}

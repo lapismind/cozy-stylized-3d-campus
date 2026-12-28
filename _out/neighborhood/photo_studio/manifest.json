@@ -1,0 +1,798 @@
+{
+  "title": "Cozy Stylized 3D | Neighborhood photo studio",
+  "units": "metres, +Z up",
+  "assets": [
+    {
+      "id": "Camera body",
+      "collection": "Photo.Camera body",
+      "description": "Original unbranded studio interchangeable lens camera",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.081,
+          -0.176,
+          0.0
+        ],
+        [
+          0.0855,
+          0.0695,
+          0.1515
+        ]
+      ],
+      "direct_objects": 31,
+      "instances": 0
+    },
+    {
+      "id": "Camera tripod",
+      "collection": "Photo.Camera tripod",
+      "description": "Grounded three-leg adjustable camera stand",
+      "kind": "equipment",
+      "bounds_m": [
+        [
+          -0.279,
+          -0.4572,
+          -0.0005
+        ],
+        [
+          0.5205,
+          0.4572,
+          1.39
+        ]
+      ],
+      "direct_objects": 11,
+      "instances": 0
+    },
+    {
+      "id": "Camera rig",
+      "collection": "Photo.Camera rig",
+      "description": "Camera securely mounted on tripod",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.279,
+          -0.4572,
+          -0.0005
+        ],
+        [
+          0.5205,
+          0.4572,
+          1.5415
+        ]
+      ],
+      "direct_objects": 2,
+      "instances": 2
+    },
+    {
+      "id": "Softbox stand",
+      "collection": "Photo.Softbox stand",
+      "description": "Rectangular portrait softbox on tripod",
+      "kind": "equipment",
+      "bounds_m": [
+        [
+          -0.301,
+          -0.3596,
+          -0.0005
+        ],
+        [
+          0.4105,
+          0.3596,
+          2.131
+        ]
+      ],
+      "direct_objects": 17,
+      "instances": 0
+    },
+    {
+      "id": "Umbrella reflector",
+      "collection": "Photo.Umbrella reflector",
+      "description": "Open reflector umbrella and studio stand",
+      "kind": "equipment",
+      "bounds_m": [
+        [
+          -0.4448,
+          -0.44,
+          -0.0005
+        ],
+        [
+          0.4448,
+          0.3856,
+          2.0948
+        ]
+      ],
+      "direct_objects": 37,
+      "instances": 0
+    },
+    {
+      "id": "Round reflector",
+      "collection": "Photo.Round reflector",
+      "description": "Round bounce reflector with stand",
+      "kind": "equipment",
+      "bounds_m": [
+        [
+          -0.432,
+          -0.3163,
+          -0.0005
+        ],
+        [
+          0.432,
+          0.3163,
+          1.832
+        ]
+      ],
+      "direct_objects": 13,
+      "instances": 0
+    },
+    {
+      "id": "Backdrop rig",
+      "collection": "Photo.Backdrop rig",
+      "description": "Blue seamless muslin with floor sweep and two support stands",
+      "kind": "equipment",
+      "bounds_m": [
+        [
+          -1.31,
+          -1.26,
+          0.0
+        ],
+        [
+          1.31,
+          0.3001,
+          2.171
+        ]
+      ],
+      "direct_objects": 13,
+      "instances": 0
+    },
+    {
+      "id": "Spare backdrop rolls",
+      "collection": "Photo.Spare backdrop rolls",
+      "description": "Three standing portrait paper rolls",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.193,
+          -0.093,
+          0.0
+        ],
+        [
+          0.331,
+          0.093,
+          1.653
+        ]
+      ],
+      "direct_objects": 15,
+      "instances": 0
+    },
+    {
+      "id": "Posing stool",
+      "collection": "Photo.Posing stool",
+      "description": "Round padded portrait stool with wooden legs",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.205,
+          -0.205,
+          0.0005
+        ],
+        [
+          0.205,
+          0.205,
+          0.5375
+        ]
+      ],
+      "direct_objects": 8,
+      "instances": 0
+    },
+    {
+      "id": "Waiting bench",
+      "collection": "Photo.Waiting bench",
+      "description": "Cozy waiting bench with sage upholstered cushion",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.635,
+          -0.22,
+          0.0
+        ],
+        [
+          0.635,
+          0.22,
+          0.508
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 0
+    },
+    {
+      "id": "Checkout cabinet",
+      "collection": "Photo.Checkout cabinet",
+      "description": "Wood checkout surface and paneled sage cabinetry",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.755,
+          -0.345,
+          0.0
+        ],
+        [
+          0.755,
+          0.345,
+          0.9965
+        ]
+      ],
+      "direct_objects": 12,
+      "instances": 0
+    },
+    {
+      "id": "Photo printer",
+      "collection": "Photo.Photo printer",
+      "description": "Countertop photo printer with tray and controls",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.26,
+          -0.358,
+          0.005
+        ],
+        [
+          0.26,
+          0.21,
+          0.309
+        ]
+      ],
+      "direct_objects": 10,
+      "instances": 0
+    },
+    {
+      "id": "Open sample album",
+      "collection": "Photo.Open sample album",
+      "description": "Open album with hand-made geometric landscapes",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.154,
+          -0.13,
+          0.0
+        ],
+        [
+          0.154,
+          0.13,
+          0.0545
+        ]
+      ],
+      "direct_objects": 20,
+      "instances": 0
+    },
+    {
+      "id": "Closed album",
+      "collection": "Photo.Closed album",
+      "description": "Clothbound sample album",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.129,
+          -0.1015,
+          0.0025
+        ],
+        [
+          0.129,
+          0.1015,
+          0.079
+        ]
+      ],
+      "direct_objects": 4,
+      "instances": 0
+    },
+    {
+      "id": "Landscape frame wide",
+      "collection": "Photo.Landscape frame wide",
+      "description": "Wooden wide frame with original abstract landscape",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.175,
+          -0.035,
+          0.006
+        ],
+        [
+          0.175,
+          0.013,
+          0.246
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 0
+    },
+    {
+      "id": "Landscape frame tall",
+      "collection": "Photo.Landscape frame tall",
+      "description": "Vertical landscape sample picture",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.105,
+          -0.035,
+          0.006
+        ],
+        [
+          0.105,
+          0.013,
+          0.306
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 0
+    },
+    {
+      "id": "Landscape frame square",
+      "collection": "Photo.Landscape frame square",
+      "description": "Square sample print with original geometry artwork",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.125,
+          -0.035,
+          0.006
+        ],
+        [
+          0.125,
+          0.013,
+          0.256
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 0
+    },
+    {
+      "id": "Tabletop frame",
+      "collection": "Photo.Tabletop frame",
+      "description": "Frame with folding desk stand",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.175,
+          -0.035,
+          0.0051
+        ],
+        [
+          0.175,
+          0.094,
+          0.246
+        ]
+      ],
+      "direct_objects": 2,
+      "instances": 1
+    },
+    {
+      "id": "Photo print stack",
+      "collection": "Photo.Photo print stack",
+      "description": "Five stacked original geometric sample photo prints",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.109,
+          -0.0732,
+          0.0015
+        ],
+        [
+          0.1078,
+          0.0716,
+          0.022
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 0
+    },
+    {
+      "id": "Photo paper packs",
+      "collection": "Photo.Photo paper packs",
+      "description": "Stacked generic photo-paper cartons",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.085,
+          -0.115,
+          0.003
+        ],
+        [
+          0.113,
+          0.115,
+          0.154
+        ]
+      ],
+      "direct_objects": 15,
+      "instances": 0
+    },
+    {
+      "id": "Print envelopes",
+      "collection": "Photo.Print envelopes",
+      "description": "Kraft photographic order sleeves",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0765,
+          -0.1025,
+          0.002
+        ],
+        [
+          0.1445,
+          0.1025,
+          0.019
+        ]
+      ],
+      "direct_objects": 5,
+      "instances": 0
+    },
+    {
+      "id": "Film canisters",
+      "collection": "Photo.Film canisters",
+      "description": "Pair of unbranded photographic canisters",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.061,
+          -0.024,
+          0.0
+        ],
+        [
+          0.061,
+          0.024,
+          0.071
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 0
+    },
+    {
+      "id": "Display shelf",
+      "collection": "Photo.Display shelf",
+      "description": "Freestanding sample albums and supplies shelf",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.4,
+          -0.16,
+          0.0
+        ],
+        [
+          0.4,
+          0.16,
+          1.62
+        ]
+      ],
+      "direct_objects": 12,
+      "instances": 0
+    },
+    {
+      "id": "Analog print rack",
+      "collection": "Photo.Analog print rack",
+      "description": "Standing drying rack with original test prints",
+      "kind": "equipment",
+      "bounds_m": [
+        [
+          -0.3315,
+          -0.145,
+          0.0
+        ],
+        [
+          0.3315,
+          0.145,
+          1.36
+        ]
+      ],
+      "direct_objects": 57,
+      "instances": 0
+    },
+    {
+      "id": "Speedlight",
+      "collection": "Photo.Speedlight",
+      "description": "Compact flash unit",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0335,
+          -0.03,
+          0.0
+        ],
+        [
+          0.0335,
+          0.025,
+          0.125
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 0
+    },
+    {
+      "id": "Lens cap",
+      "collection": "Photo.Lens cap",
+      "description": "Removable front cap",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.045,
+          -0.045,
+          0.0
+        ],
+        [
+          0.045,
+          0.045,
+          0.035
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 0
+    },
+    {
+      "id": "Spare lens",
+      "collection": "Photo.Spare lens",
+      "description": "Studio camera spare lens",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.052,
+          -0.052,
+          0.0
+        ],
+        [
+          0.052,
+          0.052,
+          0.1515
+        ]
+      ],
+      "direct_objects": 5,
+      "instances": 0
+    },
+    {
+      "id": "Light meter",
+      "collection": "Photo.Light meter",
+      "description": "Handheld photographic light meter",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0315,
+          -0.06,
+          0.0
+        ],
+        [
+          0.0315,
+          0.0665,
+          0.0515
+        ]
+      ],
+      "direct_objects": 4,
+      "instances": 0
+    },
+    {
+      "id": "Camera bag",
+      "collection": "Photo.Camera bag",
+      "description": "Padded canvas shoulder bag",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -1.095,
+          -1.0,
+          -0.665
+        ],
+        [
+          1.095,
+          1.0,
+          1.38
+        ]
+      ],
+      "direct_objects": 7,
+      "instances": 0
+    },
+    {
+      "id": "Prop basket",
+      "collection": "Photo.Prop basket",
+      "description": "Woven basket for portrait accessories",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -1.15,
+          -1.11,
+          -0.81
+        ],
+        [
+          1.15,
+          1.11,
+          1.28
+        ]
+      ],
+      "direct_objects": 39,
+      "instances": 0
+    },
+    {
+      "id": "Portrait teddy",
+      "collection": "Photo.Portrait teddy",
+      "description": "Small unbranded plush bear studio prop",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0854,
+          -0.074,
+          0.0
+        ],
+        [
+          0.0854,
+          0.047,
+          0.2585
+        ]
+      ],
+      "direct_objects": 15,
+      "instances": 0
+    },
+    {
+      "id": "Desk plant",
+      "collection": "Photo.Desk plant",
+      "description": "Small leafy potted plant",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.086,
+          -0.086,
+          0.003
+        ],
+        [
+          0.086,
+          0.086,
+          0.3189
+        ]
+      ],
+      "direct_objects": 16,
+      "instances": 0
+    },
+    {
+      "id": "Checkout terminal",
+      "collection": "Photo.Checkout terminal",
+      "description": "Small non-branded display terminal",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0805,
+          -0.055,
+          0.001
+        ],
+        [
+          0.0805,
+          0.055,
+          0.2052
+        ]
+      ],
+      "direct_objects": 4,
+      "instances": 0
+    },
+    {
+      "id": "Studio pictogram sign",
+      "collection": "Photo.Studio pictogram sign",
+      "description": "Replaceable photographic shop wall panel, no text",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.255,
+          -0.041,
+          0.0
+        ],
+        [
+          0.255,
+          0.018,
+          0.262
+        ]
+      ],
+      "direct_objects": 8,
+      "instances": 0
+    },
+    {
+      "id": "Photo shop shell",
+      "collection": "Photo.Photo shop shell",
+      "description": "Open 5.9m photo studio shell, wood floor, mint dado",
+      "kind": "room_base",
+      "bounds_m": [
+        [
+          -2.965,
+          -2.275,
+          -0.2
+        ],
+        [
+          2.96,
+          2.281,
+          2.66
+        ]
+      ],
+      "direct_objects": 95,
+      "instances": 0
+    },
+    {
+      "id": "Portrait equipment setup",
+      "collection": "Photo.Portrait equipment setup",
+      "description": "Backdrop, stool, camera and two lighting rigs",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -2.3436,
+          -1.9572,
+          0.0115
+        ],
+        [
+          1.1979,
+          0.9201,
+          2.183
+        ]
+      ],
+      "direct_objects": 5,
+      "instances": 5
+    },
+    {
+      "id": "Neighborhood photo studio",
+      "collection": "Photo.Neighborhood photo studio",
+      "description": "Complete cozy portrait shop with separate photo and service areas",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -3.6538,
+          -2.883,
+          -0.798
+        ],
+        [
+          3.0052,
+          2.281,
+          2.66
+        ]
+      ],
+      "direct_objects": 28,
+      "instances": 28
+    },
+    {
+      "id": "Photo service counter showcase",
+      "collection": "Photo.Photo service counter showcase",
+      "description": "Checkout cabinet and display storage detail",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -1.4815,
+          -0.345,
+          0.0
+        ],
+        [
+          1.65,
+          0.73,
+          1.9339
+        ]
+      ],
+      "direct_objects": 13,
+      "instances": 13
+    },
+    {
+      "id": "Photo small props catalog",
+      "collection": "Photo.Photo small props catalog",
+      "description": "Individual equipment, albums and print supplies on display tiles",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -1.535,
+          -1.8,
+          -0.665
+        ],
+        [
+          0.86,
+          0.64,
+          1.38
+        ]
+      ],
+      "direct_objects": 45,
+      "instances": 15
+    }
+  ],
+  "preview_scenes": [
+    "01 Neighborhood photo shop",
+    "02 Portrait equipment",
+    "03 Print and service counter",
+    "04 Photography small objects"
+  ],
+  "previews": [
+    "studio-overview.png",
+    "portrait-equipment-detail.png",
+    "print-counter-detail.png",
+    "photo-small-objects.png"
+  ]
+}

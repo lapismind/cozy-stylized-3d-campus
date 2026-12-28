@@ -1,0 +1,1050 @@
+{
+  "title": "Cozy Stylized 3D | Neighborhood lane and community corner",
+  "units": "m",
+  "axis": "+Z",
+  "front": "-Y",
+  "source": "src/street_modules.py",
+  "assets": {
+    "plaster_panel": {
+      "collection": "NBL_ST_plaster_panel",
+      "name": "Plaster wall panel",
+      "kind": "module",
+      "mount": "ground",
+      "description": "3 m facade panel with lower paint and stone plinth.",
+      "bounds_min_m": [
+        -1.51,
+        -0.201,
+        0.0
+      ],
+      "bounds_max_m": [
+        1.51,
+        0.145,
+        2.82
+      ],
+      "size_m": [
+        3.02,
+        0.346,
+        2.82
+      ],
+      "evaluated_mesh_curve_parts": 7,
+      "evaluated_triangles": 1316,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "roller_shutter": {
+      "collection": "NBL_ST_roller_shutter",
+      "name": "Roller shutter",
+      "kind": "module",
+      "mount": "ground",
+      "description": "2.3 m recessed closed enamel shutter, profile slats and sill.",
+      "bounds_min_m": [
+        -1.15,
+        -0.1664,
+        0.0
+      ],
+      "bounds_max_m": [
+        1.15,
+        0.0995,
+        2.2675
+      ],
+      "size_m": [
+        2.3,
+        0.2659,
+        2.2675
+      ],
+      "evaluated_mesh_curve_parts": 59,
+      "evaluated_triangles": 10836,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "residential_door": {
+      "collection": "NBL_ST_residential_door",
+      "name": "Residential door",
+      "kind": "module",
+      "mount": "ground",
+      "description": "Glazed entry door with recessed panels and metal handle.",
+      "bounds_min_m": [
+        -0.54,
+        -0.21,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.54,
+        0.077,
+        2.17
+      ],
+      "size_m": [
+        1.08,
+        0.287,
+        2.17
+      ],
+      "evaluated_mesh_curve_parts": 19,
+      "evaluated_triangles": 3860,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "frosted_window": {
+      "collection": "NBL_ST_frosted_window",
+      "name": "Frosted window",
+      "kind": "module",
+      "mount": "wall bottom",
+      "description": "Framed opaque privacy pane and sill.",
+      "bounds_min_m": [
+        -0.7,
+        -0.25,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.7,
+        0.06,
+        1.1
+      ],
+      "size_m": [
+        1.4,
+        0.31,
+        1.1
+      ],
+      "evaluated_mesh_curve_parts": 12,
+      "evaluated_triangles": 2256,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "sign_fascia": {
+      "collection": "NBL_ST_sign_fascia",
+      "name": "Blank storefront fascia",
+      "kind": "prop",
+      "mount": "wall bottom",
+      "description": "Neutral replaceable field; original pictogram and no lettering.",
+      "bounds_min_m": [
+        -1.175,
+        -0.095,
+        0.0
+      ],
+      "bounds_max_m": [
+        1.175,
+        0.046,
+        0.37
+      ],
+      "size_m": [
+        2.35,
+        0.141,
+        0.37
+      ],
+      "evaluated_mesh_curve_parts": 11,
+      "evaluated_triangles": 3208,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "striped_awning": {
+      "collection": "NBL_ST_striped_awning",
+      "name": "Fabric striped awning",
+      "kind": "module",
+      "mount": "wall bottom",
+      "description": "Sewn strip canopy with scallop edge and supports.",
+      "bounds_min_m": [
+        -1.275,
+        -1.006,
+        0.003
+      ],
+      "bounds_max_m": [
+        1.275,
+        0.0845,
+        0.5175
+      ],
+      "size_m": [
+        2.55,
+        1.0905,
+        0.5145
+      ],
+      "evaluated_mesh_curve_parts": 34,
+      "evaluated_triangles": 2404,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "paving_square": {
+      "collection": "NBL_ST_paving_square",
+      "name": "Square paving tile module",
+      "kind": "module",
+      "mount": "ground",
+      "description": "1.2 m square modular array with grout and subtle color shifts.",
+      "bounds_min_m": [
+        -0.598,
+        -0.598,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.598,
+        0.598,
+        0.077
+      ],
+      "size_m": [
+        1.196,
+        1.196,
+        0.077
+      ],
+      "evaluated_mesh_curve_parts": 17,
+      "evaluated_triangles": 3196,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "paving_brick_band": {
+      "collection": "NBL_ST_paving_brick_band",
+      "name": "Brick accent tile module",
+      "kind": "module",
+      "mount": "ground",
+      "description": "1.2 m patch of accent paving.",
+      "bounds_min_m": [
+        -0.598,
+        -0.598,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.598,
+        0.598,
+        0.0745
+      ],
+      "size_m": [
+        1.196,
+        1.196,
+        0.0745
+      ],
+      "evaluated_mesh_curve_parts": 25,
+      "evaluated_triangles": 4700,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "curb_straight": {
+      "collection": "NBL_ST_curb_straight",
+      "name": "Straight curb",
+      "kind": "module",
+      "mount": "ground",
+      "description": "1.2 m rounded chamfer stone curb.",
+      "bounds_min_m": [
+        -0.598,
+        -0.09,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.598,
+        0.09,
+        0.13
+      ],
+      "size_m": [
+        1.196,
+        0.18,
+        0.13
+      ],
+      "evaluated_mesh_curve_parts": 1,
+      "evaluated_triangles": 188,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "curb_corner": {
+      "collection": "NBL_ST_curb_corner",
+      "name": "Corner curb",
+      "kind": "module",
+      "mount": "ground",
+      "description": "Separate corner return segment.",
+      "bounds_min_m": [
+        -0.599,
+        -0.09,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.335,
+        0.81,
+        0.13
+      ],
+      "size_m": [
+        0.934,
+        0.9,
+        0.13
+      ],
+      "evaluated_mesh_curve_parts": 2,
+      "evaluated_triangles": 376,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "grate_cover": {
+      "collection": "NBL_ST_grate_cover",
+      "name": "Channel grate",
+      "kind": "prop",
+      "mount": "ground",
+      "description": "Simple cast grate with visual bars.",
+      "bounds_min_m": [
+        -0.301,
+        -0.1565,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.301,
+        0.1565,
+        0.059
+      ],
+      "size_m": [
+        0.602,
+        0.313,
+        0.059
+      ],
+      "evaluated_mesh_curve_parts": 21,
+      "evaluated_triangles": 4716,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "manhole_cover": {
+      "collection": "NBL_ST_manhole_cover",
+      "name": "Manhole cover",
+      "kind": "prop",
+      "mount": "ground",
+      "description": "Round relief tread cover, non-functional.",
+      "bounds_min_m": [
+        -0.32,
+        -0.32,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.32,
+        0.32,
+        0.07
+      ],
+      "size_m": [
+        0.64,
+        0.64,
+        0.07
+      ],
+      "evaluated_mesh_curve_parts": 27,
+      "evaluated_triangles": 6620,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "aircon_unit": {
+      "collection": "NBL_ST_aircon_unit",
+      "name": "Outdoor cooling unit",
+      "kind": "prop",
+      "mount": "ground or shelf",
+      "description": "Generic shell, fan grille and mounting shoes; non-functional.",
+      "bounds_min_m": [
+        -0.444,
+        -0.2935,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.444,
+        0.217,
+        0.597
+      ],
+      "size_m": [
+        0.888,
+        0.5105,
+        0.597
+      ],
+      "evaluated_mesh_curve_parts": 39,
+      "evaluated_triangles": 14504,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "blank_meter_box": {
+      "collection": "NBL_ST_blank_meter_box",
+      "name": "Utility cabinet exterior",
+      "kind": "prop",
+      "mount": "wall bottom",
+      "description": "Generic non-operational enclosure with plain label.",
+      "bounds_min_m": [
+        -0.24,
+        -0.1525,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.24,
+        0.08,
+        0.6
+      ],
+      "size_m": [
+        0.48,
+        0.2325,
+        0.6
+      ],
+      "evaluated_mesh_curve_parts": 8,
+      "evaluated_triangles": 1696,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "street_lamp": {
+      "collection": "NBL_ST_street_lamp",
+      "name": "Street lamp",
+      "kind": "prop",
+      "mount": "ground",
+      "description": "Low neighborhood bent-neck enamel pole and diffuser.",
+      "bounds_min_m": [
+        -0.165,
+        -0.575,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.165,
+        0.165,
+        2.5098
+      ],
+      "size_m": [
+        0.33,
+        0.74,
+        2.5098
+      ],
+      "evaluated_mesh_curve_parts": 9,
+      "evaluated_triangles": 2772,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "wall_lantern": {
+      "collection": "NBL_ST_wall_lantern",
+      "name": "Porch lantern",
+      "kind": "prop",
+      "mount": "wall bottom",
+      "description": "Decorative porch light shade and bracket.",
+      "bounds_min_m": [
+        -0.1125,
+        -0.4075,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.1125,
+        0.036,
+        0.4175
+      ],
+      "size_m": [
+        0.225,
+        0.4435,
+        0.4175
+      ],
+      "evaluated_mesh_curve_parts": 10,
+      "evaluated_triangles": 2452,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "wood_stool": {
+      "collection": "NBL_ST_wood_stool",
+      "name": "Timber stool",
+      "kind": "prop",
+      "mount": "ground",
+      "description": "Low wooden seat with splayed legs and stretchers.",
+      "bounds_min_m": [
+        -0.1878,
+        -0.1878,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.1878,
+        0.1878,
+        0.4465
+      ],
+      "size_m": [
+        0.3756,
+        0.3756,
+        0.4465
+      ],
+      "evaluated_mesh_curve_parts": 17,
+      "evaluated_triangles": 3580,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "wood_bench": {
+      "collection": "NBL_ST_wood_bench",
+      "name": "Wooden bench",
+      "kind": "prop",
+      "mount": "ground",
+      "description": "Enamel steel frame and timber slats.",
+      "bounds_min_m": [
+        -0.74,
+        -0.2025,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.74,
+        0.2248,
+        0.8238
+      ],
+      "size_m": [
+        1.48,
+        0.4273,
+        0.8238
+      ],
+      "evaluated_mesh_curve_parts": 22,
+      "evaluated_triangles": 5576,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "round_stone_table": {
+      "collection": "NBL_ST_round_stone_table",
+      "name": "Circular stone table",
+      "kind": "prop",
+      "mount": "ground",
+      "description": "Round park table suitable for tea and board games.",
+      "bounds_min_m": [
+        -0.55,
+        -0.55,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.55,
+        0.55,
+        0.747
+      ],
+      "size_m": [
+        1.1,
+        1.1,
+        0.747
+      ],
+      "evaluated_mesh_curve_parts": 6,
+      "evaluated_triangles": 2864,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "stone_stool": {
+      "collection": "NBL_ST_stone_stool",
+      "name": "Round stone stool",
+      "kind": "prop",
+      "mount": "ground",
+      "description": "Separate stone pedestal seat.",
+      "bounds_min_m": [
+        -0.198,
+        -0.198,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.198,
+        0.198,
+        0.405
+      ],
+      "size_m": [
+        0.396,
+        0.396,
+        0.405
+      ],
+      "evaluated_mesh_curve_parts": 3,
+      "evaluated_triangles": 1140,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "boardgame": {
+      "collection": "NBL_ST_boardgame",
+      "name": "Portable board game",
+      "kind": "prop",
+      "mount": "surface",
+      "description": "Original generic line board and colored counters.",
+      "bounds_min_m": [
+        -0.265,
+        -0.255,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.265,
+        0.255,
+        0.0685
+      ],
+      "size_m": [
+        0.53,
+        0.51,
+        0.0685
+      ],
+      "evaluated_mesh_curve_parts": 63,
+      "evaluated_triangles": 29428,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "community_noticeboard": {
+      "collection": "NBL_ST_community_noticeboard",
+      "name": "Neighborhood notice board",
+      "kind": "prop",
+      "mount": "ground",
+      "description": "Pinboard, replaceable slips, no legible invented text.",
+      "bounds_min_m": [
+        -0.82,
+        -0.1913,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.82,
+        0.1913,
+        1.862
+      ],
+      "size_m": [
+        1.64,
+        0.3826,
+        1.862
+      ],
+      "evaluated_mesh_curve_parts": 31,
+      "evaluated_triangles": 6596,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "mailbox_block": {
+      "collection": "NBL_ST_mailbox_block",
+      "name": "Eight-door mailbox",
+      "kind": "prop",
+      "mount": "wall bottom",
+      "description": "Number-blank mail slots and doors.",
+      "bounds_min_m": [
+        -0.555,
+        -0.166,
+        -0.0005
+      ],
+      "bounds_max_m": [
+        0.555,
+        0.125,
+        0.718
+      ],
+      "size_m": [
+        1.11,
+        0.291,
+        0.7185
+      ],
+      "evaluated_mesh_curve_parts": 43,
+      "evaluated_triangles": 9620,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "enamel_litter_bin": {
+      "collection": "NBL_ST_enamel_litter_bin",
+      "name": "Neighborhood litter bin",
+      "kind": "prop",
+      "mount": "ground",
+      "description": "Rounded enamel shell with lid and neutral icon.",
+      "bounds_min_m": [
+        -0.28,
+        -0.29,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.28,
+        0.235,
+        0.851
+      ],
+      "size_m": [
+        0.56,
+        0.525,
+        0.851
+      ],
+      "evaluated_mesh_curve_parts": 8,
+      "evaluated_triangles": 1504,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "bike_stands": {
+      "collection": "NBL_ST_bike_stands",
+      "name": "Bicycle parking rail",
+      "kind": "prop",
+      "mount": "ground",
+      "description": "Three U-shaped bicycle loops.",
+      "bounds_min_m": [
+        -0.53,
+        -0.31,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.53,
+        0.31,
+        0.674
+      ],
+      "size_m": [
+        1.06,
+        0.62,
+        0.674
+      ],
+      "evaluated_mesh_curve_parts": 16,
+      "evaluated_triangles": 4064,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "bike_bay_markings": {
+      "collection": "NBL_ST_bike_bay_markings",
+      "name": "Bicycle bay marking",
+      "kind": "prop",
+      "mount": "surface",
+      "description": "Low surface-only decorative painted markings.",
+      "bounds_min_m": [
+        -0.5275,
+        -0.96,
+        -0.001
+      ],
+      "bounds_max_m": [
+        0.5275,
+        0.96,
+        0.013
+      ],
+      "size_m": [
+        1.055,
+        1.92,
+        0.014
+      ],
+      "evaluated_mesh_curve_parts": 9,
+      "evaluated_triangles": 3852,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "wood_crate": {
+      "collection": "NBL_ST_wood_crate",
+      "name": "Wood produce crate",
+      "kind": "prop",
+      "mount": "ground",
+      "description": "Hollow timber slatted crate.",
+      "bounds_min_m": [
+        -0.254,
+        -0.172,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.254,
+        0.172,
+        0.3095
+      ],
+      "size_m": [
+        0.508,
+        0.344,
+        0.3095
+      ],
+      "evaluated_mesh_curve_parts": 23,
+      "evaluated_triangles": 4324,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "small_broom": {
+      "collection": "NBL_ST_small_broom",
+      "name": "Broom",
+      "kind": "prop",
+      "mount": "ground",
+      "description": "Tied straw bundles and timber handle.",
+      "bounds_min_m": [
+        -0.111,
+        -0.04,
+        0.0056
+      ],
+      "bounds_max_m": [
+        0.1109,
+        0.04,
+        1.2004
+      ],
+      "size_m": [
+        0.2219,
+        0.08,
+        1.1948
+      ],
+      "evaluated_mesh_curve_parts": 37,
+      "evaluated_triangles": 2108,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "umbrella_rack": {
+      "collection": "NBL_ST_umbrella_rack",
+      "name": "Umbrella stand with umbrellas",
+      "kind": "prop",
+      "mount": "ground",
+      "description": "Open rack with three folded fabric umbrellas.",
+      "bounds_min_m": [
+        -0.21,
+        -0.195,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.21,
+        0.195,
+        0.885
+      ],
+      "size_m": [
+        0.42,
+        0.39,
+        0.885
+      ],
+      "evaluated_mesh_curve_parts": 28,
+      "evaluated_triangles": 8480,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "small_potted_plant": {
+      "collection": "NBL_ST_small_potted_plant",
+      "name": "Leafy potted plant",
+      "kind": "prop",
+      "mount": "ground",
+      "description": "Clay pot with individually shaped leaves.",
+      "bounds_min_m": [
+        -0.272,
+        -0.2946,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.2067,
+        0.2191,
+        0.6872
+      ],
+      "size_m": [
+        0.4787,
+        0.5137,
+        0.6872
+      ],
+      "evaluated_mesh_curve_parts": 125,
+      "evaluated_triangles": 7804,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "flower_box": {
+      "collection": "NBL_ST_flower_box",
+      "name": "Flower planter box",
+      "kind": "prop",
+      "mount": "ground",
+      "description": "Ceramic planter with daisy clusters.",
+      "bounds_min_m": [
+        -0.4265,
+        -0.158,
+        -0.0005
+      ],
+      "bounds_max_m": [
+        0.4265,
+        0.158,
+        0.5621
+      ],
+      "size_m": [
+        0.853,
+        0.316,
+        0.5626
+      ],
+      "evaluated_mesh_curve_parts": 147,
+      "evaluated_triangles": 30676,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "tea_cup": {
+      "collection": "NBL_ST_tea_cup",
+      "name": "Enamel cup",
+      "kind": "prop",
+      "mount": "surface",
+      "description": "Tea surface and rounded loop handle.",
+      "bounds_min_m": [
+        -0.063,
+        -0.063,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.1,
+        0.063,
+        0.103
+      ],
+      "size_m": [
+        0.163,
+        0.126,
+        0.103
+      ],
+      "evaluated_mesh_curve_parts": 7,
+      "evaluated_triangles": 3600,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "vacuum_flask": {
+      "collection": "NBL_ST_vacuum_flask",
+      "name": "Vacuum flask",
+      "kind": "prop",
+      "mount": "surface",
+      "description": "Vintage-style generic flask and side handle.",
+      "bounds_min_m": [
+        -0.083,
+        -0.083,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.131,
+        0.083,
+        0.37
+      ],
+      "size_m": [
+        0.214,
+        0.166,
+        0.37
+      ],
+      "evaluated_mesh_curve_parts": 11,
+      "evaluated_triangles": 6880,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "wood_tea_tray": {
+      "collection": "NBL_ST_wood_tea_tray",
+      "name": "Tea tray",
+      "kind": "prop",
+      "mount": "surface",
+      "description": "Open wooden tray with lip and shallow grooves.",
+      "bounds_min_m": [
+        -0.22,
+        -0.1425,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.22,
+        0.1425,
+        0.066
+      ],
+      "size_m": [
+        0.44,
+        0.285,
+        0.066
+      ],
+      "evaluated_mesh_curve_parts": 10,
+      "evaluated_triangles": 1880,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "shop_shutter_bay": {
+      "collection": "NBL_ST_shop_shutter_bay",
+      "name": "Closed shop facade bay",
+      "kind": "assembly",
+      "mount": "ground",
+      "description": "Shallow 3 m pier and lintel with shutter, awning and fascia.",
+      "bounds_min_m": [
+        -1.5,
+        -1.156,
+        0.0
+      ],
+      "bounds_max_m": [
+        1.5,
+        0.3,
+        2.8525
+      ],
+      "size_m": [
+        3.0,
+        1.456,
+        2.8525
+      ],
+      "evaluated_mesh_curve_parts": 112,
+      "evaluated_triangles": 17952,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "entry_bay": {
+      "collection": "NBL_ST_entry_bay",
+      "name": "Residential entry bay",
+      "kind": "assembly",
+      "mount": "ground",
+      "description": "Shallow entry wall, porch lamp, window, door and threshold.",
+      "bounds_min_m": [
+        -1.51,
+        -0.4375,
+        0.0
+      ],
+      "bounds_max_m": [
+        1.51,
+        0.27,
+        2.8525
+      ],
+      "size_m": [
+        3.02,
+        0.7075,
+        2.8525
+      ],
+      "evaluated_mesh_curve_parts": 50,
+      "evaluated_triangles": 10260,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "utility_wall_bay": {
+      "collection": "NBL_ST_utility_wall_bay",
+      "name": "Utility facade bay",
+      "kind": "assembly",
+      "mount": "ground",
+      "description": "Plaster panel, cabinet, mailboxes and outdoor unit.",
+      "bounds_min_m": [
+        -1.51,
+        -0.6135,
+        0.0
+      ],
+      "bounds_max_m": [
+        1.51,
+        0.145,
+        2.82
+      ],
+      "size_m": [
+        3.02,
+        0.7585,
+        2.82
+      ],
+      "evaluated_mesh_curve_parts": 101,
+      "evaluated_triangles": 27984,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "tea_rest_set": {
+      "collection": "NBL_ST_tea_rest_set",
+      "name": "Public tea and board game set",
+      "kind": "assembly",
+      "mount": "ground",
+      "description": "Instance assembly of stone table, seats, board and tea props.",
+      "bounds_min_m": [
+        -0.968,
+        -0.968,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.968,
+        0.55,
+        1.112
+      ],
+      "size_m": [
+        1.936,
+        1.518,
+        1.112
+      ],
+      "evaluated_mesh_curve_parts": 96,
+      "evaluated_triangles": 46192,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "neighborhood_lane": {
+      "collection": "NBL_ST_neighborhood_lane",
+      "name": "Neighborhood lane",
+      "kind": "vignette",
+      "mount": "diorama",
+      "description": "Nine-metre closed shop and residential alley, cutaway shallow facades.",
+      "bounds_min_m": [
+        -4.825,
+        -2.7,
+        -0.28
+      ],
+      "bounds_max_m": [
+        4.825,
+        2.7,
+        2.9305
+      ],
+      "size_m": [
+        9.65,
+        5.4,
+        3.2105
+      ],
+      "evaluated_mesh_curve_parts": 1208,
+      "evaluated_triangles": 214872,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    },
+    "neighborhood_courtyard": {
+      "collection": "NBL_ST_neighborhood_courtyard",
+      "name": "Neighborhood rest corner",
+      "kind": "vignette",
+      "mount": "diorama",
+      "description": "Quiet communal seat and board-game courtyard.",
+      "bounds_min_m": [
+        -3.06,
+        -2.43,
+        -0.23
+      ],
+      "bounds_max_m": [
+        3.06,
+        2.43,
+        2.898
+      ],
+      "size_m": [
+        6.12,
+        4.86,
+        3.128
+      ],
+      "evaluated_mesh_curve_parts": 987,
+      "evaluated_triangles": 189020,
+      "zero_area_triangles": 0,
+      "faces_missing_material": 0
+    }
+  },
+  "notes": "Entirely original procedural materials and mesh reliefs, no fonts or external image assets. Shallow facade modules, not solid or full buildings. Some props are wall-/surface-mounted by design. Collection instance compositions."
+}

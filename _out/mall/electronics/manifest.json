@@ -1,0 +1,1754 @@
+{
+  "units": "m",
+  "axis": "+Z up",
+  "source": "src/electronics.py",
+  "notes": "Original static store cutaway, generic devices and upgrade tiers; all visual meshes only. Variants and nested compositions distinguished.",
+  "assets": {
+    "phone_sage": {
+      "collection": "Electronics_phone_sage",
+      "kind": "standalone",
+      "min_m": [
+        -0.0375,
+        -0.0772,
+        0.0
+      ],
+      "max_m": [
+        0.0391,
+        0.0765,
+        0.0172
+      ],
+      "size_m": [
+        0.0766,
+        0.1537,
+        0.0172
+      ],
+      "evaluated_parts": 14,
+      "evaluated_triangles": 2632,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | blue",
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | mint",
+        "Electronics | navy",
+        "Electronics | ochre",
+        "Electronics | rust",
+        "Electronics | steel",
+        "Electronics | teal"
+      ]
+    },
+    "phone_rose": {
+      "collection": "Electronics_phone_rose",
+      "kind": "variant",
+      "min_m": [
+        -0.0375,
+        -0.0772,
+        0.0
+      ],
+      "max_m": [
+        0.0391,
+        0.0765,
+        0.0172
+      ],
+      "size_m": [
+        0.0766,
+        0.1537,
+        0.0172
+      ],
+      "evaluated_parts": 14,
+      "evaluated_triangles": 2632,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | blue",
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | mint",
+        "Electronics | navy",
+        "Electronics | ochre",
+        "Electronics | rust",
+        "Electronics | steel",
+        "Electronics | teal"
+      ]
+    },
+    "phone_blue": {
+      "collection": "Electronics_phone_blue",
+      "kind": "variant",
+      "min_m": [
+        -0.0375,
+        -0.0772,
+        0.0
+      ],
+      "max_m": [
+        0.0391,
+        0.0765,
+        0.0172
+      ],
+      "size_m": [
+        0.0766,
+        0.1537,
+        0.0172
+      ],
+      "evaluated_parts": 14,
+      "evaluated_triangles": 2632,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | blue",
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | mint",
+        "Electronics | navy",
+        "Electronics | ochre",
+        "Electronics | rust",
+        "Electronics | steel",
+        "Electronics | teal"
+      ]
+    },
+    "tablet": {
+      "collection": "Electronics_tablet",
+      "kind": "standalone",
+      "min_m": [
+        -0.113,
+        -0.0715,
+        0.0
+      ],
+      "max_m": [
+        0.115,
+        0.0715,
+        0.018
+      ],
+      "size_m": [
+        0.228,
+        0.143,
+        0.018
+      ],
+      "evaluated_parts": 12,
+      "evaluated_triangles": 2576,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | blue",
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | mint",
+        "Electronics | navy",
+        "Electronics | ochre",
+        "Electronics | rust",
+        "Electronics | steel",
+        "Electronics | teal"
+      ]
+    },
+    "laptop": {
+      "collection": "Electronics_laptop",
+      "kind": "standalone",
+      "min_m": [
+        -0.1615,
+        -0.112,
+        0.0
+      ],
+      "max_m": [
+        0.1615,
+        0.1412,
+        0.2472
+      ],
+      "size_m": [
+        0.323,
+        0.2532,
+        0.2472
+      ],
+      "evaluated_parts": 82,
+      "evaluated_triangles": 16376,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | blue",
+        "Electronics | deep",
+        "Electronics | mint",
+        "Electronics | navy",
+        "Electronics | ochre",
+        "Electronics | steel",
+        "Electronics | teal"
+      ]
+    },
+    "keyboard": {
+      "collection": "Electronics_keyboard",
+      "kind": "standalone",
+      "min_m": [
+        -0.147,
+        -0.0575,
+        0.0
+      ],
+      "max_m": [
+        0.147,
+        0.0575,
+        0.028
+      ],
+      "size_m": [
+        0.294,
+        0.115,
+        0.028
+      ],
+      "evaluated_parts": 62,
+      "evaluated_triangles": 11656,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | blue",
+        "Electronics | cream",
+        "Electronics | ivory",
+        "Electronics | mint"
+      ]
+    },
+    "mouse": {
+      "collection": "Electronics_mouse",
+      "kind": "standalone",
+      "min_m": [
+        -0.031,
+        -0.052,
+        0.0
+      ],
+      "max_m": [
+        0.031,
+        0.0525,
+        0.051
+      ],
+      "size_m": [
+        0.062,
+        0.1045,
+        0.051
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 3028,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | deep",
+        "Electronics | mint"
+      ]
+    },
+    "headphones_teal": {
+      "collection": "Electronics_headphones_teal",
+      "kind": "standalone",
+      "min_m": [
+        -0.1093,
+        -0.035,
+        0.0
+      ],
+      "max_m": [
+        0.1093,
+        0.033,
+        0.2263
+      ],
+      "size_m": [
+        0.2186,
+        0.068,
+        0.2263
+      ],
+      "evaluated_parts": 13,
+      "evaluated_triangles": 7220,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | deep",
+        "Electronics | steel",
+        "Electronics | teal"
+      ]
+    },
+    "headphones_ivory": {
+      "collection": "Electronics_headphones_ivory",
+      "kind": "variant",
+      "min_m": [
+        -0.1093,
+        -0.035,
+        0.0
+      ],
+      "max_m": [
+        0.1093,
+        0.033,
+        0.2263
+      ],
+      "size_m": [
+        0.2186,
+        0.068,
+        0.2263
+      ],
+      "evaluated_parts": 13,
+      "evaluated_triangles": 7220,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | steel"
+      ]
+    },
+    "earbud": {
+      "collection": "Electronics_earbud",
+      "kind": "standalone",
+      "min_m": [
+        -0.019,
+        -0.0095,
+        0.0
+      ],
+      "max_m": [
+        0.025,
+        0.0095,
+        0.022
+      ],
+      "size_m": [
+        0.044,
+        0.019,
+        0.022
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 3028,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | ivory",
+        "Electronics | mint"
+      ]
+    },
+    "earbud_case": {
+      "collection": "Electronics_earbud_case",
+      "kind": "standalone",
+      "min_m": [
+        -0.0335,
+        -0.0238,
+        0.0
+      ],
+      "max_m": [
+        0.0335,
+        0.0225,
+        0.0385
+      ],
+      "size_m": [
+        0.067,
+        0.0463,
+        0.0385
+      ],
+      "evaluated_parts": 5,
+      "evaluated_triangles": 1260,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | deep",
+        "Electronics | ivory",
+        "Electronics | steel",
+        "Electronics | teal"
+      ]
+    },
+    "digital_camera": {
+      "collection": "Electronics_digital_camera",
+      "kind": "standalone",
+      "min_m": [
+        -0.0625,
+        -0.0929,
+        0.0
+      ],
+      "max_m": [
+        0.0625,
+        0.0395,
+        0.112
+      ],
+      "size_m": [
+        0.125,
+        0.1324,
+        0.112
+      ],
+      "evaluated_parts": 35,
+      "evaluated_triangles": 14584,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | deep",
+        "Electronics | display",
+        "Electronics | glass",
+        "Electronics | light",
+        "Electronics | navy",
+        "Electronics | steel"
+      ]
+    },
+    "spare_lens": {
+      "collection": "Electronics_spare_lens",
+      "kind": "standalone",
+      "min_m": [
+        -0.042,
+        -0.042,
+        0.0
+      ],
+      "max_m": [
+        0.042,
+        0.042,
+        0.1135
+      ],
+      "size_m": [
+        0.084,
+        0.084,
+        0.1135
+      ],
+      "evaluated_parts": 37,
+      "evaluated_triangles": 9836,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | deep",
+        "Electronics | display",
+        "Electronics | navy",
+        "Electronics | steel"
+      ]
+    },
+    "controller_cream": {
+      "collection": "Electronics_controller_cream",
+      "kind": "standalone",
+      "min_m": [
+        -0.097,
+        -0.0705,
+        0.0
+      ],
+      "max_m": [
+        0.097,
+        0.0605,
+        0.0675
+      ],
+      "size_m": [
+        0.194,
+        0.131,
+        0.0675
+      ],
+      "evaluated_parts": 18,
+      "evaluated_triangles": 7248,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | blue",
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | ivory",
+        "Electronics | mint",
+        "Electronics | navy",
+        "Electronics | ochre",
+        "Electronics | rust"
+      ]
+    },
+    "controller_blue": {
+      "collection": "Electronics_controller_blue",
+      "kind": "variant",
+      "min_m": [
+        -0.097,
+        -0.0705,
+        0.0
+      ],
+      "max_m": [
+        0.097,
+        0.0605,
+        0.0675
+      ],
+      "size_m": [
+        0.194,
+        0.131,
+        0.0675
+      ],
+      "evaluated_parts": 18,
+      "evaluated_triangles": 7248,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | blue",
+        "Electronics | deep",
+        "Electronics | ivory",
+        "Electronics | mint",
+        "Electronics | navy",
+        "Electronics | ochre",
+        "Electronics | rust"
+      ]
+    },
+    "portable_speaker": {
+      "collection": "Electronics_portable_speaker",
+      "kind": "standalone",
+      "min_m": [
+        -0.085,
+        -0.038,
+        0.0
+      ],
+      "max_m": [
+        0.1085,
+        0.0476,
+        0.0875
+      ],
+      "size_m": [
+        0.1935,
+        0.0856,
+        0.0875
+      ],
+      "evaluated_parts": 9,
+      "evaluated_triangles": 3108,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | deep",
+        "Electronics | fabric",
+        "Electronics | mint"
+      ]
+    },
+    "smart_watch": {
+      "collection": "Electronics_smart_watch",
+      "kind": "standalone",
+      "min_m": [
+        -0.021,
+        -0.0516,
+        0.0
+      ],
+      "max_m": [
+        0.026,
+        0.0516,
+        0.0794
+      ],
+      "size_m": [
+        0.047,
+        0.1032,
+        0.0794
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 3820,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | blue",
+        "Electronics | deep",
+        "Electronics | fabric2",
+        "Electronics | mint",
+        "Electronics | navy",
+        "Electronics | steel"
+      ]
+    },
+    "power_bank": {
+      "collection": "Electronics_power_bank",
+      "kind": "standalone",
+      "min_m": [
+        -0.0295,
+        -0.0545,
+        0.0
+      ],
+      "max_m": [
+        0.0295,
+        0.052,
+        0.0235
+      ],
+      "size_m": [
+        0.059,
+        0.1065,
+        0.0235
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 2596,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | blue",
+        "Electronics | deep",
+        "Electronics | light"
+      ]
+    },
+    "cable_pack": {
+      "collection": "Electronics_cable_pack",
+      "kind": "standalone",
+      "min_m": [
+        -0.048,
+        -0.048,
+        0.0
+      ],
+      "max_m": [
+        0.0895,
+        0.048,
+        0.0178
+      ],
+      "size_m": [
+        0.1375,
+        0.096,
+        0.0178
+      ],
+      "evaluated_parts": 8,
+      "evaluated_triangles": 4328,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | cream",
+        "Electronics | steel"
+      ]
+    },
+    "adapter": {
+      "collection": "Electronics_adapter",
+      "kind": "standalone",
+      "min_m": [
+        -0.0225,
+        -0.0243,
+        0.0
+      ],
+      "max_m": [
+        0.0225,
+        0.0335,
+        0.046
+      ],
+      "size_m": [
+        0.045,
+        0.0578,
+        0.046
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 752,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | deep",
+        "Electronics | ivory",
+        "Electronics | steel"
+      ]
+    },
+    "external_drive": {
+      "collection": "Electronics_external_drive",
+      "kind": "standalone",
+      "min_m": [
+        -0.0375,
+        -0.0575,
+        0.0
+      ],
+      "max_m": [
+        0.0375,
+        0.056,
+        0.027
+      ],
+      "size_m": [
+        0.075,
+        0.1135,
+        0.027
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 752,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | deep",
+        "Electronics | steel",
+        "Electronics | teal"
+      ]
+    },
+    "phone_box": {
+      "collection": "Electronics_phone_box",
+      "kind": "standalone",
+      "min_m": [
+        -0.047,
+        -0.085,
+        0.0
+      ],
+      "max_m": [
+        0.047,
+        0.085,
+        0.039
+      ],
+      "size_m": [
+        0.094,
+        0.17,
+        0.039
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 1316,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | blue",
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | ivory",
+        "Electronics | mint"
+      ]
+    },
+    "tablet_box": {
+      "collection": "Electronics_tablet_box",
+      "kind": "standalone",
+      "min_m": [
+        -0.082,
+        -0.1275,
+        0.0
+      ],
+      "max_m": [
+        0.082,
+        0.1275,
+        0.04
+      ],
+      "size_m": [
+        0.164,
+        0.255,
+        0.04
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 1316,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | blue",
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | ivory"
+      ]
+    },
+    "camera_box": {
+      "collection": "Electronics_camera_box",
+      "kind": "standalone",
+      "min_m": [
+        -0.07,
+        -0.0625,
+        0.0
+      ],
+      "max_m": [
+        0.07,
+        0.0625,
+        0.0645
+      ],
+      "size_m": [
+        0.14,
+        0.125,
+        0.0645
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 1636,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | ivory",
+        "Electronics | rust",
+        "Electronics | steel"
+      ]
+    },
+    "controller_box": {
+      "collection": "Electronics_controller_box",
+      "kind": "standalone",
+      "min_m": [
+        -0.0925,
+        -0.0725,
+        0.0
+      ],
+      "max_m": [
+        0.0925,
+        0.0725,
+        0.055
+      ],
+      "size_m": [
+        0.185,
+        0.145,
+        0.055
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 2620,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | ivory",
+        "Electronics | ochre"
+      ]
+    },
+    "cable_box": {
+      "collection": "Electronics_cable_box",
+      "kind": "standalone",
+      "min_m": [
+        -0.0425,
+        -0.06,
+        0.0
+      ],
+      "max_m": [
+        0.0425,
+        0.06,
+        0.034
+      ],
+      "size_m": [
+        0.085,
+        0.12,
+        0.034
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 1316,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | blue",
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | ivory",
+        "Electronics | mint"
+      ]
+    },
+    "accessory_blister": {
+      "collection": "Electronics_accessory_blister",
+      "kind": "standalone",
+      "min_m": [
+        -0.041,
+        -0.071,
+        0.0
+      ],
+      "max_m": [
+        0.041,
+        0.071,
+        0.034
+      ],
+      "size_m": [
+        0.082,
+        0.142,
+        0.034
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 1128,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | cream",
+        "Electronics | glass",
+        "Electronics | mint"
+      ]
+    },
+    "phone_stand": {
+      "collection": "Electronics_phone_stand",
+      "kind": "standalone",
+      "min_m": [
+        -0.05,
+        -0.0675,
+        0.0
+      ],
+      "max_m": [
+        0.05,
+        0.0675,
+        0.1294
+      ],
+      "size_m": [
+        0.1,
+        0.135,
+        0.1294
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 752,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | mint",
+        "Electronics | steel"
+      ]
+    },
+    "tablet_stand": {
+      "collection": "Electronics_tablet_stand",
+      "kind": "variant",
+      "min_m": [
+        -0.1175,
+        -0.0675,
+        0.0
+      ],
+      "max_m": [
+        0.1175,
+        0.0675,
+        0.1294
+      ],
+      "size_m": [
+        0.235,
+        0.135,
+        0.1294
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 752,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | mint",
+        "Electronics | steel"
+      ]
+    },
+    "headphone_stand": {
+      "collection": "Electronics_headphone_stand",
+      "kind": "standalone",
+      "min_m": [
+        -0.088,
+        -0.088,
+        0.0
+      ],
+      "max_m": [
+        0.088,
+        0.088,
+        0.218
+      ],
+      "size_m": [
+        0.176,
+        0.176,
+        0.218
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 1204,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | steel"
+      ]
+    },
+    "phone_demo_tray": {
+      "collection": "Electronics_phone_demo_tray",
+      "kind": "standalone",
+      "min_m": [
+        -0.215,
+        -0.09,
+        0.0
+      ],
+      "max_m": [
+        0.215,
+        0.09,
+        0.1069
+      ],
+      "size_m": [
+        0.43,
+        0.18,
+        0.1069
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 1316,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | deep",
+        "Electronics | mint",
+        "Electronics | steel"
+      ]
+    },
+    "display_tier0": {
+      "collection": "Electronics_display_tier0",
+      "kind": "standalone",
+      "min_m": [
+        -0.925,
+        -0.4,
+        0.0
+      ],
+      "max_m": [
+        0.925,
+        0.4,
+        0.9575
+      ],
+      "size_m": [
+        1.85,
+        0.8,
+        0.9575
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 1128,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | wood"
+      ]
+    },
+    "display_tier1": {
+      "collection": "Electronics_display_tier1",
+      "kind": "variant",
+      "min_m": [
+        -0.925,
+        -0.4,
+        0.0
+      ],
+      "max_m": [
+        0.925,
+        0.4,
+        0.97
+      ],
+      "size_m": [
+        1.85,
+        0.8,
+        0.97
+      ],
+      "evaluated_parts": 8,
+      "evaluated_triangles": 1504,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | ivory",
+        "Electronics | mint",
+        "Electronics | steel",
+        "Electronics | teal"
+      ]
+    },
+    "display_tier2": {
+      "collection": "Electronics_display_tier2",
+      "kind": "variant",
+      "min_m": [
+        -0.925,
+        -0.4,
+        0.0
+      ],
+      "max_m": [
+        0.925,
+        0.4,
+        1.2283
+      ],
+      "size_m": [
+        1.85,
+        0.8,
+        1.2283
+      ],
+      "evaluated_parts": 14,
+      "evaluated_triangles": 2632,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | blue",
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | ivory",
+        "Electronics | light",
+        "Electronics | mint",
+        "Electronics | ochre",
+        "Electronics | teal",
+        "Electronics | wood"
+      ]
+    },
+    "accessory_island": {
+      "collection": "Electronics_accessory_island",
+      "kind": "standalone",
+      "min_m": [
+        -0.825,
+        -0.39,
+        0.0
+      ],
+      "max_m": [
+        0.825,
+        0.403,
+        1.17
+      ],
+      "size_m": [
+        1.65,
+        0.793,
+        1.17
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 1128,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | cream",
+        "Electronics | mint",
+        "Electronics | wood"
+      ]
+    },
+    "checkout_tier0": {
+      "collection": "Electronics_checkout_tier0",
+      "kind": "standalone",
+      "min_m": [
+        -0.65,
+        -0.35,
+        0.0
+      ],
+      "max_m": [
+        0.65,
+        0.35,
+        0.9575
+      ],
+      "size_m": [
+        1.3,
+        0.7,
+        0.9575
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 564,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | wood"
+      ]
+    },
+    "checkout_tier1": {
+      "collection": "Electronics_checkout_tier1",
+      "kind": "variant",
+      "min_m": [
+        -0.65,
+        -0.35,
+        0.0
+      ],
+      "max_m": [
+        0.65,
+        0.35,
+        1.01
+      ],
+      "size_m": [
+        1.3,
+        0.7,
+        1.01
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 1128,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | cream",
+        "Electronics | ivory",
+        "Electronics | mint",
+        "Electronics | teal",
+        "Electronics | wood"
+      ]
+    },
+    "checkout_tier2": {
+      "collection": "Electronics_checkout_tier2",
+      "kind": "variant",
+      "min_m": [
+        -0.65,
+        -0.35,
+        0.0
+      ],
+      "max_m": [
+        0.65,
+        0.35,
+        1.1
+      ],
+      "size_m": [
+        1.3,
+        0.7,
+        1.1
+      ],
+      "evaluated_parts": 8,
+      "evaluated_triangles": 1504,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | light",
+        "Electronics | mint",
+        "Electronics | teal",
+        "Electronics | wood"
+      ]
+    },
+    "pos_terminal": {
+      "collection": "Electronics_pos_terminal",
+      "kind": "standalone",
+      "min_m": [
+        -0.1315,
+        -0.085,
+        0.0
+      ],
+      "max_m": [
+        0.1315,
+        0.085,
+        0.2671
+      ],
+      "size_m": [
+        0.263,
+        0.17,
+        0.2671
+      ],
+      "evaluated_parts": 8,
+      "evaluated_triangles": 1504,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | deep",
+        "Electronics | display",
+        "Electronics | mint",
+        "Electronics | navy",
+        "Electronics | paper",
+        "Electronics | steel",
+        "Electronics | teal"
+      ]
+    },
+    "receipt_printer": {
+      "collection": "Electronics_receipt_printer",
+      "kind": "standalone",
+      "min_m": [
+        -0.0625,
+        -0.0675,
+        0.0
+      ],
+      "max_m": [
+        0.0625,
+        0.0675,
+        0.1463
+      ],
+      "size_m": [
+        0.125,
+        0.135,
+        0.1463
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 1072,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | deep",
+        "Electronics | ivory",
+        "Electronics | paper",
+        "Electronics | teal"
+      ]
+    },
+    "tall_glass_cabinet": {
+      "collection": "Electronics_tall_glass_cabinet",
+      "kind": "standalone",
+      "min_m": [
+        -0.625,
+        -0.245,
+        0.0
+      ],
+      "max_m": [
+        0.625,
+        0.245,
+        2.2425
+      ],
+      "size_m": [
+        1.25,
+        0.49,
+        2.2425
+      ],
+      "evaluated_parts": 19,
+      "evaluated_triangles": 3572,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | cream",
+        "Electronics | glass",
+        "Electronics | ivory",
+        "Electronics | mint",
+        "Electronics | steel",
+        "Electronics | teal",
+        "Electronics | wood"
+      ]
+    },
+    "glass_display_counter": {
+      "collection": "Electronics_glass_display_counter",
+      "kind": "standalone",
+      "min_m": [
+        -0.705,
+        -0.315,
+        0.0
+      ],
+      "max_m": [
+        0.705,
+        0.3,
+        1.134
+      ],
+      "size_m": [
+        1.41,
+        0.615,
+        1.134
+      ],
+      "evaluated_parts": 12,
+      "evaluated_triangles": 2256,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | cream",
+        "Electronics | glass",
+        "Electronics | mint",
+        "Electronics | teal"
+      ]
+    },
+    "open_product_shelves": {
+      "collection": "Electronics_open_product_shelves",
+      "kind": "standalone",
+      "min_m": [
+        -0.67,
+        -0.231,
+        0.0
+      ],
+      "max_m": [
+        0.67,
+        0.23,
+        2.006
+      ],
+      "size_m": [
+        1.34,
+        0.461,
+        2.006
+      ],
+      "evaluated_parts": 11,
+      "evaluated_triangles": 2068,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | cream",
+        "Electronics | mint",
+        "Electronics | wood"
+      ]
+    },
+    "wall_display": {
+      "collection": "Electronics_wall_display",
+      "kind": "standalone",
+      "min_m": [
+        -0.76,
+        -0.058,
+        0.0
+      ],
+      "max_m": [
+        0.76,
+        0.031,
+        1.04
+      ],
+      "size_m": [
+        1.52,
+        0.089,
+        1.04
+      ],
+      "evaluated_parts": 9,
+      "evaluated_triangles": 2012,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | blue",
+        "Electronics | deep",
+        "Electronics | mint",
+        "Electronics | navy",
+        "Electronics | ochre",
+        "Electronics | rust",
+        "Electronics | steel",
+        "Electronics | teal"
+      ]
+    },
+    "shop_sign": {
+      "collection": "Electronics_shop_sign",
+      "kind": "standalone",
+      "min_m": [
+        -0.655,
+        -0.074,
+        0.0
+      ],
+      "max_m": [
+        0.655,
+        0.04,
+        0.44
+      ],
+      "size_m": [
+        1.31,
+        0.114,
+        0.44
+      ],
+      "evaluated_parts": 11,
+      "evaluated_triangles": 2684,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | blue",
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | mint",
+        "Electronics | teal"
+      ]
+    },
+    "entry_marker": {
+      "collection": "Electronics_entry_marker",
+      "kind": "standalone",
+      "min_m": [
+        -0.135,
+        -0.1,
+        0.0
+      ],
+      "max_m": [
+        0.135,
+        0.1,
+        1.3175
+      ],
+      "size_m": [
+        0.27,
+        0.2,
+        1.3175
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 752,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | cream",
+        "Electronics | light",
+        "Electronics | mint",
+        "Electronics | teal"
+      ]
+    },
+    "planter": {
+      "collection": "Electronics_planter",
+      "kind": "standalone",
+      "min_m": [
+        -0.2344,
+        -0.2274,
+        0.0
+      ],
+      "max_m": [
+        0.2468,
+        0.2413,
+        0.8
+      ],
+      "size_m": [
+        0.4812,
+        0.4687,
+        0.8
+      ],
+      "evaluated_parts": 27,
+      "evaluated_triangles": 20356,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | clay",
+        "Electronics | ivory",
+        "Electronics | leaf",
+        "Electronics | leaf2",
+        "Electronics | soil"
+      ]
+    },
+    "room_shell": {
+      "collection": "Electronics_room_shell",
+      "kind": "standalone",
+      "min_m": [
+        -3.325,
+        -2.45,
+        -0.27
+      ],
+      "max_m": [
+        3.325,
+        2.462,
+        3.3325
+      ],
+      "size_m": [
+        6.65,
+        4.912,
+        3.6025
+      ],
+      "evaluated_parts": 119,
+      "evaluated_triangles": 22372,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | concrete",
+        "Electronics | cream",
+        "Electronics | ivory",
+        "Electronics | light",
+        "Electronics | mint",
+        "Electronics | teal",
+        "Electronics | wood"
+      ]
+    },
+    "phone_demo": {
+      "collection": "Electronics_phone_demo",
+      "kind": "composition",
+      "min_m": [
+        -0.05,
+        -0.0675,
+        0.0
+      ],
+      "max_m": [
+        0.05,
+        0.0675,
+        0.1693
+      ],
+      "size_m": [
+        0.1,
+        0.135,
+        0.1693
+      ],
+      "evaluated_parts": 18,
+      "evaluated_triangles": 3384,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | blue",
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | mint",
+        "Electronics | navy",
+        "Electronics | ochre",
+        "Electronics | rust",
+        "Electronics | steel",
+        "Electronics | teal"
+      ]
+    },
+    "tablet_demo": {
+      "collection": "Electronics_tablet_demo",
+      "kind": "composition",
+      "min_m": [
+        -0.1175,
+        -0.0675,
+        0.0
+      ],
+      "max_m": [
+        0.1175,
+        0.0675,
+        0.1599
+      ],
+      "size_m": [
+        0.235,
+        0.135,
+        0.1599
+      ],
+      "evaluated_parts": 16,
+      "evaluated_triangles": 3328,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | blue",
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | mint",
+        "Electronics | navy",
+        "Electronics | ochre",
+        "Electronics | rust",
+        "Electronics | steel",
+        "Electronics | teal"
+      ]
+    },
+    "headphone_demo": {
+      "collection": "Electronics_headphone_demo",
+      "kind": "composition",
+      "min_m": [
+        -0.1093,
+        -0.088,
+        0.0
+      ],
+      "max_m": [
+        0.1093,
+        0.088,
+        0.2363
+      ],
+      "size_m": [
+        0.2186,
+        0.176,
+        0.2363
+      ],
+      "evaluated_parts": 16,
+      "evaluated_triangles": 8424,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | steel",
+        "Electronics | teal"
+      ]
+    },
+    "triple_phone_demo": {
+      "collection": "Electronics_triple_phone_demo",
+      "kind": "composition",
+      "min_m": [
+        -0.215,
+        -0.09,
+        0.0
+      ],
+      "max_m": [
+        0.215,
+        0.09,
+        0.1673
+      ],
+      "size_m": [
+        0.43,
+        0.18,
+        0.1673
+      ],
+      "evaluated_parts": 49,
+      "evaluated_triangles": 9212,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | blue",
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | mint",
+        "Electronics | navy",
+        "Electronics | ochre",
+        "Electronics | rust",
+        "Electronics | steel",
+        "Electronics | teal"
+      ]
+    },
+    "earbuds_demo": {
+      "collection": "Electronics_earbuds_demo",
+      "kind": "composition",
+      "min_m": [
+        -0.069,
+        -0.0242,
+        0.0
+      ],
+      "max_m": [
+        0.0711,
+        0.0225,
+        0.0385
+      ],
+      "size_m": [
+        0.1401,
+        0.0467,
+        0.0385
+      ],
+      "evaluated_parts": 13,
+      "evaluated_triangles": 7316,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | deep",
+        "Electronics | ivory",
+        "Electronics | mint",
+        "Electronics | steel",
+        "Electronics | teal"
+      ]
+    },
+    "showcase_electronics_store": {
+      "collection": "Electronics_showcase_electronics_store",
+      "kind": "composition",
+      "min_m": [
+        -3.325,
+        -2.45,
+        -0.27
+      ],
+      "max_m": [
+        3.325,
+        2.462,
+        3.3325
+      ],
+      "size_m": [
+        6.65,
+        4.912,
+        3.6025
+      ],
+      "evaluated_parts": 1108,
+      "evaluated_triangles": 328036,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | blue",
+        "Electronics | clay",
+        "Electronics | concrete",
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | display",
+        "Electronics | fabric",
+        "Electronics | fabric2",
+        "Electronics | glass",
+        "Electronics | ivory",
+        "Electronics | leaf",
+        "Electronics | leaf2",
+        "Electronics | light",
+        "Electronics | mint",
+        "Electronics | navy",
+        "Electronics | ochre",
+        "Electronics | paper",
+        "Electronics | rust",
+        "Electronics | soil",
+        "Electronics | steel",
+        "Electronics | teal",
+        "Electronics | wood"
+      ]
+    },
+    "showcase_electronics_props": {
+      "collection": "Electronics_showcase_electronics_props",
+      "kind": "composition",
+      "min_m": [
+        -3.4,
+        -2.325,
+        -0.18
+      ],
+      "max_m": [
+        3.4,
+        2.325,
+        2.2425
+      ],
+      "size_m": [
+        6.8,
+        4.65,
+        2.4225
+      ],
+      "evaluated_parts": 614,
+      "evaluated_triangles": 167728,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | blue",
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | display",
+        "Electronics | fabric",
+        "Electronics | fabric2",
+        "Electronics | glass",
+        "Electronics | ivory",
+        "Electronics | light",
+        "Electronics | mint",
+        "Electronics | navy",
+        "Electronics | ochre",
+        "Electronics | paper",
+        "Electronics | rust",
+        "Electronics | steel",
+        "Electronics | teal",
+        "Electronics | wood"
+      ]
+    },
+    "showcase_electronics_upgrade_path": {
+      "collection": "Electronics_showcase_electronics_upgrade_path",
+      "kind": "composition",
+      "min_m": [
+        -3.4,
+        -1.64,
+        -0.2
+      ],
+      "max_m": [
+        3.4,
+        1.64,
+        1.3171
+      ],
+      "size_m": [
+        6.8,
+        3.28,
+        1.5171
+      ],
+      "evaluated_parts": 432,
+      "evaluated_triangles": 85696,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Electronics | black",
+        "Electronics | blue",
+        "Electronics | cream",
+        "Electronics | deep",
+        "Electronics | display",
+        "Electronics | ivory",
+        "Electronics | light",
+        "Electronics | mint",
+        "Electronics | navy",
+        "Electronics | ochre",
+        "Electronics | paper",
+        "Electronics | rust",
+        "Electronics | steel",
+        "Electronics | teal",
+        "Electronics | wood"
+      ]
+    }
+  }
+}

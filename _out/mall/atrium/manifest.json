@@ -1,0 +1,652 @@
+{
+  "title": "Cozy Stylized 3D | Mall atrium",
+  "units": "metres, +Z up",
+  "assets": [
+    {
+      "id": "Stone tile module 1m2",
+      "collection": "Mall.Stone tile module 1m2",
+      "description": "1.2m square four inset travertine tiles, 45mm plinth",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.599,
+          -0.599,
+          0.0
+        ],
+        [
+          0.599,
+          0.599,
+          0.045
+        ]
+      ],
+      "direct_objects": 5,
+      "instances": 0
+    },
+    {
+      "id": "Sage tile inset module",
+      "collection": "Mall.Sage tile inset module",
+      "description": "1.2m square sage stone floor accent",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.599,
+          -0.599,
+          0.0
+        ],
+        [
+          0.599,
+          0.599,
+          0.045
+        ]
+      ],
+      "direct_objects": 5,
+      "instances": 0
+    },
+    {
+      "id": "Balcony slab tile module",
+      "collection": "Mall.Balcony slab tile module",
+      "description": "1.2m square tiled 220mm deep upper slab module",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.599,
+          -0.599,
+          0.0
+        ],
+        [
+          0.599,
+          0.599,
+          0.22
+        ]
+      ],
+      "direct_objects": 5,
+      "instances": 0
+    },
+    {
+      "id": "Square column",
+      "collection": "Mall.Square column",
+      "description": "3.2m square column with warm brass reveals",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.24,
+          -0.24,
+          0.0
+        ],
+        [
+          0.24,
+          0.24,
+          3.2
+        ]
+      ],
+      "direct_objects": 5,
+      "instances": 0
+    },
+    {
+      "id": "Round column",
+      "collection": "Mall.Round column",
+      "description": "3.2m round column with stone plinth",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.227,
+          -0.227,
+          0.0
+        ],
+        [
+          0.227,
+          0.227,
+          3.2
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 0
+    },
+    {
+      "id": "Plaster panel 1m2",
+      "collection": "Mall.Plaster panel 1m2",
+      "description": "1.2m × 3.1m interior wall panel",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.6,
+          -0.092,
+          0.0
+        ],
+        [
+          0.6,
+          0.07,
+          3.1
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 0
+    },
+    {
+      "id": "Balustrade 1m2",
+      "collection": "Mall.Balustrade 1m2",
+      "description": "1.2m glass railing module, matte wood handrail",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.601,
+          -0.044,
+          0.0075
+        ],
+        [
+          0.601,
+          0.044,
+          1.1415
+        ]
+      ],
+      "direct_objects": 5,
+      "instances": 0
+    },
+    {
+      "id": "Balustrade short 0m8",
+      "collection": "Mall.Balustrade short 0m8",
+      "description": "0.8m matching glass rail",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.401,
+          -0.044,
+          0.0075
+        ],
+        [
+          0.401,
+          0.044,
+          1.1415
+        ]
+      ],
+      "direct_objects": 5,
+      "instances": 0
+    },
+    {
+      "id": "Open storefront bay",
+      "collection": "Mall.Open storefront bay",
+      "description": "3.05m-wide mall shopfront with 1.50m clear opening",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.515,
+          -0.129,
+          0.0
+        ],
+        [
+          1.515,
+          0.095,
+          3.0
+        ]
+      ],
+      "direct_objects": 18,
+      "instances": 0
+    },
+    {
+      "id": "Closed storefront variant",
+      "collection": "Mall.Closed storefront variant",
+      "description": "Same storefront with glazed paired doors",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -1.515,
+          -0.129,
+          0.0
+        ],
+        [
+          1.515,
+          0.095,
+          3.0
+        ]
+      ],
+      "direct_objects": 8,
+      "instances": 1
+    },
+    {
+      "id": "Twin elevator bank",
+      "collection": "Mall.Twin elevator bank",
+      "description": "Closed decorative two-car elevator frontage including call panels",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.56,
+          -0.0975,
+          0.0
+        ],
+        [
+          1.56,
+          0.175,
+          3.02
+        ]
+      ],
+      "direct_objects": 22,
+      "instances": 0
+    },
+    {
+      "id": "Balcony fascia module",
+      "collection": "Mall.Balcony fascia module",
+      "description": "1.2m fascia / drop beam",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.6,
+          -0.128,
+          0.0
+        ],
+        [
+          0.6,
+          0.115,
+          0.2
+        ]
+      ],
+      "direct_objects": 2,
+      "instances": 0
+    },
+    {
+      "id": "Ceiling light cassette",
+      "collection": "Mall.Ceiling light cassette",
+      "description": "1.2 × .6 ceiling module, three downlights",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.6,
+          -0.3,
+          -0.027
+        ],
+        [
+          0.6,
+          0.3,
+          0.12
+        ]
+      ],
+      "direct_objects": 7,
+      "instances": 0
+    },
+    {
+      "id": "Pendant light",
+      "collection": "Mall.Pendant light",
+      "description": "Warm decorative pendant, top anchor 1.19m",
+      "kind": "fixture",
+      "bounds_m": [
+        [
+          -0.19,
+          -0.19,
+          0.08
+        ],
+        [
+          0.19,
+          0.19,
+          1.1925
+        ]
+      ],
+      "direct_objects": 4,
+      "instances": 0
+    },
+    {
+      "id": "Static escalator 3m36",
+      "collection": "Mall.Static escalator 3m36",
+      "description": "Editable 17-step escalator, rise 3.36m run 5.65m, width 1.3m, closed protective railing",
+      "kind": "equipment",
+      "bounds_m": [
+        [
+          -1.576,
+          -4.425,
+          -0.05
+        ],
+        [
+          1.576,
+          4.425,
+          5.33
+        ]
+      ],
+      "direct_objects": 295,
+      "instances": 0
+    },
+    {
+      "id": "Escalator pair",
+      "collection": "Mall.Escalator pair",
+      "description": "Two adjacent static escalators, 3.36m rise and two clear landings",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -2.336,
+          -4.425,
+          -0.05
+        ],
+        [
+          2.336,
+          4.425,
+          5.33
+        ]
+      ],
+      "direct_objects": 2,
+      "instances": 2
+    },
+    {
+      "id": "Mall bench",
+      "collection": "Mall.Mall bench",
+      "description": "1.65m public bench, rounded legs and cloth seat",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.825,
+          -0.235,
+          0.0
+        ],
+        [
+          0.825,
+          0.235,
+          0.536
+        ]
+      ],
+      "direct_objects": 4,
+      "instances": 0
+    },
+    {
+      "id": "Tall atrium planter",
+      "collection": "Mall.Tall atrium planter",
+      "description": "Rounded cream glazed planter and stylized foliage",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.3447,
+          -0.3447,
+          0.003
+        ],
+        [
+          0.3447,
+          0.3447,
+          1.3356
+        ]
+      ],
+      "direct_objects": 30,
+      "instances": 0
+    },
+    {
+      "id": "Planter seat",
+      "collection": "Mall.Planter seat",
+      "description": "Compact planter with integrated oak resting ledge",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.615,
+          -0.86,
+          0.0
+        ],
+        [
+          0.615,
+          0.45,
+          0.9882
+        ]
+      ],
+      "direct_objects": 33,
+      "instances": 0
+    },
+    {
+      "id": "Public litter bin",
+      "collection": "Mall.Public litter bin",
+      "description": "Small public bin with original geometric icon",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.195,
+          -0.186,
+          0.0
+        ],
+        [
+          0.195,
+          0.165,
+          0.7965
+        ]
+      ],
+      "direct_objects": 5,
+      "instances": 0
+    },
+    {
+      "id": "Mall directory totem",
+      "collection": "Mall.Mall directory totem",
+      "description": "Freestanding directory, geometric floor plan symbols only",
+      "kind": "fixture",
+      "bounds_m": [
+        [
+          -0.365,
+          -0.21,
+          0.0
+        ],
+        [
+          0.365,
+          0.21,
+          2.0
+        ]
+      ],
+      "direct_objects": 18,
+      "instances": 0
+    },
+    {
+      "id": "Information island desk",
+      "collection": "Mall.Information island desk",
+      "description": "Rounded wood top mall information counter with pictogram",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.91,
+          -0.405,
+          0.0
+        ],
+        [
+          0.91,
+          0.38,
+          1.03
+        ]
+      ],
+      "direct_objects": 7,
+      "instances": 0
+    },
+    {
+      "id": "Information terminal",
+      "collection": "Mall.Information terminal",
+      "description": "Unbranded mall desk terminal",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.13,
+          -0.075,
+          0.0
+        ],
+        [
+          0.13,
+          0.075,
+          0.2707
+        ]
+      ],
+      "direct_objects": 4,
+      "instances": 0
+    },
+    {
+      "id": "Brochure holder",
+      "collection": "Mall.Brochure holder",
+      "description": "Tabletop flyer stand with geometry-only graphics",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.125,
+          -0.095,
+          0.0
+        ],
+        [
+          0.125,
+          0.095,
+          0.2523
+        ]
+      ],
+      "direct_objects": 9,
+      "instances": 0
+    },
+    {
+      "id": "Hanging direction sign",
+      "collection": "Mall.Hanging direction sign",
+      "description": "Simple mall wayfinding arrows; original mesh pictograms",
+      "kind": "fixture",
+      "bounds_m": [
+        [
+          -0.57,
+          -0.051,
+          0.0
+        ],
+        [
+          0.57,
+          0.031,
+          0.24
+        ]
+      ],
+      "direct_objects": 8,
+      "instances": 0
+    },
+    {
+      "id": "Pop up retail kiosk",
+      "collection": "Mall.Pop up retail kiosk",
+      "description": "Compact blank retail kiosk counter with replaceable sign",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.675,
+          -0.43,
+          0.0
+        ],
+        [
+          0.675,
+          0.43,
+          1.53
+        ]
+      ],
+      "direct_objects": 11,
+      "instances": 0
+    },
+    {
+      "id": "Information desk setup",
+      "collection": "Mall.Information desk setup",
+      "description": "Desk, terminal and brochure holder",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.91,
+          -0.405,
+          0.0
+        ],
+        [
+          0.91,
+          0.38,
+          1.3007
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 3
+    },
+    {
+      "id": "Atrium inlay tile group",
+      "collection": "Mall.Atrium inlay tile group",
+      "description": "2.4m square accent floor tile arrangement",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -1.199,
+          -1.199,
+          0.0
+        ],
+        [
+          1.199,
+          1.199,
+          0.05
+        ]
+      ],
+      "direct_objects": 8,
+      "instances": 4
+    },
+    {
+      "id": "Two level mall atrium",
+      "collection": "Mall.Two level mall atrium",
+      "description": "12m x 9.6m open cutaway, side/rear upper galleries, clear paired escalator and elevator frontages",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -6.17,
+          -4.92,
+          -0.214
+        ],
+        [
+          6.17,
+          4.92,
+          6.675
+        ]
+      ],
+      "direct_objects": 240,
+      "instances": 230
+    },
+    {
+      "id": "Architecture kit showcase",
+      "collection": "Mall.Architecture kit showcase",
+      "description": "Mall opening, elevator bay, pillar, railing and floor pieces",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -3.76,
+          -1.319,
+          0.0
+        ],
+        [
+          3.93,
+          0.785,
+          3.2
+        ]
+      ],
+      "direct_objects": 8,
+      "instances": 8
+    },
+    {
+      "id": "Public amenity showcase",
+      "collection": "Mall.Public amenity showcase",
+      "description": "Kiosks and amenity sample collection",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -2.005,
+          -1.48,
+          0.0
+        ],
+        [
+          2.1247,
+          1.21,
+          2.0
+        ]
+      ],
+      "direct_objects": 7,
+      "instances": 7
+    }
+  ],
+  "preview_scenes": [
+    "01 Two level mall atrium",
+    "02 Escalator module",
+    "03 Architecture kit",
+    "04 Public amenity kit"
+  ],
+  "previews": [
+    "atrium-overview.png",
+    "escalator-detail.png",
+    "architecture-kit.png",
+    "public-amenities.png"
+  ],
+  "architecture": {
+    "footprint_m": [
+      12,
+      9.6
+    ],
+    "upper_rise_m": 3.36,
+    "escalator_steps": 17,
+    "escalator_horizontal_run_m": 5.65,
+    "gallery_clear_width_m": 2.4,
+    "upper_void_m": [
+      7.2,
+      7.2
+    ]
+  }
+}

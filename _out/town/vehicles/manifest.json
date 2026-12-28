@@ -1,0 +1,645 @@
+{
+  "source": "src/vehicles.py",
+  "assets": {
+    "city_bus": {
+      "collection": "TownVehicle_city_bus",
+      "kind": "standalone",
+      "min_m": [
+        -1.525,
+        -5.109,
+        -0.0
+      ],
+      "max_m": [
+        1.525,
+        5.0725,
+        3.498
+      ],
+      "size_m": [
+        3.05,
+        10.1815,
+        3.498
+      ],
+      "evaluated_parts": 252,
+      "evaluated_triangles": 92576,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | black",
+        "TownVehicle | cream",
+        "TownVehicle | deep",
+        "TownVehicle | headlamp",
+        "TownVehicle | indicator",
+        "TownVehicle | ivory",
+        "TownVehicle | mint",
+        "TownVehicle | navy",
+        "TownVehicle | ochre",
+        "TownVehicle | paint_sage",
+        "TownVehicle | paint_white",
+        "TownVehicle | rubber",
+        "TownVehicle | steel",
+        "TownVehicle | taillamp",
+        "TownVehicle | window"
+      ]
+    },
+    "city_car": {
+      "collection": "TownVehicle_city_car",
+      "kind": "standalone",
+      "min_m": [
+        -0.99,
+        -2.07,
+        -0.0
+      ],
+      "max_m": [
+        0.99,
+        2.07,
+        1.576
+      ],
+      "size_m": [
+        1.98,
+        4.14,
+        1.576
+      ],
+      "evaluated_parts": 194,
+      "evaluated_triangles": 79880,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | black",
+        "TownVehicle | deep",
+        "TownVehicle | headlamp",
+        "TownVehicle | indicator",
+        "TownVehicle | ivory",
+        "TownVehicle | navy",
+        "TownVehicle | paint_blue",
+        "TownVehicle | rubber",
+        "TownVehicle | steel",
+        "TownVehicle | taillamp",
+        "TownVehicle | window"
+      ]
+    },
+    "compact_taxi": {
+      "collection": "TownVehicle_compact_taxi",
+      "kind": "standalone",
+      "min_m": [
+        -0.99,
+        -2.07,
+        -0.0
+      ],
+      "max_m": [
+        0.99,
+        2.07,
+        1.755
+      ],
+      "size_m": [
+        1.98,
+        4.14,
+        1.755
+      ],
+      "evaluated_parts": 207,
+      "evaluated_triangles": 82324,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | black",
+        "TownVehicle | cream",
+        "TownVehicle | deep",
+        "TownVehicle | headlamp",
+        "TownVehicle | indicator",
+        "TownVehicle | ivory",
+        "TownVehicle | navy",
+        "TownVehicle | ochre",
+        "TownVehicle | paint_yellow",
+        "TownVehicle | rubber",
+        "TownVehicle | steel",
+        "TownVehicle | taillamp",
+        "TownVehicle | window"
+      ]
+    },
+    "delivery_van": {
+      "collection": "TownVehicle_delivery_van",
+      "kind": "standalone",
+      "min_m": [
+        -1.105,
+        -2.555,
+        -0.0
+      ],
+      "max_m": [
+        1.105,
+        2.555,
+        2.22
+      ],
+      "size_m": [
+        2.21,
+        5.11,
+        2.22
+      ],
+      "evaluated_parts": 194,
+      "evaluated_triangles": 80992,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | black",
+        "TownVehicle | cream",
+        "TownVehicle | deep",
+        "TownVehicle | headlamp",
+        "TownVehicle | indicator",
+        "TownVehicle | ivory",
+        "TownVehicle | navy",
+        "TownVehicle | paint_sage",
+        "TownVehicle | paint_white",
+        "TownVehicle | rubber",
+        "TownVehicle | steel",
+        "TownVehicle | taillamp",
+        "TownVehicle | window"
+      ]
+    },
+    "electric_scooter": {
+      "collection": "TownVehicle_electric_scooter",
+      "kind": "standalone",
+      "min_m": [
+        -0.31,
+        -0.9827,
+        0.0
+      ],
+      "max_m": [
+        0.31,
+        0.9827,
+        1.204
+      ],
+      "size_m": [
+        0.62,
+        1.9654,
+        1.204
+      ],
+      "evaluated_parts": 66,
+      "evaluated_triangles": 34536,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | black",
+        "TownVehicle | deep",
+        "TownVehicle | headlamp",
+        "TownVehicle | navy",
+        "TownVehicle | paint_sage",
+        "TownVehicle | paint_white",
+        "TownVehicle | rubber",
+        "TownVehicle | steel",
+        "TownVehicle | taillamp"
+      ]
+    },
+    "cargo_bicycle": {
+      "collection": "TownVehicle_cargo_bicycle",
+      "kind": "standalone",
+      "min_m": [
+        -0.315,
+        -1.3385,
+        0.0
+      ],
+      "max_m": [
+        0.315,
+        1.0685,
+        1.187
+      ],
+      "size_m": [
+        0.63,
+        2.407,
+        1.187
+      ],
+      "evaluated_parts": 80,
+      "evaluated_triangles": 39000,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | black",
+        "TownVehicle | navy",
+        "TownVehicle | paint_blue",
+        "TownVehicle | rubber",
+        "TownVehicle | steel",
+        "TownVehicle | wood"
+      ]
+    },
+    "parking_surface_10m": {
+      "collection": "TownVehicle_parking_surface_10m",
+      "kind": "standalone",
+      "min_m": [
+        -5.0,
+        -5.0,
+        0.0
+      ],
+      "max_m": [
+        5.0,
+        5.0,
+        0.183
+      ],
+      "size_m": [
+        10.0,
+        10.0,
+        0.183
+      ],
+      "evaluated_parts": 69,
+      "evaluated_triangles": 2940,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | asphalt",
+        "TownVehicle | concrete",
+        "TownVehicle | cream",
+        "TownVehicle | ivory"
+      ]
+    },
+    "bus_station_surface_14m": {
+      "collection": "TownVehicle_bus_station_surface_14m",
+      "kind": "standalone",
+      "min_m": [
+        -5.0,
+        -7.0,
+        0.0
+      ],
+      "max_m": [
+        5.0,
+        7.0,
+        0.196
+      ],
+      "size_m": [
+        10.0,
+        14.0,
+        0.196
+      ],
+      "evaluated_parts": 136,
+      "evaluated_triangles": 35696,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | asphalt",
+        "TownVehicle | concrete",
+        "TownVehicle | cream",
+        "TownVehicle | ivory",
+        "TownVehicle | ochre"
+      ]
+    },
+    "parking_stop": {
+      "collection": "TownVehicle_parking_stop",
+      "kind": "standalone",
+      "min_m": [
+        -0.725,
+        -0.099,
+        0.0
+      ],
+      "max_m": [
+        0.725,
+        0.09,
+        0.16
+      ],
+      "size_m": [
+        1.45,
+        0.189,
+        0.16
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 564,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | concrete",
+        "TownVehicle | ochre"
+      ]
+    },
+    "traffic_post": {
+      "collection": "TownVehicle_traffic_post",
+      "kind": "standalone",
+      "min_m": [
+        -0.14,
+        -0.14,
+        0.0
+      ],
+      "max_m": [
+        0.14,
+        0.14,
+        0.8
+      ],
+      "size_m": [
+        0.28,
+        0.28,
+        0.8
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 2032,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | black",
+        "TownVehicle | ochre",
+        "TownVehicle | teal"
+      ]
+    },
+    "parking_sign": {
+      "collection": "TownVehicle_parking_sign",
+      "kind": "standalone",
+      "min_m": [
+        -0.26,
+        -0.13,
+        0.0
+      ],
+      "max_m": [
+        0.26,
+        0.13,
+        2.37
+      ],
+      "size_m": [
+        0.52,
+        0.26,
+        2.37
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 2596,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | cream",
+        "TownVehicle | deep",
+        "TownVehicle | paint_blue",
+        "TownVehicle | teal"
+      ]
+    },
+    "bus_stop_sign": {
+      "collection": "TownVehicle_bus_stop_sign",
+      "kind": "standalone",
+      "min_m": [
+        -0.275,
+        -0.136,
+        0.0
+      ],
+      "max_m": [
+        0.275,
+        0.13,
+        2.48
+      ],
+      "size_m": [
+        0.55,
+        0.266,
+        2.48
+      ],
+      "evaluated_parts": 13,
+      "evaluated_triangles": 3724,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | cream",
+        "TownVehicle | deep",
+        "TownVehicle | mint",
+        "TownVehicle | teal"
+      ]
+    },
+    "waiting_bench": {
+      "collection": "TownVehicle_waiting_bench",
+      "kind": "standalone",
+      "min_m": [
+        -0.84,
+        -0.221,
+        0.0
+      ],
+      "max_m": [
+        0.84,
+        0.2675,
+        0.8925
+      ],
+      "size_m": [
+        1.68,
+        0.4885,
+        0.8925
+      ],
+      "evaluated_parts": 12,
+      "evaluated_triangles": 2896,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | deep",
+        "TownVehicle | teal",
+        "TownVehicle | wood"
+      ]
+    },
+    "waiting_shelter": {
+      "collection": "TownVehicle_waiting_shelter",
+      "kind": "standalone",
+      "min_m": [
+        -1.825,
+        -0.825,
+        0.0
+      ],
+      "max_m": [
+        1.825,
+        0.825,
+        2.655
+      ],
+      "size_m": [
+        3.65,
+        1.65,
+        2.655
+      ],
+      "evaluated_parts": 16,
+      "evaluated_triangles": 3008,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | deep",
+        "TownVehicle | glass",
+        "TownVehicle | mint",
+        "TownVehicle | paint_sage",
+        "TownVehicle | teal"
+      ]
+    },
+    "street_lamp": {
+      "collection": "TownVehicle_street_lamp",
+      "kind": "standalone",
+      "min_m": [
+        -0.18,
+        -0.96,
+        0.0
+      ],
+      "max_m": [
+        0.18,
+        0.18,
+        3.6757
+      ],
+      "size_m": [
+        0.36,
+        1.14,
+        3.6757
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 1544,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | deep",
+        "TownVehicle | headlamp",
+        "TownVehicle | teal"
+      ]
+    },
+    "waiting_bin": {
+      "collection": "TownVehicle_waiting_bin",
+      "kind": "standalone",
+      "min_m": [
+        -0.23,
+        -0.225,
+        0.0
+      ],
+      "max_m": [
+        0.23,
+        0.225,
+        0.87
+      ],
+      "size_m": [
+        0.46,
+        0.45,
+        0.87
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 564,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | black",
+        "TownVehicle | paint_sage",
+        "TownVehicle | teal"
+      ]
+    },
+    "showcase_city_transport": {
+      "collection": "TownVehicle_showcase_city_transport",
+      "kind": "composition",
+      "min_m": [
+        -9.5,
+        -6.5,
+        -0.1
+      ],
+      "max_m": [
+        9.5,
+        6.5,
+        3.548
+      ],
+      "size_m": [
+        19.0,
+        13.0,
+        3.648
+      ],
+      "evaluated_parts": 995,
+      "evaluated_triangles": 409684,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | black",
+        "TownVehicle | concrete",
+        "TownVehicle | cream",
+        "TownVehicle | deep",
+        "TownVehicle | headlamp",
+        "TownVehicle | indicator",
+        "TownVehicle | ivory",
+        "TownVehicle | mint",
+        "TownVehicle | navy",
+        "TownVehicle | ochre",
+        "TownVehicle | paint_blue",
+        "TownVehicle | paint_sage",
+        "TownVehicle | paint_white",
+        "TownVehicle | paint_yellow",
+        "TownVehicle | rubber",
+        "TownVehicle | steel",
+        "TownVehicle | taillamp",
+        "TownVehicle | window",
+        "TownVehicle | wood"
+      ]
+    },
+    "showcase_parking_lot": {
+      "collection": "TownVehicle_showcase_parking_lot",
+      "kind": "composition",
+      "min_m": [
+        -5.0,
+        -5.0,
+        0.0
+      ],
+      "max_m": [
+        5.0,
+        5.0,
+        2.55
+      ],
+      "size_m": [
+        10.0,
+        10.0,
+        2.55
+      ],
+      "evaluated_parts": 688,
+      "evaluated_triangles": 254488,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | asphalt",
+        "TownVehicle | black",
+        "TownVehicle | concrete",
+        "TownVehicle | cream",
+        "TownVehicle | deep",
+        "TownVehicle | headlamp",
+        "TownVehicle | indicator",
+        "TownVehicle | ivory",
+        "TownVehicle | navy",
+        "TownVehicle | ochre",
+        "TownVehicle | paint_blue",
+        "TownVehicle | paint_sage",
+        "TownVehicle | paint_white",
+        "TownVehicle | paint_yellow",
+        "TownVehicle | rubber",
+        "TownVehicle | steel",
+        "TownVehicle | taillamp",
+        "TownVehicle | teal",
+        "TownVehicle | window"
+      ]
+    },
+    "showcase_bus_waiting_station": {
+      "collection": "TownVehicle_showcase_bus_waiting_station",
+      "kind": "composition",
+      "min_m": [
+        -5.0,
+        -7.0,
+        0.0
+      ],
+      "max_m": [
+        5.0,
+        7.0,
+        3.8557
+      ],
+      "size_m": [
+        10.0,
+        14.0,
+        3.8557
+      ],
+      "evaluated_parts": 444,
+      "evaluated_triangles": 141552,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | asphalt",
+        "TownVehicle | black",
+        "TownVehicle | concrete",
+        "TownVehicle | cream",
+        "TownVehicle | deep",
+        "TownVehicle | glass",
+        "TownVehicle | headlamp",
+        "TownVehicle | indicator",
+        "TownVehicle | ivory",
+        "TownVehicle | mint",
+        "TownVehicle | navy",
+        "TownVehicle | ochre",
+        "TownVehicle | paint_sage",
+        "TownVehicle | paint_white",
+        "TownVehicle | rubber",
+        "TownVehicle | steel",
+        "TownVehicle | taillamp",
+        "TownVehicle | teal",
+        "TownVehicle | window",
+        "TownVehicle | wood"
+      ]
+    }
+  },
+  "units": "m",
+  "axis": "+Z",
+  "front": "-Y",
+  "notes": "Static editable transport, vehicle tyre bottoms Z=0; station/parking surface Z=.08m. Station footprint 10\u00d714m; parking module 10\u00d710m with S opening."
+}

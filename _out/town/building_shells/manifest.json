@@ -1,0 +1,1108 @@
+{
+  "title": "Cozy Stylized 3D | Modular building shells",
+  "units": "metres, +Z up, front -Y",
+  "planning_grid_m": 10,
+  "plot_ground_z_m": 0,
+  "walkway_and_finished_floor_z_m": 0.18,
+  "assets": [
+    {
+      "id": "Open glazed door leaf",
+      "collection": "Shell.Open glazed door leaf",
+      "description": "Editable 1m x 2.45m glazed leaf, hinge at origin, leaf along +Y",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.071,
+          0.0,
+          0.0
+        ],
+        [
+          0.071,
+          1.0,
+          2.45
+        ]
+      ],
+      "direct_objects": 7,
+      "instances": 0
+    },
+    {
+      "id": "Square facade pilaster",
+      "collection": "Shell.Square facade pilaster",
+      "description": "3.4m base pillar with stone plinth/capital",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.185,
+          -0.185,
+          0.0
+        ],
+        [
+          0.185,
+          0.185,
+          3.415
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 0
+    },
+    {
+      "id": "Solid shop wall 4m",
+      "collection": "Shell.Solid shop wall 4m",
+      "description": "4m x 3.5m solid wall bay, rounded plaster/base trim",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -2.0,
+          -0.14,
+          0.0
+        ],
+        [
+          2.0,
+          0.138,
+          3.5
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 0
+    },
+    {
+      "id": "Shop side solid bay",
+      "collection": "Shell.Shop side solid bay",
+      "description": "3.78m x 3.5m solid side bay",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.89,
+          -0.14,
+          0.0
+        ],
+        [
+          1.89,
+          0.138,
+          3.5
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 0
+    },
+    {
+      "id": "Shop side window bay",
+      "collection": "Shell.Shop side window bay",
+      "description": "3.78m side window bay with real 2.65m opening",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.89,
+          -0.15,
+          0.0
+        ],
+        [
+          1.89,
+          0.11,
+          3.5
+        ]
+      ],
+      "direct_objects": 17,
+      "instances": 0
+    },
+    {
+      "id": "Shop display window bay",
+      "collection": "Shell.Shop display window bay",
+      "description": "2.8m frontage, genuine 2.36m display glazing",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.4,
+          -0.15,
+          0.0
+        ],
+        [
+          1.4,
+          0.11,
+          3.5
+        ]
+      ],
+      "direct_objects": 15,
+      "instances": 0
+    },
+    {
+      "id": "Shop entrance bay",
+      "collection": "Shell.Shop entrance bay",
+      "description": "2.4m wide frontage with double-open glazed leaves, threshold",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.2,
+          -0.142,
+          0.0
+        ],
+        [
+          1.2,
+          0.985,
+          3.5
+        ]
+      ],
+      "direct_objects": 11,
+      "instances": 2
+    },
+    {
+      "id": "Blank shop fascia sign",
+      "collection": "Shell.Blank shop fascia sign",
+      "description": "Anonymous removable storefront signboard",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.125,
+          -0.302,
+          0.005
+        ],
+        [
+          1.125,
+          -0.085,
+          0.315
+        ]
+      ],
+      "direct_objects": 4,
+      "instances": 0
+    },
+    {
+      "id": "Striped retractable-style shop canopy",
+      "collection": "Shell.Striped retractable-style shop canopy",
+      "description": "Static editable canopy 3.22m, fabric panels and frame",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.61,
+          -1.065,
+          -0.6555
+        ],
+        [
+          1.61,
+          0.0085,
+          0.1582
+        ]
+      ],
+      "direct_objects": 18,
+      "instances": 0
+    },
+    {
+      "id": "Shop removable pitched roof",
+      "collection": "Shell.Shop removable pitched roof",
+      "description": "8.44m x 8.44m tactile seamed gable roof, ridge along Y",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -4.285,
+          -4.22,
+          3.3472
+        ],
+        [
+          4.285,
+          4.22,
+          4.6
+        ]
+      ],
+      "direct_objects": 41,
+      "instances": 0
+    },
+    {
+      "id": "Shop gable end infill",
+      "collection": "Shell.Shop gable end infill",
+      "description": "Triangular full-depth wall for shop front/back roof ends",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -3.9963,
+          -0.11,
+          0.0
+        ],
+        [
+          3.9963,
+          0.11,
+          1.0
+        ]
+      ],
+      "direct_objects": 1,
+      "instances": 0
+    },
+    {
+      "id": "Shop plot and finished slab",
+      "collection": "Shell.Shop plot and finished slab",
+      "description": "10 x 10m plot, 8 x 8m floor; front walkway exact Z=.18",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -5.0,
+          -5.0,
+          -0.15
+        ],
+        [
+          5.0,
+          5.0,
+          0.18
+        ]
+      ],
+      "direct_objects": 11,
+      "instances": 0
+    },
+    {
+      "id": "Shop independent front shell",
+      "collection": "Shell.Shop independent front shell",
+      "description": "8m front facade + true door + sign + canopy",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -4.0,
+          -4.955,
+          0.18
+        ],
+        [
+          4.0,
+          -2.905,
+          4.68
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 6
+    },
+    {
+      "id": "Shop independent rear shell",
+      "collection": "Shell.Shop independent rear shell",
+      "description": "Full rear wall and roof gable, removable",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -4.0,
+          3.752,
+          0.18
+        ],
+        [
+          4.0,
+          4.03,
+          4.68
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 3
+    },
+    {
+      "id": "Shop independent side shell",
+      "collection": "Shell.Shop independent side shell",
+      "description": "One side with true side window, can rotate 180 degrees for other side",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.138,
+          -3.78,
+          0.18
+        ],
+        [
+          0.15,
+          3.78,
+          3.68
+        ]
+      ],
+      "direct_objects": 2,
+      "instances": 2
+    },
+    {
+      "id": "Street shop exterior",
+      "collection": "Shell.Street shop exterior",
+      "description": "One 10m planning cell, 8m building shell, actual front opening, removable envelope",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -5.0,
+          -5.0,
+          -0.15
+        ],
+        [
+          5.0,
+          5.0,
+          4.78
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 6
+    },
+    {
+      "id": "Street shop open inspection",
+      "collection": "Shell.Street shop open inspection",
+      "description": "Same footprint, rear+left only; no roof/front/right for actual interior insertion",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -5.0,
+          -5.0,
+          -0.15
+        ],
+        [
+          5.0,
+          5.0,
+          4.68
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 3
+    },
+    {
+      "id": "School corridor window bay",
+      "collection": "Shell.School corridor window bay",
+      "description": "3.6m wide school bay, real 2.7m three-pane window",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.8,
+          -0.15,
+          0.0
+        ],
+        [
+          1.8,
+          0.11,
+          3.6
+        ]
+      ],
+      "direct_objects": 17,
+      "instances": 0
+    },
+    {
+      "id": "School side window bay",
+      "collection": "Shell.School side window bay",
+      "description": "3.58m wide end wall window, actual aperture",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.79,
+          -0.15,
+          0.0
+        ],
+        [
+          1.79,
+          0.11,
+          3.6
+        ]
+      ],
+      "direct_objects": 15,
+      "instances": 0
+    },
+    {
+      "id": "School entrance bay",
+      "collection": "Shell.School entrance bay",
+      "description": "3.6m wide entrance, twin open glazed doors and lintel",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.8,
+          -0.142,
+          0.0
+        ],
+        [
+          1.8,
+          1.135,
+          3.6
+        ]
+      ],
+      "direct_objects": 11,
+      "instances": 2
+    },
+    {
+      "id": "School end solid bay",
+      "collection": "Shell.School end solid bay",
+      "description": "3.58m solid plaster end bay",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.79,
+          -0.14,
+          0.0
+        ],
+        [
+          1.79,
+          0.138,
+          3.6
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 0
+    },
+    {
+      "id": "School supported entry canopy",
+      "collection": "Shell.School supported entry canopy",
+      "description": "3.94m covered entrance with columns outside clear corridor",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.98,
+          -1.3345,
+          0.0
+        ],
+        [
+          1.98,
+          0.07,
+          3.32
+        ]
+      ],
+      "direct_objects": 10,
+      "instances": 0
+    },
+    {
+      "id": "Blank school entrance plaque",
+      "collection": "Shell.Blank school entrance plaque",
+      "description": "Anonymous small book pictogram plaque",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.04,
+          -0.2135,
+          0.0
+        ],
+        [
+          1.04,
+          -0.11,
+          0.36
+        ]
+      ],
+      "direct_objects": 4,
+      "instances": 0
+    },
+    {
+      "id": "School removable flat roof",
+      "collection": "Shell.School removable flat roof",
+      "description": "18.36 x 7.96 roof, low parapet and removable whole assembly",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -9.2,
+          -4.0,
+          0.0
+        ],
+        [
+          9.2,
+          4.0,
+          0.4525
+        ]
+      ],
+      "direct_objects": 10,
+      "instances": 0
+    },
+    {
+      "id": "School annex plot and slab",
+      "collection": "Shell.School annex plot and slab",
+      "description": "20 x 10m site, 18 x 7.6m floor at Z=.18, centered Y=.35",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -10.0,
+          -5.0,
+          -0.15
+        ],
+        [
+          10.0,
+          5.0,
+          0.18
+        ]
+      ],
+      "direct_objects": 21,
+      "instances": 0
+    },
+    {
+      "id": "School independent front shell",
+      "collection": "Shell.School independent front shell",
+      "description": "Five corridor-style facade bays, central canopy and door",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -9.0,
+          -4.6745,
+          0.18
+        ],
+        [
+          9.0,
+          -2.205,
+          3.8
+        ]
+      ],
+      "direct_objects": 7,
+      "instances": 7
+    },
+    {
+      "id": "School independent rear shell",
+      "collection": "Shell.School independent rear shell",
+      "description": "Rear corridor windows and real apertures",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -9.0,
+          3.93,
+          0.18
+        ],
+        [
+          9.0,
+          4.19,
+          3.78
+        ]
+      ],
+      "direct_objects": 5,
+      "instances": 5
+    },
+    {
+      "id": "School independent end shell",
+      "collection": "Shell.School independent end shell",
+      "description": "Two bays forming 7.16m end; removable",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.138,
+          -3.58,
+          0.18
+        ],
+        [
+          0.15,
+          3.58,
+          3.78
+        ]
+      ],
+      "direct_objects": 2,
+      "instances": 2
+    },
+    {
+      "id": "School annex exterior",
+      "collection": "Shell.School annex exterior",
+      "description": "20 x 10m planning site with long single-storey school annex shell",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -10.0,
+          -5.0,
+          -0.15
+        ],
+        [
+          10.0,
+          5.0,
+          4.2325
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 6
+    },
+    {
+      "id": "School annex open inspection",
+      "collection": "Shell.School annex open inspection",
+      "description": "Same plot and floor, rear and left walls, removable roof/front/right",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -10.0,
+          -5.0,
+          -0.15
+        ],
+        [
+          10.0,
+          5.0,
+          3.78
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 3
+    },
+    {
+      "id": "Mall main display lower bay",
+      "collection": "Shell.Mall main display lower bay",
+      "description": "6m retail facade, real 5.44m tall display window",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -3.0,
+          -0.15,
+          0.0
+        ],
+        [
+          3.0,
+          0.11,
+          3.55
+        ]
+      ],
+      "direct_objects": 17,
+      "instances": 0
+    },
+    {
+      "id": "Mall side display lower bay",
+      "collection": "Shell.Mall side display lower bay",
+      "description": "3.89m modular side display window, real opening",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.945,
+          -0.15,
+          0.0
+        ],
+        [
+          1.945,
+          0.11,
+          3.55
+        ]
+      ],
+      "direct_objects": 15,
+      "instances": 0
+    },
+    {
+      "id": "Mall solid rear lower bay",
+      "collection": "Shell.Mall solid rear lower bay",
+      "description": "6m solid plaster/service-wall module",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -3.0,
+          -0.14,
+          0.0
+        ],
+        [
+          3.0,
+          0.138,
+          3.55
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 0
+    },
+    {
+      "id": "Mall solid side lower bay",
+      "collection": "Shell.Mall solid side lower bay",
+      "description": "3.89m solid lower side module",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.945,
+          -0.14,
+          0.0
+        ],
+        [
+          1.945,
+          0.138,
+          3.55
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 0
+    },
+    {
+      "id": "Mall main entrance lower bay",
+      "collection": "Shell.Mall main entrance lower bay",
+      "description": "6m frontage, 3.8m actual open portal and parked glazed leaves",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -3.0,
+          -0.142,
+          0.0
+        ],
+        [
+          3.0,
+          1.835,
+          3.55
+        ]
+      ],
+      "direct_objects": 11,
+      "instances": 2
+    },
+    {
+      "id": "Mall broad clerestory bay",
+      "collection": "Shell.Mall broad clerestory bay",
+      "description": "6m clerestory band with real 5.44m opening",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -3.0,
+          -0.1525,
+          0.0
+        ],
+        [
+          3.0,
+          0.11,
+          1.85
+        ]
+      ],
+      "direct_objects": 18,
+      "instances": 0
+    },
+    {
+      "id": "Mall narrow clerestory bay",
+      "collection": "Shell.Mall narrow clerestory bay",
+      "description": "3.89m clerestory with 3.35m actual glazing",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.945,
+          -0.1525,
+          0.0
+        ],
+        [
+          1.945,
+          0.11,
+          1.85
+        ]
+      ],
+      "direct_objects": 18,
+      "instances": 0
+    },
+    {
+      "id": "Mall column-supported entrance canopy",
+      "collection": "Shell.Mall column-supported entrance canopy",
+      "description": "5.48m entry canopy with two columns clear of doorway",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -2.75,
+          -1.655,
+          0.0
+        ],
+        [
+          2.75,
+          0.06,
+          3.6
+        ]
+      ],
+      "direct_objects": 9,
+      "instances": 0
+    },
+    {
+      "id": "Blank mall facade sign",
+      "collection": "Shell.Blank mall facade sign",
+      "description": "Anonymous removable fascia sign, no fake brand",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -2.08,
+          -0.224,
+          0.0
+        ],
+        [
+          2.08,
+          -0.095,
+          0.42
+        ]
+      ],
+      "direct_objects": 2,
+      "instances": 0
+    },
+    {
+      "id": "Mall removable flat roof",
+      "collection": "Shell.Mall removable flat roof",
+      "description": "18.42x16.42m roof and parapet, opaque service housing, removable",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -9.23,
+          -8.23,
+          0.0
+        ],
+        [
+          9.23,
+          8.23,
+          0.745
+        ]
+      ],
+      "direct_objects": 20,
+      "instances": 0
+    },
+    {
+      "id": "Shopping block plot and slab",
+      "collection": "Shell.Shopping block plot and slab",
+      "description": "20x20m lot, 18x16m interior slab Z=.18, 6.0m entrance walk",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -10.0,
+          -10.0,
+          -0.15
+        ],
+        [
+          10.0,
+          10.0,
+          0.18
+        ]
+      ],
+      "direct_objects": 27,
+      "instances": 0
+    },
+    {
+      "id": "Mall independent front shell",
+      "collection": "Shell.Mall independent front shell",
+      "description": "Triple-bay double-height retail facade and open entrance",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -9.0,
+          -9.545,
+          0.18
+        ],
+        [
+          9.0,
+          -6.055,
+          5.59
+        ]
+      ],
+      "direct_objects": 8,
+      "instances": 8
+    },
+    {
+      "id": "Mall independent rear shell",
+      "collection": "Shell.Mall independent rear shell",
+      "description": "Solid rear lower wall and real upper clerestory, removable",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -9.0,
+          7.752,
+          0.18
+        ],
+        [
+          9.0,
+          8.0425,
+          5.58
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 6
+    },
+    {
+      "id": "Mall independent side shell",
+      "collection": "Shell.Mall independent side shell",
+      "description": "Four bays: shopfront corner windows and side service wall + upper glazing",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.138,
+          -7.78,
+          0.18
+        ],
+        [
+          0.1525,
+          7.78,
+          5.58
+        ]
+      ],
+      "direct_objects": 8,
+      "instances": 8
+    },
+    {
+      "id": "Small shopping block exterior",
+      "collection": "Shell.Small shopping block exterior",
+      "description": "20x20m shopping block site, one 5.4m double-height interior and true corner retail frontage",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -10.0,
+          -10.0,
+          -0.15
+        ],
+        [
+          10.0,
+          10.0,
+          6.325
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 6
+    },
+    {
+      "id": "Small shopping block open inspection",
+      "collection": "Shell.Small shopping block open inspection",
+      "description": "Roof/front/right removed, real blank internal footprint aligned with exterior",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -10.0,
+          -10.0,
+          -0.15
+        ],
+        [
+          10.0,
+          10.0,
+          5.58
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 3
+    },
+    {
+      "id": "Building facade module kit",
+      "collection": "Shell.Building facade module kit",
+      "description": "Separate shop, school, mall wall modules and open door assemblies; original base components",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -7.95,
+          -3.4,
+          -0.12
+        ],
+        [
+          8.7,
+          3.585,
+          4.482
+        ]
+      ],
+      "direct_objects": 17,
+      "instances": 9
+    }
+  ],
+  "preview_scenes": [
+    "01 Street shop exterior",
+    "02 Street shop inspection",
+    "03 School annex exterior",
+    "04 School annex inspection",
+    "05 Shopping block exterior",
+    "06 Shopping block inspection",
+    "07 Facade components"
+  ],
+  "previews": [
+    "shop-exterior.png",
+    "shop-cutaway.png",
+    "school-exterior.png",
+    "school-cutaway.png",
+    "mall-exterior.png",
+    "mall-cutaway.png",
+    "facade-components.png"
+  ],
+  "connections": {
+    "Shell.Street shop exterior": {
+      "plot_size_m": [
+        10,
+        10
+      ],
+      "building_outer_footprint_m": [
+        8,
+        8
+      ],
+      "plot_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "entrance_anchor_m": [
+        0,
+        -4,
+        0.18
+      ],
+      "entry_facing_direction": [
+        0,
+        -1,
+        0
+      ],
+      "guaranteed_clear_width_m": 1.65,
+      "guaranteed_clear_height_m": 2.3,
+      "exterior_probe_y_m": -4.5,
+      "interior_probe_y_m": -2.35,
+      "finished_floor_z_m": 0.18,
+      "interior_connection_reference_m": [
+        0,
+        0,
+        0.18
+      ],
+      "clear_inner_rectangle_m": [
+        7.56,
+        7.56
+      ],
+      "removable_sections": {
+        "roof": "Shell.Shop removable pitched roof",
+        "front": "Shell.Shop independent front shell",
+        "rear": "Shell.Shop independent rear shell",
+        "sides": "Shell.Shop independent side shell"
+      },
+      "connection_note": "Reference anchor only; existing interior libraries must be placed manually. Sidewalk pad is flush with .18m road-module walkway at -Y plot boundary."
+    },
+    "Shell.School annex exterior": {
+      "plot_size_m": [
+        20,
+        10
+      ],
+      "building_outer_footprint_m": [
+        18,
+        7.6
+      ],
+      "plot_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "entrance_anchor_m": [
+        0,
+        -3.45,
+        0.18
+      ],
+      "entry_facing_direction": [
+        0,
+        -1,
+        0
+      ],
+      "guaranteed_clear_width_m": 1.95,
+      "guaranteed_clear_height_m": 2.55,
+      "exterior_probe_y_m": -3.95,
+      "interior_probe_y_m": -1.85,
+      "finished_floor_z_m": 0.18,
+      "interior_connection_reference_m": [
+        0,
+        0.35,
+        0.18
+      ],
+      "clear_inner_rectangle_m": [
+        17.56,
+        7.159999999999999
+      ],
+      "removable_sections": {
+        "roof": "Shell.School removable flat roof",
+        "front": "Shell.School independent front shell",
+        "rear": "Shell.School independent rear shell",
+        "sides": "Shell.School independent end shell"
+      },
+      "connection_note": "Reference anchor only; existing interior libraries must be placed manually. Sidewalk pad is flush with .18m road-module walkway at -Y plot boundary."
+    },
+    "Shell.Small shopping block exterior": {
+      "plot_size_m": [
+        20,
+        20
+      ],
+      "building_outer_footprint_m": [
+        18,
+        16
+      ],
+      "plot_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "entrance_anchor_m": [
+        0,
+        -8,
+        0.18
+      ],
+      "entry_facing_direction": [
+        0,
+        -1,
+        0
+      ],
+      "guaranteed_clear_width_m": 3.35,
+      "guaranteed_clear_height_m": 2.95,
+      "exterior_probe_y_m": -8.5,
+      "interior_probe_y_m": -5.6,
+      "finished_floor_z_m": 0.18,
+      "interior_connection_reference_m": [
+        0,
+        0,
+        0.18
+      ],
+      "clear_inner_rectangle_m": [
+        17.56,
+        15.56
+      ],
+      "removable_sections": {
+        "roof": "Shell.Mall removable flat roof",
+        "front": "Shell.Mall independent front shell",
+        "rear": "Shell.Mall independent rear shell",
+        "sides": "Shell.Mall independent side shell"
+      },
+      "connection_note": "Reference anchor only; existing interior libraries must be placed manually. Sidewalk pad is flush with .18m road-module walkway at -Y plot boundary."
+    }
+  },
+  "bounds_method": "evaluated isolated collection append mesh extents"
+}

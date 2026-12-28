@@ -1,0 +1,679 @@
+[
+  {
+    "group": "城镇 Town / 道路规划",
+    "name": "可拼接道路街区",
+    "blend": "town/roads/roads.blend",
+    "collection": "TownRoad_showcase_connected_road_block",
+    "images": [
+      "town/roads/connected-roads.png",
+      "town/roads/crosswalk-detail.png",
+      "town/roads/bus-curb-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 道路规划",
+    "name": "道路模块图录",
+    "blend": "town/roads/roads.blend",
+    "collection": "TownRoad_showcase_road_tile_catalog",
+    "images": [
+      "town/roads/road-module-catalog.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 道路规划",
+    "name": "街道公共设施",
+    "blend": "town/roads/roads.blend",
+    "collection": "TownRoad_showcase_street_furniture",
+    "images": [
+      "town/roads/street-furniture.png",
+      "town/roads/traffic-fixtures-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 住宅",
+    "name": "普通公寓卧室",
+    "blend": "town/residential/residential-expansion.blend",
+    "collection": "Residence.Modest apartment bedroom",
+    "images": [
+      "town/residential/bedroom.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 住宅",
+    "name": "公寓盥洗室",
+    "blend": "town/residential/residential-expansion.blend",
+    "collection": "Residence.Modest apartment bathroom",
+    "images": [
+      "town/residential/bathroom.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 住宅",
+    "name": "阳台角落",
+    "blend": "town/residential/residential-expansion.blend",
+    "collection": "Residence.Apartment balcony nook",
+    "images": [
+      "town/residential/balcony.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 住宅",
+    "name": "公寓入口和楼梯间",
+    "blend": "town/residential/residential-expansion.blend",
+    "collection": "Residence.Shared apartment entrance and stairs",
+    "images": [
+      "town/residential/entry-stairs.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 住宅",
+    "name": "家具升级形态",
+    "blend": "town/residential/residential-expansion.blend",
+    "collection": "Residence.Residential furniture upgrades showcase",
+    "images": [
+      "town/residential/residential-upgrades.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 社区服务",
+    "name": "社区邮政服务",
+    "blend": "town/community/community-services.blend",
+    "collection": "community_postal_room",
+    "images": [
+      "town/community/community-postal-overview.png",
+      "town/community/community-postal-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 社区服务",
+    "name": "社区诊所候诊接待",
+    "blend": "town/community/community-services.blend",
+    "collection": "community_clinic_room",
+    "images": [
+      "town/community/community-clinic-overview.png",
+      "town/community/community-clinic-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 社区服务",
+    "name": "邮政小物件",
+    "blend": "town/community/community-services.blend",
+    "collection": "community_catalog_post",
+    "images": [
+      "town/community/community-postal-catalog.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 社区服务",
+    "name": "公用家具图录",
+    "blend": "town/community/community-services.blend",
+    "collection": "community_catalog_furniture",
+    "images": [
+      "town/community/community-furniture-catalog.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 休闲娱乐",
+    "name": "社区电玩城",
+    "blend": "town/leisure/town-leisure.blend",
+    "collection": "Showcase | neighborhood leisure arcade",
+    "images": [
+      "town/leisure/arcade-overview.png",
+      "town/leisure/arcade-cabinet-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 休闲娱乐",
+    "name": "温暖的网咖",
+    "blend": "town/leisure/town-leisure.blend",
+    "collection": "Showcase | warm neighborhood internet cafe",
+    "images": [
+      "town/leisure/internet-cafe-overview.png",
+      "town/leisure/internet-workstation-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 休闲娱乐",
+    "name": "娱乐设施图录",
+    "blend": "town/leisure/town-leisure.blend",
+    "collection": "Showcase | leisure equipment catalogue",
+    "images": [
+      "town/leisure/equipment-catalogue.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 休闲娱乐",
+    "name": "网咖工位升级",
+    "blend": "town/leisure/town-leisure.blend",
+    "collection": "Showcase | internet workstation upgrade 0 1 2",
+    "images": [
+      "town/leisure/workstation-upgrade-0-1-2.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 生产配送",
+    "name": "物流收发站",
+    "blend": "town/logistics/town-logistics-hub.blend",
+    "collection": "Logistics Showcase | Local delivery hub",
+    "images": [
+      "town/logistics/logistics-overview.png",
+      "town/logistics/packing-stock-detail.png",
+      "town/logistics/loading-delivery-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 生产配送",
+    "name": "打包与货架升级",
+    "blend": "town/logistics/town-logistics-hub.blend",
+    "collection": "Logistics Showcase | Workstation and stock upgrades",
+    "images": [
+      "town/logistics/logistics-upgrades.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 生产配送",
+    "name": "包裹和小工具图录",
+    "blend": "town/logistics/town-logistics-hub.blend",
+    "collection": "Logistics Showcase | Parcel and packing tools",
+    "images": [
+      "town/logistics/parcel-tools-catalog.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 自然环境",
+    "name": "绿道与河岸步行桥",
+    "blend": "town/riverside/riverside.blend",
+    "collection": "Riverside | Riverside bridge and greenway",
+    "images": [
+      "town/riverside/riverside-overview.png",
+      "town/riverside/riverside-bridge-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 自然环境",
+    "name": "口袋公园",
+    "blend": "town/riverside/riverside.blend",
+    "collection": "Riverside | Town picnic pocket park",
+    "images": [
+      "town/riverside/riverside-pocket-park.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 自然环境",
+    "name": "景观小物图录",
+    "blend": "town/riverside/riverside.blend",
+    "collection": "Riverside | Riverbank landscape catalog",
+    "images": [
+      "town/riverside/riverside-landscape-catalog.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 自然环境",
+    "name": "桥和河岸模块图录",
+    "blend": "town/riverside/riverside.blend",
+    "collection": "Riverside | Bridge and shore modules catalog",
+    "images": [
+      "town/riverside/riverside-modules-catalog.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 建筑外壳",
+    "name": "街边小店 · 外观",
+    "blend": "town/building_shells/building-shells.blend",
+    "collection": "Shell.Street shop exterior",
+    "images": [
+      "town/building_shells/shop-exterior.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 建筑外壳",
+    "name": "街边小店 · 拆顶",
+    "blend": "town/building_shells/building-shells.blend",
+    "collection": "Shell.Street shop open inspection",
+    "images": [
+      "town/building_shells/shop-cutaway.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 建筑外壳",
+    "name": "校园附楼 · 外观",
+    "blend": "town/building_shells/building-shells.blend",
+    "collection": "Shell.School annex exterior",
+    "images": [
+      "town/building_shells/school-exterior.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 建筑外壳",
+    "name": "校园附楼 · 拆顶",
+    "blend": "town/building_shells/building-shells.blend",
+    "collection": "Shell.School annex open inspection",
+    "images": [
+      "town/building_shells/school-cutaway.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 建筑外壳",
+    "name": "小型商场 · 外观",
+    "blend": "town/building_shells/building-shells.blend",
+    "collection": "Shell.Small shopping block exterior",
+    "images": [
+      "town/building_shells/mall-exterior.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 建筑外壳",
+    "name": "小型商场 · 拆顶",
+    "blend": "town/building_shells/building-shells.blend",
+    "collection": "Shell.Small shopping block open inspection",
+    "images": [
+      "town/building_shells/mall-cutaway.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 建筑外壳",
+    "name": "立面基础构件",
+    "blend": "town/building_shells/building-shells.blend",
+    "collection": "Shell.Building facade module kit",
+    "images": [
+      "town/building_shells/facade-components.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 住宅建筑",
+    "name": "带庭院独栋",
+    "blend": "town/housing_types/town-housing-types.blend",
+    "collection": "Showcase | detached garden house",
+    "images": [
+      "town/housing_types/detached-house-overview.png",
+      "town/housing_types/detached-entry-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 住宅建筑",
+    "name": "联排住宅",
+    "blend": "town/housing_types/town-housing-types.blend",
+    "collection": "Showcase | two joined rowhomes",
+    "images": [
+      "town/housing_types/rowhomes-overview.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 住宅建筑",
+    "name": "三层公寓楼",
+    "blend": "town/housing_types/town-housing-types.blend",
+    "collection": "Showcase | small apartment block",
+    "images": [
+      "town/housing_types/apartment-overview.png",
+      "town/housing_types/apartment-facade-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 住宅建筑",
+    "name": "住宅拆顶结构",
+    "blend": "town/housing_types/town-housing-types.blend",
+    "collection": "Showcase | housing roof-off shells",
+    "images": [
+      "town/housing_types/apartment-roof-off.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 住宅建筑",
+    "name": "住宅构件图录",
+    "blend": "town/housing_types/town-housing-types.blend",
+    "collection": "Showcase | modular housing components",
+    "images": [
+      "town/housing_types/modular-housing-components.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 城市车辆",
+    "name": "六类交通工具",
+    "blend": "town/vehicles/vehicles.blend",
+    "collection": "TownVehicle_showcase_city_transport",
+    "images": [
+      "town/vehicles/fleet-overview.png",
+      "town/vehicles/city-bus-detail.png",
+      "town/vehicles/compact-vehicles-detail.png",
+      "town/vehicles/micro-transport-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 城市车辆",
+    "name": "停车场",
+    "blend": "town/vehicles/vehicles.blend",
+    "collection": "TownVehicle_showcase_parking_lot",
+    "images": [
+      "town/vehicles/parking-lot.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 城市车辆",
+    "name": "公交候车站",
+    "blend": "town/vehicles/vehicles.blend",
+    "collection": "TownVehicle_showcase_bus_waiting_station",
+    "images": [
+      "town/vehicles/bus-waiting-station.png",
+      "town/vehicles/bus-waiting-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 公共设施",
+    "name": "社区图书馆",
+    "blend": "town/public_facilities/public-facilities.blend",
+    "collection": "public_library_scene",
+    "images": [
+      "town/public_facilities/public-library-overview.png",
+      "town/public_facilities/public-library-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 公共设施",
+    "name": "社区体育馆",
+    "blend": "town/public_facilities/public-facilities.blend",
+    "collection": "public_sports_scene",
+    "images": [
+      "town/public_facilities/public-sport-overview.png",
+      "town/public_facilities/public-sport-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 公共设施",
+    "name": "公共卫生间",
+    "blend": "town/public_facilities/public-facilities.blend",
+    "collection": "public_wc_scene",
+    "images": [
+      "town/public_facilities/public-restroom-overview.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 公共设施",
+    "name": "垃圾分类站",
+    "blend": "town/public_facilities/public-facilities.blend",
+    "collection": "public_recycle_station",
+    "images": [
+      "town/public_facilities/public-recycling-overview.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 公共设施",
+    "name": "图书馆设备图录",
+    "blend": "town/public_facilities/public-facilities.blend",
+    "collection": "public_catalog_library",
+    "images": [
+      "town/public_facilities/public-library-catalog.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 公共设施",
+    "name": "公共服务组件",
+    "blend": "town/public_facilities/public-facilities.blend",
+    "collection": "public_catalog_services",
+    "images": [
+      "town/public_facilities/public-services-catalog.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 后勤配套",
+    "name": "生鲜批发市场",
+    "blend": "town/supply_facilities/town-supply-facilities.blend",
+    "collection": "Supply Showcase | Wholesale fresh food market",
+    "images": [
+      "town/supply_facilities/market-overview.png",
+      "town/supply_facilities/market-produce-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 后勤配套",
+    "name": "仓库与市政服务站",
+    "blend": "town/supply_facilities/town-supply-facilities.blend",
+    "collection": "Supply Showcase | Stockroom and municipal service",
+    "images": [
+      "town/supply_facilities/stockroom-site-overview.png",
+      "town/supply_facilities/stockroom-service-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 后勤配套",
+    "name": "市场和仓储组件",
+    "blend": "town/supply_facilities/town-supply-facilities.blend",
+    "collection": "Supply Showcase | Market and facility modular kit",
+    "images": [
+      "town/supply_facilities/supply-module-catalog.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 地块与地形",
+    "name": "10米混合地块",
+    "blend": "town/land_modules/land_modules.blend",
+    "collection": "Land | Connected ten metre mixed parcel",
+    "images": [
+      "town/land_modules/land-parcel-overview.png",
+      "town/land_modules/land-entry-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 地块与地形",
+    "name": "高差花园地块",
+    "blend": "town/land_modules/land_modules.blend",
+    "collection": "Land | Connected raised garden terrace",
+    "images": [
+      "town/land_modules/land-terrace-overview.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 地块与地形",
+    "name": "地表铺装图录",
+    "blend": "town/land_modules/land_modules.blend",
+    "collection": "Land | Ground surface catalog",
+    "images": [
+      "town/land_modules/land-surface-catalog.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 地块与地形",
+    "name": "边界和绿化组件",
+    "blend": "town/land_modules/land_modules.blend",
+    "collection": "Land | Boundary and planting catalog",
+    "images": [
+      "town/land_modules/land-boundary-catalog.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 地块与地形",
+    "name": "坡道和栈道组件",
+    "blend": "town/land_modules/land_modules.blend",
+    "collection": "Land | Terrain access and walkway catalog",
+    "images": [
+      "town/land_modules/land-access-catalog.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 人行天桥",
+    "name": "跨路天桥",
+    "blend": "town/pedestrian_overpass/town-pedestrian-overpass.blend",
+    "collection": "Overpass Showcase | 10m road and switchback pedestrian crossing",
+    "images": [
+      "town/pedestrian_overpass/overpass-overview.png",
+      "town/pedestrian_overpass/overpass-stair-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 人行天桥",
+    "name": "桥梁与接入模块",
+    "blend": "town/pedestrian_overpass/town-pedestrian-overpass.blend",
+    "collection": "Overpass Showcase | Bridge and approach modules",
+    "images": [
+      "town/pedestrian_overpass/overpass-module-catalog.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 城市绿化带",
+    "name": "标准街道绿化",
+    "blend": "town/urban_greenery/urban-greenery.blend",
+    "collection": "TownGreen_showcase_standard_street_greenery",
+    "images": [
+      "town/urban_greenery/standard-street-greenery.png",
+      "town/urban_greenery/sidewalk-treepit-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 城市绿化带",
+    "name": "宽路隔离带",
+    "blend": "town/urban_greenery/urban-greenery.blend",
+    "collection": "TownGreen_showcase_wide_median_street",
+    "images": [
+      "town/urban_greenery/wide-median-street.png",
+      "town/urban_greenery/flower-median-detail.png",
+      "town/urban_greenery/median-terminal-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 城市绿化带",
+    "name": "树木与绿化组件",
+    "blend": "town/urban_greenery/urban-greenery.blend",
+    "collection": "TownGreen_showcase_greenery_catalog",
+    "images": [
+      "town/urban_greenery/greenery-catalog.png",
+      "town/urban_greenery/street-tree-catalog-detail.png",
+      "town/urban_greenery/planting-props-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 城市绿化带",
+    "name": "中央绿化带图录",
+    "blend": "town/urban_greenery/urban-greenery.blend",
+    "collection": "TownGreen_showcase_median_kit",
+    "images": [
+      "town/urban_greenery/median-kit-catalog.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 市民广场",
+    "name": "喷泉广场",
+    "blend": "town/civic_plaza/civic-plaza.blend",
+    "collection": "Plaza.Fountain civic plaza layout",
+    "images": [
+      "town/civic_plaza/fountain-plaza.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 市民广场",
+    "name": "活动广场",
+    "blend": "town/civic_plaza/civic-plaza.blend",
+    "collection": "Plaza.Open event civic plaza layout",
+    "images": [
+      "town/civic_plaza/event-plaza.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 市民广场",
+    "name": "喷泉细节",
+    "blend": "town/civic_plaza/civic-plaza.blend",
+    "collection": "Plaza.Circular fountain detail display",
+    "images": [
+      "town/civic_plaza/fountain-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 市民广场",
+    "name": "开放凉亭",
+    "blend": "town/civic_plaza/civic-plaza.blend",
+    "collection": "Plaza.Open gazebo detail display",
+    "images": [
+      "town/civic_plaza/gazebo-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 市民广场",
+    "name": "广场配套构件",
+    "blend": "town/civic_plaza/civic-plaza.blend",
+    "collection": "Plaza.Civic public prop catalog",
+    "images": [
+      "town/civic_plaza/plaza-props.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 社区院落",
+    "name": "双地块院落",
+    "blend": "town/community_courtyards/community_courtyards.blend",
+    "collection": "Courtyard | Connected twenty metre courtyard pair",
+    "images": [
+      "town/community_courtyards/courtyards-connected.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 社区院落",
+    "name": "儿童游乐场",
+    "blend": "town/community_courtyards/community_courtyards.blend",
+    "collection": "Courtyard | Ten metre children play courtyard",
+    "images": [
+      "town/community_courtyards/courtyards-play-overview.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 社区院落",
+    "name": "生活院落",
+    "blend": "town/community_courtyards/community_courtyards.blend",
+    "collection": "Courtyard | Ten metre community everyday courtyard",
+    "images": [
+      "town/community_courtyards/courtyards-daily-overview.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 社区院落",
+    "name": "游乐器材",
+    "blend": "town/community_courtyards/community_courtyards.blend",
+    "collection": "Courtyard | Play equipment catalog",
+    "images": [
+      "town/community_courtyards/courtyards-play-catalog.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 社区院落",
+    "name": "健身器材",
+    "blend": "town/community_courtyards/community_courtyards.blend",
+    "collection": "Courtyard | Outdoor fitness equipment catalog",
+    "images": [
+      "town/community_courtyards/courtyards-fitness-catalog.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 社区院落",
+    "name": "晾晒与休息组件",
+    "blend": "town/community_courtyards/community_courtyards.blend",
+    "collection": "Courtyard | Laundry and quiet rest catalog",
+    "images": [
+      "town/community_courtyards/courtyards-laundry-catalog.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 公交总站与接驳",
+    "name": "公交总站",
+    "blend": "town/transit_interchange/transit-interchange.blend",
+    "collection": "transit_depot_showcase",
+    "images": [
+      "town/transit_interchange/transit-terminal-overview.png",
+      "town/transit_interchange/transit-terminal-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 公交总站与接驳",
+    "name": "出租车与车棚接驳",
+    "blend": "town/transit_interchange/transit-interchange.blend",
+    "collection": "transit_transfer_showcase",
+    "images": [
+      "town/transit_interchange/transit-transfer-overview.png",
+      "town/transit_interchange/transit-transfer-detail.png"
+    ]
+  },
+  {
+    "group": "城镇 Town / 公交总站与接驳",
+    "name": "车站及接驳组件",
+    "blend": "town/transit_interchange/transit-interchange.blend",
+    "collection": "transit_catalog",
+    "images": [
+      "town/transit_interchange/transit-components.png"
+    ]
+  }
+]

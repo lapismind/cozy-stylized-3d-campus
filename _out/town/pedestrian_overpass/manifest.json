@@ -1,0 +1,111 @@
+{
+  "file": "town-pedestrian-overpass.blend",
+  "units": "m",
+  "up": "+Z",
+  "source": "src/pedestrian_overpass.py",
+  "assets": [
+    {
+      "collection": "Overpass | span_eleven_m",
+      "description": "11 m span, 2.20 m deck width, deck underside datum and .54 m top; integrated side rails",
+      "kind": "module"
+    },
+    {
+      "collection": "Overpass | high_bridge_pier",
+      "description": "Grounded bridge pier, 4.50 m to deck underside; caps and rounded plinths",
+      "kind": "module"
+    },
+    {
+      "collection": "Overpass | mid_landing_pier",
+      "description": "Grounded 2.27 m mid-landing support",
+      "kind": "module"
+    },
+    {
+      "collection": "Overpass | top_landing_deck",
+      "description": "Separate top connection platform, 2.0 x 2.20 m, deck surface .54",
+      "kind": "module"
+    },
+    {
+      "collection": "Overpass | switchback_mid_platform",
+      "description": "4.10 x 1.50 m turn platform with side railings; surface .24 m above local datum",
+      "kind": "module"
+    },
+    {
+      "collection": "Overpass | stair_flight_14",
+      "description": "2.00 m stair module, 14 nominal .18m risers, .28m treads, 3.92m run, 2.52m rise",
+      "kind": "module"
+    },
+    {
+      "collection": "Overpass | incline_module",
+      "description": "Solid 1.8 x 3.60 m incline with .36m rise and separate rails; no code claim",
+      "kind": "module"
+    },
+    {
+      "collection": "Overpass | flat_platform",
+      "description": "2 x 2m landing, surface .36m above local datum",
+      "kind": "module"
+    },
+    {
+      "collection": "Overpass | straight_railing_2m",
+      "description": "Repeatable 2m longitudinal handrail and guard unit",
+      "kind": "module"
+    },
+    {
+      "collection": "Overpass | landing_side_railing",
+      "description": "2.20m side guard for landing exterior edge",
+      "kind": "module"
+    },
+    {
+      "collection": "Overpass | neutral_bridge_pictogram",
+      "description": "Original non-regulatory bridge sign geometry",
+      "kind": "prop"
+    },
+    {
+      "collection": "Overpass | switchback_overpass",
+      "description": "Complete two-sided switchback stair overpass; top Z=5.22 with side-lot entries and clear lane under span",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Overpass Showcase | 10m road and switchback pedestrian crossing",
+      "description": "Actual grid demonstration: existing 10m road cell with two side approach lots, 30 x 10m total",
+      "kind": "showcase"
+    },
+    {
+      "collection": "Overpass Showcase | Bridge and approach modules",
+      "description": "Component layout: span, piers, stairs, incline, landings and rail module",
+      "kind": "showcase"
+    }
+  ],
+  "locally_embedded_reused": [
+    "road_straight_tier1",
+    "planter",
+    "street_lamp"
+  ],
+  "showcases": [
+    {
+      "collection": "Overpass Showcase | 10m road and switchback pedestrian crossing",
+      "images": [
+        "overpass-overview.png",
+        "overpass-stair-detail.png"
+      ],
+      "site_m": [
+        30,
+        10
+      ],
+      "road_cell_m": [
+        10,
+        10
+      ],
+      "road_ports": [
+        "N +Y",
+        "S -Y"
+      ],
+      "road_width_m": 6
+    },
+    {
+      "collection": "Overpass Showcase | Bridge and approach modules",
+      "images": [
+        "overpass-module-catalog.png"
+      ]
+    }
+  ]
+}

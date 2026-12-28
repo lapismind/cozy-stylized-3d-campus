@@ -1,0 +1,1193 @@
+{
+  "name": "Cozy Stylized 3D - Neighborhood Barbershop",
+  "units": "metres",
+  "up": "+Z",
+  "origin": "ground local props; wall-mounted items elevated by placement",
+  "source": "src/barbershop.py",
+  "assets": {
+    "barber_chair": {
+      "collection": "barber_barber_chair",
+      "description": "Hydraulic-style upholstered barber chair",
+      "category": "furniture",
+      "min_m": [
+        -0.381,
+        -0.66,
+        0.0025
+      ],
+      "max_m": [
+        0.4145,
+        0.35505,
+        1.302
+      ],
+      "size_m": [
+        0.7955,
+        1.01505,
+        1.2995
+      ],
+      "evaluated_parts": 36,
+      "evaluated_triangles": 15860,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - black",
+        "Barber - chrome",
+        "Barber - cream",
+        "Barber - leather",
+        "Barber - slate"
+      ]
+    },
+    "barber_chair_rose": {
+      "collection": "barber_barber_chair_rose",
+      "description": "Warm red barber chair colour variant",
+      "category": "variant",
+      "min_m": [
+        -0.381,
+        -0.66,
+        0.0025
+      ],
+      "max_m": [
+        0.4145,
+        0.35505,
+        1.302
+      ],
+      "size_m": [
+        0.7955,
+        1.01505,
+        1.2995
+      ],
+      "evaluated_parts": 36,
+      "evaluated_triangles": 15860,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - black",
+        "Barber - chrome",
+        "Barber - cream",
+        "Barber - slate",
+        "Barber - wine"
+      ]
+    },
+    "console": {
+      "collection": "barber_console",
+      "description": "Wood and sage hairdressing work counter",
+      "category": "furniture",
+      "min_m": [
+        -0.61,
+        -0.299,
+        0.002
+      ],
+      "max_m": [
+        0.61,
+        0.235,
+        0.945
+      ],
+      "size_m": [
+        1.22,
+        0.534,
+        0.943
+      ],
+      "evaluated_parts": 15,
+      "evaluated_triangles": 4500,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - chrome",
+        "Barber - lightwood",
+        "Barber - mint",
+        "Barber - pine",
+        "Barber - sage",
+        "Barber - walnut",
+        "Barber - wood"
+      ]
+    },
+    "mirror_rect": {
+      "collection": "barber_mirror_rect",
+      "description": "Rectangular framed softly reflective mirror",
+      "category": "wall",
+      "min_m": [
+        -0.44,
+        -0.0765,
+        0.0
+      ],
+      "max_m": [
+        0.44,
+        0.0375,
+        1.04
+      ],
+      "size_m": [
+        0.88,
+        0.114,
+        1.04
+      ],
+      "evaluated_parts": 5,
+      "evaluated_triangles": 1500,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - blueglass",
+        "Barber - glassdark",
+        "Barber - gold",
+        "Barber - white",
+        "Barber - wood"
+      ]
+    },
+    "mirror_round": {
+      "collection": "barber_mirror_round",
+      "description": "Round vintage vanity mirror",
+      "category": "wall",
+      "min_m": [
+        -0.39,
+        -0.075,
+        -0.0
+      ],
+      "max_m": [
+        0.39,
+        0.0375,
+        0.78
+      ],
+      "size_m": [
+        0.78,
+        0.1125,
+        0.78
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 2208,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - blueglass",
+        "Barber - glassdark",
+        "Barber - gold",
+        "Barber - wood"
+      ]
+    },
+    "pole": {
+      "collection": "barber_pole",
+      "description": "Static striped cylindrical barber shop pole",
+      "category": "wall",
+      "min_m": [
+        -0.108,
+        -0.258,
+        0.035
+      ],
+      "max_m": [
+        0.108,
+        0.0775,
+        0.875
+      ],
+      "size_m": [
+        0.216,
+        0.3355,
+        0.84
+      ],
+      "evaluated_parts": 10,
+      "evaluated_triangles": 7584,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - blue",
+        "Barber - chrome",
+        "Barber - cream",
+        "Barber - ivory",
+        "Barber - pine",
+        "Barber - red"
+      ]
+    },
+    "wash_basin": {
+      "collection": "barber_wash_basin",
+      "description": "Porcelain shampoo basin with faucet and drain",
+      "category": "fixture",
+      "min_m": [
+        -0.29,
+        -0.25125,
+        0.0
+      ],
+      "max_m": [
+        0.29,
+        0.38125,
+        1.12813
+      ],
+      "size_m": [
+        0.58,
+        0.6325,
+        1.12813
+      ],
+      "evaluated_parts": 13,
+      "evaluated_triangles": 7556,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - basin",
+        "Barber - black",
+        "Barber - chrome",
+        "Barber - pine",
+        "Barber - walnut"
+      ]
+    },
+    "wash_recliner": {
+      "collection": "barber_wash_recliner",
+      "description": "Reclining shampoo chair with calf rest",
+      "category": "furniture",
+      "min_m": [
+        -0.37,
+        -0.765,
+        0.0
+      ],
+      "max_m": [
+        0.37,
+        0.51464,
+        1.00127
+      ],
+      "size_m": [
+        0.74,
+        1.27964,
+        1.00127
+      ],
+      "evaluated_parts": 12,
+      "evaluated_triangles": 4608,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - chrome",
+        "Barber - leather",
+        "Barber - pine",
+        "Barber - walnut"
+      ]
+    },
+    "waiting_bench": {
+      "collection": "barber_waiting_bench",
+      "description": "Three-place upholstered waiting bench",
+      "category": "furniture",
+      "min_m": [
+        -0.8525,
+        -0.23,
+        0.0
+      ],
+      "max_m": [
+        0.8525,
+        0.285,
+        1.085
+      ],
+      "size_m": [
+        1.705,
+        0.515,
+        1.085
+      ],
+      "evaluated_parts": 17,
+      "evaluated_triangles": 5772,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - mint",
+        "Barber - sage",
+        "Barber - walnut",
+        "Barber - wood"
+      ]
+    },
+    "cashdesk": {
+      "collection": "barber_cashdesk",
+      "description": "Small wooden reception desk",
+      "category": "furniture",
+      "min_m": [
+        -0.49,
+        -0.318,
+        0.001
+      ],
+      "max_m": [
+        0.49,
+        0.305,
+        1.04
+      ],
+      "size_m": [
+        0.98,
+        0.623,
+        1.039
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 2100,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - gold",
+        "Barber - lightwood",
+        "Barber - pine",
+        "Barber - sage",
+        "Barber - walnut",
+        "Barber - wood"
+      ]
+    },
+    "register": {
+      "collection": "barber_register",
+      "description": "Generic point-of-sale cash register",
+      "category": "prop",
+      "min_m": [
+        -0.145,
+        -0.10688,
+        -0.0005
+      ],
+      "max_m": [
+        0.145,
+        0.1,
+        0.312
+      ],
+      "size_m": [
+        0.29,
+        0.20688,
+        0.3125
+      ],
+      "evaluated_parts": 26,
+      "evaluated_triangles": 8136,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - cream",
+        "Barber - gold",
+        "Barber - mint",
+        "Barber - pine",
+        "Barber - plastic",
+        "Barber - red",
+        "Barber - screen",
+        "Barber - slate"
+      ]
+    },
+    "towel_white": {
+      "collection": "barber_towel_white",
+      "description": "Folded cream towel",
+      "category": "prop",
+      "min_m": [
+        -0.19,
+        -0.127,
+        0.0
+      ],
+      "max_m": [
+        0.19,
+        0.1225,
+        0.085
+      ],
+      "size_m": [
+        0.38,
+        0.2495,
+        0.085
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 1200,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - linen",
+        "Barber - sage",
+        "Barber - towelcream"
+      ]
+    },
+    "towel_sage": {
+      "collection": "barber_towel_sage",
+      "description": "Folded sage towel colour variant",
+      "category": "variant",
+      "min_m": [
+        -0.19,
+        -0.127,
+        0.0
+      ],
+      "max_m": [
+        0.19,
+        0.1225,
+        0.085
+      ],
+      "size_m": [
+        0.38,
+        0.2495,
+        0.085
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 1200,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - cream",
+        "Barber - linen",
+        "Barber - tow/sage"
+      ]
+    },
+    "towel_stack": {
+      "collection": "barber_towel_stack",
+      "description": "Three nested folded towels",
+      "category": "composition",
+      "min_m": [
+        -0.19328,
+        -0.127,
+        0.0
+      ],
+      "max_m": [
+        0.19533,
+        0.12838,
+        0.2456
+      ],
+      "size_m": [
+        0.38861,
+        0.25538,
+        0.2456
+      ],
+      "evaluated_parts": 12,
+      "evaluated_triangles": 3600,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - cream",
+        "Barber - linen",
+        "Barber - sage",
+        "Barber - tow/sage",
+        "Barber - towelcream"
+      ]
+    },
+    "hairbrush": {
+      "collection": "barber_hairbrush",
+      "description": "Oval brush with individual rounded bristles",
+      "category": "prop",
+      "min_m": [
+        -0.0595,
+        -0.1715,
+        0.0
+      ],
+      "max_m": [
+        0.0595,
+        0.1245,
+        0.0885
+      ],
+      "size_m": [
+        0.119,
+        0.296,
+        0.0885
+      ],
+      "evaluated_parts": 65,
+      "evaluated_triangles": 40608,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - bristle",
+        "Barber - cream",
+        "Barber - slate",
+        "Barber - wood"
+      ]
+    },
+    "comb": {
+      "collection": "barber_comb",
+      "description": "Fine tooth comb",
+      "category": "prop",
+      "min_m": [
+        -0.1045,
+        -0.033,
+        0.001
+      ],
+      "max_m": [
+        0.143,
+        0.0355,
+        0.027
+      ],
+      "size_m": [
+        0.2475,
+        0.0685,
+        0.026
+      ],
+      "evaluated_parts": 33,
+      "evaluated_triangles": 9900,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - comb"
+      ]
+    },
+    "scissors": {
+      "collection": "barber_scissors",
+      "description": "Closed static grooming scissors with loops",
+      "category": "prop",
+      "min_m": [
+        -0.054,
+        -0.078,
+        0.005
+      ],
+      "max_m": [
+        0.054,
+        0.111,
+        0.022
+      ],
+      "size_m": [
+        0.108,
+        0.189,
+        0.017
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 3680,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - chrome",
+        "Barber - slate"
+      ]
+    },
+    "clippers": {
+      "collection": "barber_clippers",
+      "description": "Compact soft-edge hair trimmer",
+      "category": "prop",
+      "min_m": [
+        -0.0345,
+        -0.132,
+        0.0015
+      ],
+      "max_m": [
+        0.0345,
+        0.0915,
+        0.0805
+      ],
+      "size_m": [
+        0.069,
+        0.2235,
+        0.079
+      ],
+      "evaluated_parts": 18,
+      "evaluated_triangles": 5736,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - black",
+        "Barber - chrome",
+        "Barber - pine",
+        "Barber - red",
+        "Barber - slate"
+      ]
+    },
+    "blowdryer": {
+      "collection": "barber_blowdryer",
+      "description": "Resting handheld hair dryer, cord detail",
+      "category": "prop",
+      "min_m": [
+        -0.044,
+        -0.1075,
+        0.0012
+      ],
+      "max_m": [
+        0.18393,
+        0.14579,
+        0.102
+      ],
+      "size_m": [
+        0.22793,
+        0.25329,
+        0.1008
+      ],
+      "evaluated_parts": 14,
+      "evaluated_triangles": 5004,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - black",
+        "Barber - chrome",
+        "Barber - cream",
+        "Barber - pine",
+        "Barber - slate"
+      ]
+    },
+    "shampoo": {
+      "collection": "barber_shampoo",
+      "description": "Generic shampoo pump bottle",
+      "category": "prop",
+      "min_m": [
+        -0.0375,
+        -0.053,
+        0.0
+      ],
+      "max_m": [
+        0.0375,
+        0.03,
+        0.2655
+      ],
+      "size_m": [
+        0.075,
+        0.083,
+        0.2655
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 2472,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - chrome",
+        "Barber - cream",
+        "Barber - pine",
+        "Barber - plastic",
+        "Barber - sage"
+      ]
+    },
+    "spray": {
+      "collection": "barber_spray",
+      "description": "Mist spray bottle with trigger",
+      "category": "prop",
+      "min_m": [
+        -0.039,
+        -0.05651,
+        0.0
+      ],
+      "max_m": [
+        0.039,
+        0.039,
+        0.245
+      ],
+      "size_m": [
+        0.078,
+        0.09551,
+        0.245
+      ],
+      "evaluated_parts": 5,
+      "evaluated_triangles": 1892,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - blue",
+        "Barber - chrome",
+        "Barber - cream",
+        "Barber - ivory",
+        "Barber - pine"
+      ]
+    },
+    "pomade": {
+      "collection": "barber_pomade",
+      "description": "Styling cream jar and lid",
+      "category": "prop",
+      "min_m": [
+        -0.046,
+        -0.0465,
+        0.0
+      ],
+      "max_m": [
+        0.046,
+        0.046,
+        0.087
+      ],
+      "size_m": [
+        0.092,
+        0.0925,
+        0.087
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 2208,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - cream",
+        "Barber - ivory",
+        "Barber - pine",
+        "Barber - sage"
+      ]
+    },
+    "tissue": {
+      "collection": "barber_tissue",
+      "description": "Paper tissue carton",
+      "category": "prop",
+      "min_m": [
+        -0.1,
+        -0.061,
+        0.0
+      ],
+      "max_m": [
+        0.1,
+        0.057,
+        0.175
+      ],
+      "size_m": [
+        0.2,
+        0.118,
+        0.175
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 903,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - cream",
+        "Barber - paper",
+        "Barber - sage",
+        "Barber - slate"
+      ]
+    },
+    "cape": {
+      "collection": "barber_cape",
+      "description": "Lightweight suspended grooming cape",
+      "category": "prop",
+      "min_m": [
+        -0.36244,
+        -0.04276,
+        -0.0186
+      ],
+      "max_m": [
+        0.36244,
+        0.03943,
+        0.83017
+      ],
+      "size_m": [
+        0.72487,
+        0.0822,
+        0.84876
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 1944,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - chrome",
+        "Barber - gold",
+        "Barber - haircape",
+        "Barber - pine"
+      ]
+    },
+    "peg_rack": {
+      "collection": "barber_peg_rack",
+      "description": "Three-peg wall-mounted coat rail",
+      "category": "wall",
+      "min_m": [
+        -0.37,
+        -0.122,
+        0.0
+      ],
+      "max_m": [
+        0.37,
+        0.0225,
+        0.17
+      ],
+      "size_m": [
+        0.74,
+        0.1445,
+        0.17
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 4080,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - chrome",
+        "Barber - gold",
+        "Barber - wood"
+      ]
+    },
+    "trolley": {
+      "collection": "barber_trolley",
+      "description": "Three-level rolling organizer trolley",
+      "category": "furniture",
+      "min_m": [
+        -0.2135,
+        -0.166,
+        -0.0
+      ],
+      "max_m": [
+        0.2135,
+        0.166,
+        0.88
+      ],
+      "size_m": [
+        0.427,
+        0.332,
+        0.88
+      ],
+      "evaluated_parts": 28,
+      "evaluated_triangles": 12768,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - chrome",
+        "Barber - pine",
+        "Barber - sage",
+        "Barber - slate"
+      ]
+    },
+    "doormat": {
+      "collection": "barber_doormat",
+      "description": "Bound striped woven floor mat",
+      "category": "prop",
+      "min_m": [
+        -0.4,
+        -0.265,
+        0.0
+      ],
+      "max_m": [
+        0.4,
+        0.265,
+        0.043
+      ],
+      "size_m": [
+        0.8,
+        0.53,
+        0.043
+      ],
+      "evaluated_parts": 17,
+      "evaluated_triangles": 5100,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - linen",
+        "Barber - matsage",
+        "Barber - slate"
+      ]
+    },
+    "clock": {
+      "collection": "barber_clock",
+      "description": "Small geometric wall clock",
+      "category": "wall",
+      "min_m": [
+        -0.19,
+        -0.053,
+        -0.0
+      ],
+      "max_m": [
+        0.19,
+        0.023,
+        0.38
+      ],
+      "size_m": [
+        0.38,
+        0.076,
+        0.38
+      ],
+      "evaluated_parts": 17,
+      "evaluated_triangles": 10800,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - gold",
+        "Barber - ivory",
+        "Barber - slate",
+        "Barber - wood"
+      ]
+    },
+    "product_shelf": {
+      "collection": "barber_product_shelf",
+      "description": "Three-level wall hanging product shelf",
+      "category": "fixture",
+      "min_m": [
+        -0.335,
+        -0.215,
+        -0.01
+      ],
+      "max_m": [
+        0.335,
+        0.045,
+        1.0425
+      ],
+      "size_m": [
+        0.67,
+        0.26,
+        1.0525
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 2100,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - lightwood",
+        "Barber - pine",
+        "Barber - wood"
+      ]
+    },
+    "potplant": {
+      "collection": "barber_potplant",
+      "description": "Small terracotta leafy plant",
+      "category": "prop",
+      "min_m": [
+        -0.14295,
+        -0.15187,
+        0.0
+      ],
+      "max_m": [
+        0.12224,
+        0.11335,
+        0.31085
+      ],
+      "size_m": [
+        0.26519,
+        0.26521,
+        0.31085
+      ],
+      "evaluated_parts": 20,
+      "evaluated_triangles": 12404,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - green",
+        "Barber - green2",
+        "Barber - leaf",
+        "Barber - soil",
+        "Barber - terracotta"
+      ]
+    },
+    "wash_set": {
+      "collection": "barber_wash_set",
+      "description": "Composed wash basin and shampoo recliner",
+      "category": "composition",
+      "min_m": [
+        -0.37,
+        -1.005,
+        0.0
+      ],
+      "max_m": [
+        0.37,
+        0.90125,
+        1.12813
+      ],
+      "size_m": [
+        0.74,
+        1.90625,
+        1.12813
+      ],
+      "evaluated_parts": 25,
+      "evaluated_triangles": 12164,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - basin",
+        "Barber - black",
+        "Barber - chrome",
+        "Barber - leather",
+        "Barber - pine",
+        "Barber - walnut"
+      ]
+    },
+    "work_set": {
+      "collection": "barber_work_set",
+      "description": "Composed vanity mirror, counter and tools",
+      "category": "composition",
+      "min_m": [
+        -0.61,
+        -0.299,
+        0.002
+      ],
+      "max_m": [
+        0.61,
+        0.235,
+        1.97
+      ],
+      "size_m": [
+        1.22,
+        0.534,
+        1.968
+      ],
+      "evaluated_parts": 106,
+      "evaluated_triangles": 36892,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - black",
+        "Barber - blue",
+        "Barber - blueglass",
+        "Barber - chrome",
+        "Barber - comb",
+        "Barber - cream",
+        "Barber - glassdark",
+        "Barber - gold",
+        "Barber - ivory",
+        "Barber - lightwood",
+        "Barber - mint",
+        "Barber - pine",
+        "Barber - plastic",
+        "Barber - red",
+        "Barber - sage",
+        "Barber - slate",
+        "Barber - walnut",
+        "Barber - white",
+        "Barber - wood"
+      ]
+    },
+    "room_shell": {
+      "collection": "barber_room_shell",
+      "description": "Checker tile cutaway shell and trim",
+      "category": "module",
+      "min_m": [
+        -2.97,
+        -2.37,
+        -0.204
+      ],
+      "max_m": [
+        2.97,
+        2.37,
+        2.701
+      ],
+      "size_m": [
+        5.94,
+        4.74,
+        2.905
+      ],
+      "evaluated_parts": 150,
+      "evaluated_triangles": 45000,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - blueglass",
+        "Barber - cream",
+        "Barber - grout",
+        "Barber - lightwood",
+        "Barber - mint",
+        "Barber - pine",
+        "Barber - tilegray",
+        "Barber - tilewhite",
+        "Barber - wall",
+        "Barber - wood"
+      ]
+    },
+    "barbershop": {
+      "collection": "barber_barbershop",
+      "description": "Warm neighborhood barber shop cutaway",
+      "category": "scene",
+      "min_m": [
+        -2.97,
+        -2.37,
+        -0.204
+      ],
+      "max_m": [
+        2.97,
+        2.37,
+        2.701
+      ],
+      "size_m": [
+        5.94,
+        4.74,
+        2.905
+      ],
+      "evaluated_parts": 734,
+      "evaluated_triangles": 287283,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - basin",
+        "Barber - black",
+        "Barber - blue",
+        "Barber - blueglass",
+        "Barber - chrome",
+        "Barber - comb",
+        "Barber - cream",
+        "Barber - glassdark",
+        "Barber - gold",
+        "Barber - green",
+        "Barber - green2",
+        "Barber - grout",
+        "Barber - haircape",
+        "Barber - ivory",
+        "Barber - leaf",
+        "Barber - leather",
+        "Barber - lightwood",
+        "Barber - linen",
+        "Barber - matsage",
+        "Barber - mint",
+        "Barber - paper",
+        "Barber - pine",
+        "Barber - plastic",
+        "Barber - red",
+        "Barber - sage",
+        "Barber - screen",
+        "Barber - slate",
+        "Barber - soil",
+        "Barber - terracotta",
+        "Barber - tilegray",
+        "Barber - tilewhite",
+        "Barber - tow/sage",
+        "Barber - towelcream",
+        "Barber - wall",
+        "Barber - walnut",
+        "Barber - white",
+        "Barber - wine",
+        "Barber - wood"
+      ]
+    },
+    "catalog_props": {
+      "collection": "barber_catalog_props",
+      "description": "Scaled tabletop beauty objects presentation",
+      "category": "showcase",
+      "min_m": [
+        -1.85,
+        -1.37,
+        -0.112
+      ],
+      "max_m": [
+        1.85,
+        1.37,
+        1.06261
+      ],
+      "size_m": [
+        3.7,
+        2.74,
+        1.17461
+      ],
+      "evaluated_parts": 198,
+      "evaluated_triangles": 86383,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - black",
+        "Barber - blue",
+        "Barber - bristle",
+        "Barber - chrome",
+        "Barber - comb",
+        "Barber - cream",
+        "Barber - gold",
+        "Barber - haircape",
+        "Barber - ivory",
+        "Barber - linen",
+        "Barber - mint",
+        "Barber - paper",
+        "Barber - pine",
+        "Barber - plastic",
+        "Barber - red",
+        "Barber - sage",
+        "Barber - screen",
+        "Barber - slate",
+        "Barber - tow/sage",
+        "Barber - towelcream",
+        "Barber - wood"
+      ]
+    },
+    "catalog_furniture": {
+      "collection": "barber_catalog_furniture",
+      "description": "Shop furniture and fixture presentation",
+      "category": "showcase",
+      "min_m": [
+        -2.35,
+        -2.11,
+        -0.131
+      ],
+      "max_m": [
+        2.35,
+        2.11,
+        1.4184
+      ],
+      "size_m": [
+        4.7,
+        4.22,
+        1.5494
+      ],
+      "evaluated_parts": 266,
+      "evaluated_triangles": 109300,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Barber - basin",
+        "Barber - black",
+        "Barber - blue",
+        "Barber - blueglass",
+        "Barber - chrome",
+        "Barber - comb",
+        "Barber - cream",
+        "Barber - glassdark",
+        "Barber - gold",
+        "Barber - ivory",
+        "Barber - leather",
+        "Barber - lightwood",
+        "Barber - mint",
+        "Barber - paper",
+        "Barber - pine",
+        "Barber - plastic",
+        "Barber - red",
+        "Barber - sage",
+        "Barber - slate",
+        "Barber - walnut",
+        "Barber - white",
+        "Barber - wine",
+        "Barber - wood"
+      ]
+    }
+  }
+}

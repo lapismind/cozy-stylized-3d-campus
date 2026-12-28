@@ -1,0 +1,1492 @@
+{
+  "pack": "Town leisure arcade & internet cafe",
+  "source": "src/leisure.py",
+  "blend": "town-leisure.blend",
+  "assets": [
+    {
+      "id": "leisure_arcade_upright_stardrift",
+      "description": "Standalone retro upright with original abstract star pattern",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.376,
+          -0.4825,
+          0.0
+        ],
+        [
+          0.376,
+          0.31,
+          1.73
+        ]
+      ],
+      "evaluated_triangles": 17916,
+      "geometry_instances": 70,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_blue",
+        "Leisure | charcoal",
+        "Leisure | dark",
+        "Leisure | gold",
+        "Leisure | ivory",
+        "Leisure | mint",
+        "Leisure | rubber",
+        "Leisure | screen_cream",
+        "Leisure | screen_dark",
+        "Leisure | screen_gold",
+        "Leisure | screen_lilac",
+        "Leisure | screen_mint",
+        "Leisure | screen_navy",
+        "Leisure | screen_rose",
+        "Leisure | screen_sky",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "leisure_arcade_upright_mosaic",
+      "description": "Standalone upright with original colored block screen",
+      "kind": "graphic_variant",
+      "bounds_m": [
+        [
+          -0.376,
+          -0.4825,
+          0.0
+        ],
+        [
+          0.376,
+          0.31,
+          1.73
+        ]
+      ],
+      "evaluated_triangles": 16036,
+      "geometry_instances": 60,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_peach",
+        "Leisure | charcoal",
+        "Leisure | dark",
+        "Leisure | gold",
+        "Leisure | ivory",
+        "Leisure | peach",
+        "Leisure | rubber",
+        "Leisure | screen_cream",
+        "Leisure | screen_dark",
+        "Leisure | screen_gold",
+        "Leisure | screen_lilac",
+        "Leisure | screen_mint",
+        "Leisure | screen_navy",
+        "Leisure | screen_rose",
+        "Leisure | screen_sky",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "leisure_arcade_upright_rhythm",
+      "description": "Original abstract lane rhythm display",
+      "kind": "graphic_variant",
+      "bounds_m": [
+        [
+          -0.376,
+          -0.4825,
+          0.0
+        ],
+        [
+          0.376,
+          0.31,
+          1.73
+        ]
+      ],
+      "evaluated_triangles": 16976,
+      "geometry_instances": 65,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | blue",
+        "Leisure | cabinet_teal",
+        "Leisure | charcoal",
+        "Leisure | dark",
+        "Leisure | gold",
+        "Leisure | ivory",
+        "Leisure | rubber",
+        "Leisure | screen_cream",
+        "Leisure | screen_dark",
+        "Leisure | screen_gold",
+        "Leisure | screen_lilac",
+        "Leisure | screen_mint",
+        "Leisure | screen_navy",
+        "Leisure | screen_rose",
+        "Leisure | screen_sky",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "leisure_arcade_stool",
+      "description": "Rounded arcade stool and footrest",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.226,
+          -0.226,
+          0.0005
+        ],
+        [
+          0.226,
+          0.226,
+          0.617
+        ]
+      ],
+      "evaluated_triangles": 4328,
+      "geometry_instances": 8,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | charcoal",
+        "Leisure | fabric_blue",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "leisure_arcade_racing_cabinet",
+      "description": "One-seat racing arcade cabinet, steering/pedals purely inert shapes",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.445,
+          -0.83,
+          0.0
+        ],
+        [
+          0.445,
+          0.83,
+          1.675
+        ]
+      ],
+      "evaluated_triangles": 8082,
+      "geometry_instances": 31,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_blue",
+        "Leisure | cabinet_peach",
+        "Leisure | cabinet_teal",
+        "Leisure | charcoal",
+        "Leisure | dark",
+        "Leisure | fabric_blue",
+        "Leisure | fabric_sage",
+        "Leisure | ivory",
+        "Leisure | rubber",
+        "Leisure | screen_cream",
+        "Leisure | screen_mint",
+        "Leisure | screen_navy",
+        "Leisure | screen_rose",
+        "Leisure | screen_sky",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "leisure_arcade_soft_prize_cream",
+      "description": "Original small soft toy display prize, cream",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.09279,
+          -0.077,
+          0.0
+        ],
+        [
+          0.09279,
+          0.05,
+          0.2285
+        ]
+      ],
+      "evaluated_triangles": 7488,
+      "geometry_instances": 12,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | dark",
+        "Leisure | ivory",
+        "Leisure | plushcream"
+      ]
+    },
+    {
+      "id": "leisure_arcade_soft_prize_blue",
+      "description": "Blue color variant",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.09279,
+          -0.077,
+          0.0
+        ],
+        [
+          0.09279,
+          0.05,
+          0.2285
+        ]
+      ],
+      "evaluated_triangles": 7488,
+      "geometry_instances": 12,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | dark",
+        "Leisure | ivory",
+        "Leisure | plushblue"
+      ]
+    },
+    {
+      "id": "leisure_plush_claw_display",
+      "description": "Claw-style display machine, static geometry only, no prize/currency functionality",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.445,
+          -0.4275,
+          0.0
+        ],
+        [
+          0.445,
+          0.37,
+          1.6765
+        ]
+      ],
+      "evaluated_triangles": 98476,
+      "geometry_instances": 178,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_blue",
+        "Leisure | cabinet_peach",
+        "Leisure | cabinet_teal",
+        "Leisure | cream",
+        "Leisure | cream2",
+        "Leisure | dark",
+        "Leisure | glass",
+        "Leisure | ivory",
+        "Leisure | mint",
+        "Leisure | plushblue",
+        "Leisure | plushcream",
+        "Leisure | rubber",
+        "Leisure | screen_gold",
+        "Leisure | screen_mint",
+        "Leisure | screen_rose",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "leisure_paper_ticket_visual",
+      "description": "Inert original paper ticket prop",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.054,
+          -0.0275,
+          0.001
+        ],
+        [
+          0.054,
+          0.0275,
+          0.016
+        ]
+      ],
+      "evaluated_triangles": 2464,
+      "geometry_instances": 8,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | ivory",
+        "Leisure | peach"
+      ]
+    },
+    {
+      "id": "leisure_decorative_tokens",
+      "description": "Decorative arcade token props, nonfunctional",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.052,
+          -0.034,
+          0.0
+        ],
+        [
+          0.058,
+          0.036,
+          0.009
+        ]
+      ],
+      "evaluated_triangles": 4064,
+      "geometry_instances": 8,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cream",
+        "Leisure | gold"
+      ]
+    },
+    {
+      "id": "leisure_pc_monitor_basic",
+      "description": "Basic compact desktop monitor",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.2175,
+          -0.0855,
+          0.0
+        ],
+        [
+          0.2175,
+          0.0855,
+          0.465
+        ]
+      ],
+      "evaluated_triangles": 3516,
+      "geometry_instances": 17,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | charcoal",
+        "Leisure | screen_cream",
+        "Leisure | screen_dark",
+        "Leisure | screen_gold",
+        "Leisure | screen_mint",
+        "Leisure | screen_navy",
+        "Leisure | screen_rose",
+        "Leisure | screen_sky"
+      ]
+    },
+    {
+      "id": "leisure_pc_monitor_wide",
+      "description": "Wider desktop monitor, discreet abstract wallpaper",
+      "kind": "upgrade_variant",
+      "bounds_m": [
+        [
+          -0.27,
+          -0.0855,
+          0.0
+        ],
+        [
+          0.27,
+          0.0855,
+          0.507
+        ]
+      ],
+      "evaluated_triangles": 3516,
+      "geometry_instances": 17,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | charcoal",
+        "Leisure | screen_cream",
+        "Leisure | screen_dark",
+        "Leisure | screen_gold",
+        "Leisure | screen_mint",
+        "Leisure | screen_navy",
+        "Leisure | screen_rose",
+        "Leisure | screen_sky"
+      ]
+    },
+    {
+      "id": "leisure_pc_monitor_premium",
+      "description": "Premium ultrawide monitor with broader screen",
+      "kind": "upgrade_variant",
+      "bounds_m": [
+        [
+          -0.32,
+          -0.0855,
+          0.0
+        ],
+        [
+          0.32,
+          0.0855,
+          0.505
+        ]
+      ],
+      "evaluated_triangles": 3516,
+      "geometry_instances": 17,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_blue",
+        "Leisure | screen_cream",
+        "Leisure | screen_dark",
+        "Leisure | screen_gold",
+        "Leisure | screen_mint",
+        "Leisure | screen_navy",
+        "Leisure | screen_rose",
+        "Leisure | screen_sky"
+      ]
+    },
+    {
+      "id": "leisure_desktop_pc_tower",
+      "description": "Generic tower case with vent and abstract status details",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0965,
+          -0.228,
+          0.0
+        ],
+        [
+          0.0965,
+          0.2035,
+          0.458
+        ]
+      ],
+      "evaluated_triangles": 2952,
+      "geometry_instances": 14,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | charcoal",
+        "Leisure | dark",
+        "Leisure | screen_mint",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "leisure_desktop_pc_tower_premium",
+      "description": "Premium static case with decorative side fans",
+      "kind": "upgrade_variant",
+      "bounds_m": [
+        [
+          -0.0965,
+          -0.228,
+          0.0
+        ],
+        [
+          0.121,
+          0.2035,
+          0.458
+        ]
+      ],
+      "evaluated_triangles": 7952,
+      "geometry_instances": 32,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_blue",
+        "Leisure | charcoal",
+        "Leisure | dark",
+        "Leisure | glass",
+        "Leisure | screen_mint",
+        "Leisure | screen_sky",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "leisure_keyboard",
+      "description": "Full-size keyboard with native individual unlabeled keys",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.21,
+          -0.074,
+          0.0
+        ],
+        [
+          0.21,
+          0.074,
+          0.03
+        ]
+      ],
+      "evaluated_triangles": 12032,
+      "geometry_instances": 64,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | charcoal",
+        "Leisure | ivory",
+        "Leisure | panel"
+      ]
+    },
+    {
+      "id": "leisure_keyboard_compact",
+      "description": "Compact rounded keyboard upgrade form",
+      "kind": "upgrade_variant",
+      "bounds_m": [
+        [
+          -0.1675,
+          -0.064,
+          0.0
+        ],
+        [
+          0.1675,
+          0.064,
+          0.031
+        ]
+      ],
+      "evaluated_triangles": 9588,
+      "geometry_instances": 51,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_blue",
+        "Leisure | ivory",
+        "Leisure | screen_sky"
+      ]
+    },
+    {
+      "id": "leisure_computer_mouse",
+      "description": "Rounded computer mouse with scroll wheel",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.036,
+          -0.062,
+          0.0
+        ],
+        [
+          0.036,
+          0.062,
+          0.058
+        ]
+      ],
+      "evaluated_triangles": 1252,
+      "geometry_instances": 4,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | charcoal",
+        "Leisure | dark",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "leisure_mouse_pad",
+      "description": "Soft muted desk pad",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.119,
+          -0.0975,
+          0.0
+        ],
+        [
+          0.119,
+          0.0975,
+          0.0072
+        ]
+      ],
+      "evaluated_triangles": 376,
+      "geometry_instances": 2,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | fabric_sage",
+        "Leisure | mint"
+      ]
+    },
+    {
+      "id": "leisure_pc_headset",
+      "description": "Rounded over-ear computer headset with decorative mic",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.09895,
+          -0.0975,
+          0.027
+        ],
+        [
+          0.09441,
+          0.05,
+          0.20341
+        ]
+      ],
+      "evaluated_triangles": 6184,
+      "geometry_instances": 13,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_blue",
+        "Leisure | charcoal",
+        "Leisure | dark",
+        "Leisure | fabric_blue",
+        "Leisure | fabric_sage",
+        "Leisure | rubber"
+      ]
+    },
+    {
+      "id": "leisure_headset_stand",
+      "description": "Headphone display stand",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.072,
+          -0.072,
+          0.0
+        ],
+        [
+          0.072,
+          0.072,
+          0.25
+        ]
+      ],
+      "evaluated_triangles": 1524,
+      "geometry_instances": 3,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_teal",
+        "Leisure | oak",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "leisure_headset_and_stand",
+      "description": "Headset on standalone desk stand",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.09895,
+          -0.0925,
+          0.0
+        ],
+        [
+          0.09441,
+          0.072,
+          0.26641
+        ]
+      ],
+      "evaluated_triangles": 7708,
+      "geometry_instances": 16,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_blue",
+        "Leisure | cabinet_teal",
+        "Leisure | charcoal",
+        "Leisure | dark",
+        "Leisure | fabric_blue",
+        "Leisure | fabric_sage",
+        "Leisure | oak",
+        "Leisure | rubber",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "leisure_internet_desk_lv0",
+      "description": "LEVEL 0 standard compact internet-cafe desk",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.58,
+          -0.36,
+          0.0
+        ],
+        [
+          0.58,
+          0.36,
+          0.7905
+        ]
+      ],
+      "evaluated_triangles": 1504,
+      "geometry_instances": 8,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_teal",
+        "Leisure | mint",
+        "Leisure | oak",
+        "Leisure | panel"
+      ]
+    },
+    {
+      "id": "leisure_internet_desk_lv1",
+      "description": "LEVEL 1 partition and storage drawer workstation",
+      "kind": "upgrade_variant",
+      "bounds_m": [
+        [
+          -0.58,
+          -0.36,
+          0.0
+        ],
+        [
+          0.58,
+          0.36,
+          1.19
+        ]
+      ],
+      "evaluated_triangles": 3140,
+      "geometry_instances": 15,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_teal",
+        "Leisure | fabric_sage",
+        "Leisure | mint",
+        "Leisure | oak",
+        "Leisure | panel",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "leisure_internet_desk_lv2",
+      "description": "LEVEL 2 display riser, padded edge and drink alcove",
+      "kind": "upgrade_variant",
+      "bounds_m": [
+        [
+          -0.58,
+          -0.36,
+          0.0
+        ],
+        [
+          0.58,
+          0.36,
+          1.19
+        ]
+      ],
+      "evaluated_triangles": 4268,
+      "geometry_instances": 21,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_blue",
+        "Leisure | cabinet_teal",
+        "Leisure | charcoal",
+        "Leisure | fabric_blue",
+        "Leisure | fabric_sage",
+        "Leisure | ivory",
+        "Leisure | mint",
+        "Leisure | neutralwood",
+        "Leisure | oak",
+        "Leisure | panel",
+        "Leisure | screen_mint",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "leisure_pc_chair_basic",
+      "description": "Compact fabric rolling desk chair",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.236,
+          -0.25941,
+          0.0
+        ],
+        [
+          0.2715,
+          0.27113,
+          1.06146
+        ]
+      ],
+      "evaluated_triangles": 6732,
+      "geometry_instances": 14,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | charcoal",
+        "Leisure | fabric_sage",
+        "Leisure | rubber",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "leisure_pc_chair_armrests",
+      "description": "Enhanced padded desk chair with armrests",
+      "kind": "upgrade_variant",
+      "bounds_m": [
+        [
+          -0.299,
+          -0.25941,
+          0.0
+        ],
+        [
+          0.299,
+          0.27113,
+          1.06146
+        ]
+      ],
+      "evaluated_triangles": 8124,
+      "geometry_instances": 18,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | charcoal",
+        "Leisure | fabric_sage",
+        "Leisure | rubber",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "leisure_pc_chair_deluxe",
+      "description": "Tall padded chair with headrest and lumbar cushion",
+      "kind": "upgrade_variant",
+      "bounds_m": [
+        [
+          -0.299,
+          -0.25941,
+          0.0
+        ],
+        [
+          0.299,
+          0.3025,
+          1.209
+        ]
+      ],
+      "evaluated_triangles": 8500,
+      "geometry_instances": 20,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | charcoal",
+        "Leisure | fabric_blue",
+        "Leisure | fabric_sage",
+        "Leisure | rubber",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "leisure_generic_drink_can",
+      "description": "Brand-free soft drink can",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.034,
+          -0.037,
+          0.002
+        ],
+        [
+          0.034,
+          0.034,
+          0.13025
+        ]
+      ],
+      "evaluated_triangles": 2748,
+      "geometry_instances": 7,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_peach",
+        "Leisure | cabinet_teal",
+        "Leisure | cream",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "leisure_sealed_meal_cup",
+      "description": "Generic closed instant-meal cup, original label",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.065,
+          -0.065,
+          0.002
+        ],
+        [
+          0.065,
+          0.065,
+          0.1076
+        ]
+      ],
+      "evaluated_triangles": 2936,
+      "geometry_instances": 8,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_peach",
+        "Leisure | cabinet_teal",
+        "Leisure | cream",
+        "Leisure | ivory"
+      ]
+    },
+    {
+      "id": "leisure_internet_workstation_lv0",
+      "description": "LEVEL 0 complete basic workstation assembly",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.58,
+          -0.97371,
+          0.0
+        ],
+        [
+          0.58,
+          0.36,
+          1.22345
+        ]
+      ],
+      "evaluated_triangles": 28364,
+      "geometry_instances": 123,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_teal",
+        "Leisure | charcoal",
+        "Leisure | dark",
+        "Leisure | fabric_sage",
+        "Leisure | ivory",
+        "Leisure | mint",
+        "Leisure | oak",
+        "Leisure | panel",
+        "Leisure | rubber",
+        "Leisure | screen_cream",
+        "Leisure | screen_dark",
+        "Leisure | screen_gold",
+        "Leisure | screen_mint",
+        "Leisure | screen_navy",
+        "Leisure | screen_rose",
+        "Leisure | screen_sky",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "leisure_internet_workstation_lv1",
+      "description": "LEVEL 1 complete partitioned wider-screen workstation assembly",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.58,
+          -0.97371,
+          0.0
+        ],
+        [
+          0.58,
+          0.36,
+          1.26251
+        ]
+      ],
+      "evaluated_triangles": 41848,
+      "geometry_instances": 157,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_blue",
+        "Leisure | cabinet_peach",
+        "Leisure | cabinet_teal",
+        "Leisure | charcoal",
+        "Leisure | cream",
+        "Leisure | dark",
+        "Leisure | fabric_blue",
+        "Leisure | fabric_sage",
+        "Leisure | ivory",
+        "Leisure | mint",
+        "Leisure | oak",
+        "Leisure | panel",
+        "Leisure | rubber",
+        "Leisure | screen_cream",
+        "Leisure | screen_dark",
+        "Leisure | screen_gold",
+        "Leisure | screen_mint",
+        "Leisure | screen_navy",
+        "Leisure | screen_rose",
+        "Leisure | screen_sky",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "leisure_internet_workstation_lv2",
+      "description": "LEVEL 2 complete premium monitor/desk/chair workstation assembly",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.58,
+          -1.00445,
+          0.0
+        ],
+        [
+          0.58,
+          0.36,
+          1.45365
+        ]
+      ],
+      "evaluated_triangles": 45908,
+      "geometry_instances": 170,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_blue",
+        "Leisure | cabinet_peach",
+        "Leisure | cabinet_teal",
+        "Leisure | charcoal",
+        "Leisure | cream",
+        "Leisure | dark",
+        "Leisure | fabric_blue",
+        "Leisure | fabric_sage",
+        "Leisure | glass",
+        "Leisure | ivory",
+        "Leisure | mint",
+        "Leisure | neutralwood",
+        "Leisure | oak",
+        "Leisure | panel",
+        "Leisure | rubber",
+        "Leisure | screen_cream",
+        "Leisure | screen_dark",
+        "Leisure | screen_gold",
+        "Leisure | screen_mint",
+        "Leisure | screen_navy",
+        "Leisure | screen_rose",
+        "Leisure | screen_sky",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "leisure_leisure_counter",
+      "description": "Generic reception counter / ticket counter",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.65,
+          -0.36,
+          0.0
+        ],
+        [
+          0.65,
+          0.355,
+          0.9275
+        ]
+      ],
+      "evaluated_triangles": 2464,
+      "geometry_instances": 8,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_teal",
+        "Leisure | ivory",
+        "Leisure | mint",
+        "Leisure | oak",
+        "Leisure | screen_gold",
+        "Leisure | screen_mint",
+        "Leisure | screen_rose"
+      ]
+    },
+    {
+      "id": "leisure_two_seat_lounge",
+      "description": "Two-seat lounge bench",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.685,
+          -0.295,
+          0.0
+        ],
+        [
+          0.685,
+          0.3,
+          0.841
+        ]
+      ],
+      "evaluated_triangles": 1880,
+      "geometry_instances": 10,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | charcoal",
+        "Leisure | fabric_blue",
+        "Leisure | fabric_sage",
+        "Leisure | oak"
+      ]
+    },
+    {
+      "id": "leisure_low_coffee_table",
+      "description": "Rounded coffee table",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.365,
+          -0.22,
+          0.0
+        ],
+        [
+          0.365,
+          0.22,
+          0.4655
+        ]
+      ],
+      "evaluated_triangles": 940,
+      "geometry_instances": 5,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_teal",
+        "Leisure | oak"
+      ]
+    },
+    {
+      "id": "leisure_convenience_drink_rack",
+      "description": "Open small leisure venue refreshment rack",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.45,
+          -0.205,
+          0.0
+        ],
+        [
+          0.45,
+          0.205,
+          1.61
+        ]
+      ],
+      "evaluated_triangles": 1880,
+      "geometry_instances": 10,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_teal",
+        "Leisure | mint",
+        "Leisure | oak"
+      ]
+    },
+    {
+      "id": "leisure_stocked_drink_rack",
+      "description": "Filled refreshment rack with original labeled cups and cans",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.45,
+          -0.205,
+          0.0
+        ],
+        [
+          0.45,
+          0.205,
+          1.61
+        ]
+      ],
+      "evaluated_triangles": 70088,
+      "geometry_instances": 190,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_peach",
+        "Leisure | cabinet_teal",
+        "Leisure | cream",
+        "Leisure | ivory",
+        "Leisure | mint",
+        "Leisure | oak",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "leisure_arcade_prize_display",
+      "description": "Open display shelf for small soft toys",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.52,
+          -0.19,
+          0.0
+        ],
+        [
+          0.52,
+          0.1925,
+          1.1175
+        ]
+      ],
+      "evaluated_triangles": 1504,
+      "geometry_instances": 8,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_peach",
+        "Leisure | oak",
+        "Leisure | peach"
+      ]
+    },
+    {
+      "id": "leisure_stocked_arcade_prize_display",
+      "description": "Display of independent original soft prizes",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.52,
+          -0.19,
+          0.0
+        ],
+        [
+          0.52,
+          0.1925,
+          1.1175
+        ]
+      ],
+      "evaluated_triangles": 113824,
+      "geometry_instances": 188,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_peach",
+        "Leisure | dark",
+        "Leisure | ivory",
+        "Leisure | oak",
+        "Leisure | peach",
+        "Leisure | plushblue",
+        "Leisure | plushcream"
+      ]
+    },
+    {
+      "id": "leisure_abstract_arcade_sign",
+      "description": "Original abstract wall-mounted leisure sign",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.68,
+          -0.053,
+          0.0
+        ],
+        [
+          0.68,
+          0.0265,
+          0.44
+        ]
+      ],
+      "evaluated_triangles": 2596,
+      "geometry_instances": 7,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_teal",
+        "Leisure | cream",
+        "Leisure | ivory",
+        "Leisure | screen_gold",
+        "Leisure | screen_mint",
+        "Leisure | screen_rose",
+        "Leisure | screen_sky"
+      ]
+    },
+    {
+      "id": "leisure_arcade_room_shell",
+      "description": "Warm green arcade room cutaway",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -3.2125,
+          -2.3375,
+          -0.2
+        ],
+        [
+          3.2125,
+          2.3375,
+          2.8025
+        ]
+      ],
+      "evaluated_triangles": 38352,
+      "geometry_instances": 204,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_teal",
+        "Leisure | floorblue",
+        "Leisure | floorwhite",
+        "Leisure | grout",
+        "Leisure | ivory",
+        "Leisure | mint",
+        "Leisure | oak",
+        "Leisure | pine",
+        "Leisure | wall"
+      ]
+    },
+    {
+      "id": "leisure_internet_cafe_room_shell",
+      "description": "Blue-sage café wall variant, same open shell",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -3.2125,
+          -2.3375,
+          -0.2
+        ],
+        [
+          3.2125,
+          2.3375,
+          2.8025
+        ]
+      ],
+      "evaluated_triangles": 38352,
+      "geometry_instances": 204,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_teal",
+        "Leisure | floorblue",
+        "Leisure | floorwhite",
+        "Leisure | grout",
+        "Leisure | ivory",
+        "Leisure | oak",
+        "Leisure | panel",
+        "Leisure | pine",
+        "Leisure | wall"
+      ]
+    }
+  ],
+  "showcases": [
+    {
+      "id": "Showcase | neighborhood leisure arcade",
+      "bounds_m": [
+        [
+          -3.2125,
+          -2.3375,
+          -0.2
+        ],
+        [
+          3.2125,
+          2.3375,
+          2.8025
+        ]
+      ],
+      "evaluated_triangles": 354834,
+      "geometry_instances": 909,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | blue",
+        "Leisure | cabinet_blue",
+        "Leisure | cabinet_peach",
+        "Leisure | cabinet_teal",
+        "Leisure | charcoal",
+        "Leisure | cream",
+        "Leisure | cream2",
+        "Leisure | dark",
+        "Leisure | fabric_blue",
+        "Leisure | fabric_sage",
+        "Leisure | floorblue",
+        "Leisure | floorwhite",
+        "Leisure | glass",
+        "Leisure | gold",
+        "Leisure | grout",
+        "Leisure | ivory",
+        "Leisure | mint",
+        "Leisure | oak",
+        "Leisure | peach",
+        "Leisure | pine",
+        "Leisure | plushblue",
+        "Leisure | plushcream",
+        "Leisure | rubber",
+        "Leisure | screen_cream",
+        "Leisure | screen_dark",
+        "Leisure | screen_gold",
+        "Leisure | screen_lilac",
+        "Leisure | screen_mint",
+        "Leisure | screen_navy",
+        "Leisure | screen_rose",
+        "Leisure | screen_sky",
+        "Leisure | steel",
+        "Leisure | wall"
+      ]
+    },
+    {
+      "id": "Showcase | warm neighborhood internet cafe",
+      "bounds_m": [
+        [
+          -3.2125,
+          -2.3375,
+          -0.2
+        ],
+        [
+          3.2125,
+          2.3375,
+          2.8025
+        ]
+      ],
+      "evaluated_triangles": 322908,
+      "geometry_instances": 1244,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_blue",
+        "Leisure | cabinet_peach",
+        "Leisure | cabinet_teal",
+        "Leisure | charcoal",
+        "Leisure | cream",
+        "Leisure | dark",
+        "Leisure | fabric_blue",
+        "Leisure | fabric_sage",
+        "Leisure | floorblue",
+        "Leisure | floorwhite",
+        "Leisure | glass",
+        "Leisure | grout",
+        "Leisure | ivory",
+        "Leisure | mint",
+        "Leisure | neutralwood",
+        "Leisure | oak",
+        "Leisure | panel",
+        "Leisure | pine",
+        "Leisure | rubber",
+        "Leisure | screen_cream",
+        "Leisure | screen_dark",
+        "Leisure | screen_gold",
+        "Leisure | screen_mint",
+        "Leisure | screen_navy",
+        "Leisure | screen_rose",
+        "Leisure | screen_sky",
+        "Leisure | steel",
+        "Leisure | wall"
+      ]
+    },
+    {
+      "id": "Showcase | leisure equipment catalogue",
+      "bounds_m": [
+        [
+          -1.51,
+          -0.91,
+          -0.1
+        ],
+        [
+          1.51,
+          0.91,
+          1.1937
+        ]
+      ],
+      "evaluated_triangles": 207744,
+      "geometry_instances": 608,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | blue",
+        "Leisure | cabinet_blue",
+        "Leisure | cabinet_peach",
+        "Leisure | cabinet_teal",
+        "Leisure | charcoal",
+        "Leisure | cream",
+        "Leisure | cream2",
+        "Leisure | dark",
+        "Leisure | fabric_blue",
+        "Leisure | fabric_sage",
+        "Leisure | glass",
+        "Leisure | gold",
+        "Leisure | ivory",
+        "Leisure | mint",
+        "Leisure | oak",
+        "Leisure | panel",
+        "Leisure | peach",
+        "Leisure | plushblue",
+        "Leisure | plushcream",
+        "Leisure | rubber",
+        "Leisure | screen_cream",
+        "Leisure | screen_dark",
+        "Leisure | screen_gold",
+        "Leisure | screen_lilac",
+        "Leisure | screen_mint",
+        "Leisure | screen_navy",
+        "Leisure | screen_rose",
+        "Leisure | screen_sky",
+        "Leisure | steel"
+      ]
+    },
+    {
+      "id": "Showcase | internet workstation upgrade 0 1 2",
+      "bounds_m": [
+        [
+          -2.245,
+          -1.275,
+          -0.12
+        ],
+        [
+          2.245,
+          0.775,
+          1.45365
+        ]
+      ],
+      "evaluated_triangles": 119356,
+      "geometry_instances": 457,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Leisure | cabinet_blue",
+        "Leisure | cabinet_peach",
+        "Leisure | cabinet_teal",
+        "Leisure | charcoal",
+        "Leisure | cream",
+        "Leisure | cream2",
+        "Leisure | dark",
+        "Leisure | fabric_blue",
+        "Leisure | fabric_sage",
+        "Leisure | glass",
+        "Leisure | ivory",
+        "Leisure | mint",
+        "Leisure | neutralwood",
+        "Leisure | oak",
+        "Leisure | panel",
+        "Leisure | rubber",
+        "Leisure | screen_cream",
+        "Leisure | screen_dark",
+        "Leisure | screen_gold",
+        "Leisure | screen_mint",
+        "Leisure | screen_navy",
+        "Leisure | screen_rose",
+        "Leisure | screen_sky",
+        "Leisure | steel"
+      ]
+    }
+  ],
+  "views": [
+    "arcade-overview.png",
+    "arcade-cabinet-detail.png",
+    "internet-cafe-overview.png",
+    "internet-workstation-detail.png",
+    "equipment-catalogue.png",
+    "workstation-upgrade-0-1-2.png"
+  ],
+  "view_collections": {
+    "arcade-overview.png": "Showcase | neighborhood leisure arcade",
+    "arcade-cabinet-detail.png": "Showcase | neighborhood leisure arcade",
+    "internet-cafe-overview.png": "Showcase | warm neighborhood internet cafe",
+    "internet-workstation-detail.png": "Showcase | warm neighborhood internet cafe",
+    "equipment-catalogue.png": "Showcase | leisure equipment catalogue",
+    "workstation-upgrade-0-1-2.png": "Showcase | internet workstation upgrade 0 1 2"
+  },
+  "checks": [
+    "Saved file reopened, all collections asset marked.",
+    "Each marked collection appended into empty Blender scene, evaluated geometry bounds, triangles and materials measured.",
+    "No external library links, font objects, unpacked file images.",
+    "All screen interfaces, cabinet pictograms and ticket art are original static geometry."
+  ],
+  "limits": [
+    "Static editable art only. No animation, collision, material baking, physics, LOD or engine export tests."
+  ]
+}

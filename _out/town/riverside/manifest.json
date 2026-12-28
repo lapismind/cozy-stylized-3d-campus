@@ -1,0 +1,748 @@
+{
+  "units": "m",
+  "source": "src/riverside.py",
+  "assets": [
+    {
+      "name": "Riverside | Straight riverbank terrain",
+      "category": "component",
+      "description": "2 m x 2.22 m closed terrain section; water-side slope, flat lawn top at 0.28 m.",
+      "objects_direct": 1,
+      "expanded_meshes": 1,
+      "expanded_faces": 144,
+      "bounds_m": [
+        [
+          -1.0,
+          -1.12,
+          0.0
+        ],
+        [
+          1.0,
+          1.1,
+          0.28
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Curved riverbank terrain",
+      "category": "variant",
+      "description": "Compatible endpoints, gently bowed water edge for organic shoreline variation.",
+      "objects_direct": 1,
+      "expanded_meshes": 1,
+      "expanded_faces": 144,
+      "bounds_m": [
+        [
+          -1.0,
+          -1.12,
+          0.0
+        ],
+        [
+          1.0,
+          1.1,
+          0.28
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Cobble riverbank terrain",
+      "category": "variant",
+      "description": "Straight tile with a series of grounded shoreline cobbles.",
+      "objects_direct": 8,
+      "expanded_meshes": 8,
+      "expanded_faces": 662,
+      "bounds_m": [
+        [
+          -1.0,
+          -1.12,
+          0.0
+        ],
+        [
+          1.0,
+          1.1,
+          0.28
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Flat grass terrain tile",
+      "category": "component",
+      "description": "2 m square lawn tile with 0.28 m terrain thickness.",
+      "objects_direct": 2,
+      "expanded_meshes": 2,
+      "expanded_faces": 12,
+      "bounds_m": [
+        [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.28
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Calm stream water tile",
+      "category": "component",
+      "description": "2 x 3.2 m sealed water slab; flat top and world-coordinate procedural ripple material.",
+      "objects_direct": 1,
+      "expanded_meshes": 1,
+      "expanded_faces": 544,
+      "bounds_m": [
+        [
+          -1.0,
+          -1.6,
+          0.0
+        ],
+        [
+          1.0,
+          1.6,
+          0.095
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Low bank retaining edge",
+      "category": "component",
+      "description": "2 m stone retaining lip, beveled coping and small masonry seams.",
+      "objects_direct": 16,
+      "expanded_meshes": 16,
+      "expanded_faces": 96,
+      "bounds_m": [
+        [
+          -1.0,
+          -0.175,
+          0.0
+        ],
+        [
+          1.0,
+          0.175,
+          0.28
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Straight greenway path",
+      "category": "component",
+      "description": "2 m by 1.08 m pale paved path tile, lightly beveled edging.",
+      "objects_direct": 27,
+      "expanded_meshes": 27,
+      "expanded_faces": 162,
+      "bounds_m": [
+        [
+          -1.0,
+          -0.5515,
+          0.0
+        ],
+        [
+          1.0,
+          0.5515,
+          0.071
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Crossing greenway plaza",
+      "category": "component",
+      "description": "2 m square connecting path plaza with four open sides and tiled surface.",
+      "objects_direct": 26,
+      "expanded_meshes": 26,
+      "expanded_faces": 156,
+      "bounds_m": [
+        [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.061
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Curved greenway path",
+      "category": "component",
+      "description": "Quadrant sweep with 1.18 m center radius, width 1.08 m and open matching ends.",
+      "objects_direct": 21,
+      "expanded_meshes": 21,
+      "expanded_faces": 218,
+      "bounds_m": [
+        [
+          -1.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.5775,
+          1.7575,
+          0.0795
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Stepping stone",
+      "category": "component",
+      "description": "Irregular rounded stepping stone, generous foot placement.",
+      "objects_direct": 1,
+      "expanded_meshes": 1,
+      "expanded_faces": 74,
+      "bounds_m": [
+        [
+          -0.1611,
+          -0.1272,
+          0.0
+        ],
+        [
+          0.182,
+          0.1229,
+          0.068
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Pebble cluster",
+      "category": "component",
+      "description": "Loose rounded stream cobbles at varied natural scales.",
+      "objects_direct": 4,
+      "expanded_meshes": 4,
+      "expanded_faces": 296,
+      "bounds_m": [
+        [
+          -0.2064,
+          -0.137,
+          0.0
+        ],
+        [
+          0.2034,
+          0.1628,
+          0.0986
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Wood pedestrian bridge",
+      "category": "component",
+      "description": "Gentle arched 4 m bridge, continuous walkable wood deck, railings and curved structural beams.",
+      "objects_direct": 88,
+      "expanded_meshes": 88,
+      "expanded_faces": 3224,
+      "bounds_m": [
+        [
+          -0.75,
+          -2.0155,
+          -0.0859
+        ],
+        [
+          0.75,
+          2.0155,
+          1.168
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Bridge stone abutment",
+      "category": "component",
+      "description": "Low masonry bridge support with bevelled stone bearing surface.",
+      "objects_direct": 6,
+      "expanded_meshes": 6,
+      "expanded_faces": 36,
+      "bounds_m": [
+        [
+          -0.84,
+          -0.29,
+          0.0
+        ],
+        [
+          0.84,
+          0.29,
+          0.3025
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Riverside safety rail",
+      "category": "component",
+      "description": "1.65 m low muted-green pedestrian rail, separate posts and three rails.",
+      "objects_direct": 12,
+      "expanded_meshes": 12,
+      "expanded_faces": 72,
+      "bounds_m": [
+        [
+          -0.8625,
+          -0.0725,
+          0.0
+        ],
+        [
+          0.8625,
+          0.0725,
+          0.9375
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Simple wooden park bench",
+      "category": "component",
+      "description": "Backed warm wood park bench with gently rounded slats and stable supports.",
+      "objects_direct": 13,
+      "expanded_meshes": 13,
+      "expanded_faces": 78,
+      "bounds_m": [
+        [
+          -0.73,
+          -0.2635,
+          0.009
+        ],
+        [
+          0.73,
+          0.2511,
+          0.8364
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Premium armrest park bench",
+      "category": "variant",
+      "description": "Wider sculpted bench with thick curved armrests and extra back slats; different geometry upgrade.",
+      "objects_direct": 16,
+      "expanded_meshes": 16,
+      "expanded_faces": 184,
+      "bounds_m": [
+        [
+          -0.86,
+          -0.2755,
+          0.0
+        ],
+        [
+          0.86,
+          0.28,
+          0.9253
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Low stone seat",
+      "category": "component",
+      "description": "Round weathered stone stool with broad sculpted base.",
+      "objects_direct": 1,
+      "expanded_meshes": 1,
+      "expanded_faces": 242,
+      "bounds_m": [
+        [
+          -0.215,
+          -0.215,
+          0.0
+        ],
+        [
+          0.215,
+          0.215,
+          0.425
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Picnic table",
+      "category": "component",
+      "description": "Robust wooden picnic table with separately visible fixed benches, tabletop and cross braces.",
+      "objects_direct": 17,
+      "expanded_meshes": 17,
+      "expanded_faces": 102,
+      "bounds_m": [
+        [
+          -0.82,
+          -0.793,
+          -0.0025
+        ],
+        [
+          0.82,
+          0.793,
+          0.779
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Park trash bin",
+      "category": "component",
+      "description": "Simple covered river-path litter bin with recessed opening.",
+      "objects_direct": 4,
+      "expanded_meshes": 4,
+      "expanded_faces": 312,
+      "bounds_m": [
+        [
+          -0.19,
+          -0.19,
+          0.0
+        ],
+        [
+          0.19,
+          0.19,
+          0.714
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Park path lamp",
+      "category": "component",
+      "description": "Warm miniature path light with a rounded decorative diffuser and stable footing.",
+      "objects_direct": 4,
+      "expanded_meshes": 4,
+      "expanded_faces": 592,
+      "bounds_m": [
+        [
+          -0.17,
+          -0.17,
+          0.0
+        ],
+        [
+          0.17,
+          0.17,
+          2.15
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Summer ornamental tree",
+      "category": "component",
+      "description": "Leaf sculpted deciduous crown, visible branchwork and tapered trunk.",
+      "objects_direct": 73,
+      "expanded_meshes": 73,
+      "expanded_faces": 7680,
+      "bounds_m": [
+        [
+          -0.7589,
+          -0.7475,
+          0.0
+        ],
+        [
+          0.7697,
+          0.7686,
+          2.2375
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Golden autumn tree",
+      "category": "variant",
+      "description": "Same grounded silhouette with warm autumn foliage variation.",
+      "objects_direct": 73,
+      "expanded_meshes": 73,
+      "expanded_faces": 7680,
+      "bounds_m": [
+        [
+          -0.7589,
+          -0.7475,
+          0.0
+        ],
+        [
+          0.7697,
+          0.7686,
+          2.235
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Young willow tree",
+      "category": "component",
+      "description": "Drooping willow crown with hanging stems, rounded leaves and a living curved trunk.",
+      "objects_direct": 212,
+      "expanded_meshes": 212,
+      "expanded_faces": 11174,
+      "bounds_m": [
+        [
+          -0.7428,
+          -0.7445,
+          -0.0075
+        ],
+        [
+          0.7089,
+          0.7445,
+          2.07
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Grass tuft",
+      "category": "component",
+      "description": "Sparse grass clump with gently bent blades.",
+      "objects_direct": 18,
+      "expanded_meshes": 18,
+      "expanded_faces": 594,
+      "bounds_m": [
+        [
+          -0.1053,
+          -0.1092,
+          -0.001
+        ],
+        [
+          0.1087,
+          0.1074,
+          0.3534
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Meadow flower patch",
+      "category": "variant",
+      "description": "Small mixed wildflower tuft with original petal forms.",
+      "objects_direct": 72,
+      "expanded_meshes": 72,
+      "expanded_faces": 3708,
+      "bounds_m": [
+        [
+          -0.1368,
+          -0.1405,
+          -0.0013
+        ],
+        [
+          0.1396,
+          0.1375,
+          0.3744
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Shore reed clump",
+      "category": "component",
+      "description": "Tapered shoreline reeds with slender leaves and ochre heads.",
+      "objects_direct": 40,
+      "expanded_meshes": 40,
+      "expanded_faces": 1152,
+      "bounds_m": [
+        [
+          -0.2008,
+          -0.2028,
+          -0.0006
+        ],
+        [
+          0.2038,
+          0.1976,
+          0.6928
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Rounded shrub",
+      "category": "component",
+      "description": "Soft small broadleaf hedge plant in muted natural greens.",
+      "objects_direct": 22,
+      "expanded_meshes": 22,
+      "expanded_faces": 2708,
+      "bounds_m": [
+        [
+          -0.4092,
+          -0.4023,
+          0.0
+        ],
+        [
+          0.3713,
+          0.3929,
+          0.5113
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Flower shrub",
+      "category": "variant",
+      "description": "Landscape flowering shrub with individual small warm blossoms.",
+      "objects_direct": 88,
+      "expanded_meshes": 88,
+      "expanded_faces": 7262,
+      "bounds_m": [
+        [
+          -0.3706,
+          -0.2986,
+          0.0
+        ],
+        [
+          0.3086,
+          0.3131,
+          0.5131
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Small lily pad",
+      "category": "component",
+      "description": "Circular water lily leaf with a notched wedge and subtle central radial veins.",
+      "objects_direct": 8,
+      "expanded_meshes": 8,
+      "expanded_faces": 81,
+      "bounds_m": [
+        [
+          -0.085,
+          -0.0848,
+          0.002
+        ],
+        [
+          0.084,
+          0.0848,
+          0.0089
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Lotus bloom",
+      "category": "component",
+      "description": "Small stylized water bloom with layered petals and light ochre center.",
+      "objects_direct": 19,
+      "expanded_meshes": 19,
+      "expanded_faces": 2360,
+      "bounds_m": [
+        [
+          -0.0735,
+          -0.0742,
+          -0.0063
+        ],
+        [
+          0.0735,
+          0.0742,
+          0.0494
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Lily pad group",
+      "category": "composition",
+      "description": "Nested water lily group with three pads and one small pink bloom.",
+      "objects_direct": 4,
+      "expanded_meshes": 43,
+      "expanded_faces": 2603,
+      "bounds_m": [
+        [
+          -0.1852,
+          -0.219,
+          0.002
+        ],
+        [
+          0.1799,
+          0.1593,
+          0.046
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Loose flowerbed",
+      "category": "composition",
+      "description": "Small low garden bed with stone edge, exposed soil and nested meadow flowers.",
+      "objects_direct": 21,
+      "expanded_meshes": 447,
+      "expanded_faces": 23290,
+      "bounds_m": [
+        [
+          -0.535,
+          -0.382,
+          0.0
+        ],
+        [
+          0.5371,
+          0.3805,
+          0.3875
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Riverside bridge and greenway",
+      "category": "scene",
+      "description": "Modular calm river crossing with gentle wood pedestrian bridge, two bank greenways, plantings and rest furniture.",
+      "objects_direct": 55,
+      "expanded_meshes": 1863,
+      "expanded_faces": 88930,
+      "bounds_m": [
+        [
+          -5.1117,
+          -3.6816,
+          -0.23
+        ],
+        [
+          5.1245,
+          3.7019,
+          2.47
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Town picnic pocket park",
+      "category": "scene",
+      "description": "Small green public pocket park featuring curved pathway, picnic table, bench, flowering shrubs and a stone seat.",
+      "objects_direct": 35,
+      "expanded_meshes": 1433,
+      "expanded_faces": 77582,
+      "bounds_m": [
+        [
+          -3.1422,
+          -3.11,
+          -0.22
+        ],
+        [
+          3.11,
+          3.11,
+          2.786
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Riverbank landscape catalog",
+      "category": "composition",
+      "description": "Representative small modular environmental pieces and both bench models for visual library browsing.",
+      "objects_direct": 18,
+      "expanded_meshes": 1067,
+      "expanded_faces": 63393,
+      "bounds_m": [
+        [
+          -2.33,
+          -1.5,
+          -0.08
+        ],
+        [
+          2.33,
+          1.5,
+          1.4544
+        ]
+      ]
+    },
+    {
+      "name": "Riverside | Bridge and shore modules catalog",
+      "category": "composition",
+      "description": "Separate bridge and shoreline tile visual catalog that demonstrates structural components.",
+      "objects_direct": 9,
+      "expanded_meshes": 132,
+      "expanded_faces": 3764,
+      "bounds_m": [
+        [
+          -3.09,
+          -2.525,
+          -0.09
+        ],
+        [
+          3.09,
+          2.525,
+          1.3145
+        ]
+      ]
+    }
+  ],
+  "preview_scenes": [
+    {
+      "name": "01 Riverside overview",
+      "file": "riverside-overview.png"
+    },
+    {
+      "name": "02 Bridge and calm bank detail",
+      "file": "riverside-bridge-detail.png"
+    },
+    {
+      "name": "03 Pocket park overview",
+      "file": "riverside-pocket-park.png"
+    },
+    {
+      "name": "04 Landscape props catalog",
+      "file": "riverside-landscape-catalog.png"
+    },
+    {
+      "name": "05 Bridge/shore catalog",
+      "file": "riverside-modules-catalog.png"
+    }
+  ]
+}

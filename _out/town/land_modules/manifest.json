@@ -1,0 +1,952 @@
+{
+  "units": "m",
+  "source": "src/land_modules.py",
+  "assets": [
+    {
+      "name": "Land | Grass ground tile",
+      "category": "component",
+      "description": "2 x 2 metre tile; footprint and actual datum top 0.18 m. Ground origin centred, Z bottom 0.",
+      "objects_direct": 1,
+      "expanded_meshes": 1,
+      "expanded_faces": 6,
+      "bounds_m": [
+        [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.18
+        ]
+      ]
+    },
+    {
+      "name": "Land | Compacted soil ground tile",
+      "category": "component",
+      "description": "2 x 2 metre tile; footprint and actual datum top 0.18 m. Ground origin centred, Z bottom 0.",
+      "objects_direct": 1,
+      "expanded_meshes": 1,
+      "expanded_faces": 6,
+      "bounds_m": [
+        [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.18
+        ]
+      ]
+    },
+    {
+      "name": "Land | Gravel ground tile",
+      "category": "component",
+      "description": "2 x 2 metre tile; footprint and actual datum top 0.18 m. Ground origin centred, Z bottom 0.",
+      "objects_direct": 1,
+      "expanded_meshes": 1,
+      "expanded_faces": 6,
+      "bounds_m": [
+        [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.18
+        ]
+      ]
+    },
+    {
+      "name": "Land | Paved paving tile",
+      "category": "component",
+      "description": "2 x 2 metre tile; footprint and actual datum top 0.18 m. Ground origin centred, Z bottom 0.",
+      "objects_direct": 7,
+      "expanded_meshes": 7,
+      "expanded_faces": 42,
+      "bounds_m": [
+        [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.1805
+        ]
+      ]
+    },
+    {
+      "name": "Land | Plaza slab tile",
+      "category": "component",
+      "description": "2 x 2 metre tile; footprint and actual datum top 0.18 m. Ground origin centred, Z bottom 0.",
+      "objects_direct": 3,
+      "expanded_meshes": 3,
+      "expanded_faces": 18,
+      "bounds_m": [
+        [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.1805
+        ]
+      ]
+    },
+    {
+      "name": "Land | Brick walking tile",
+      "category": "component",
+      "description": "2 x 2 metre tile; footprint and actual datum top 0.18 m. Ground origin centred, Z bottom 0.",
+      "objects_direct": 9,
+      "expanded_meshes": 9,
+      "expanded_faces": 54,
+      "bounds_m": [
+        [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.1805
+        ]
+      ]
+    },
+    {
+      "name": "Land | Fine sand ground tile",
+      "category": "component",
+      "description": "2 x 2 metre tile; footprint and actual datum top 0.18 m. Ground origin centred, Z bottom 0.",
+      "objects_direct": 1,
+      "expanded_meshes": 1,
+      "expanded_faces": 6,
+      "bounds_m": [
+        [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.18
+        ]
+      ]
+    },
+    {
+      "name": "Land | Grass ground block 5m",
+      "category": "component",
+      "description": "5 x 5 metre tile; footprint and actual datum top 0.18 m. Ground origin centred, Z bottom 0.",
+      "objects_direct": 1,
+      "expanded_meshes": 1,
+      "expanded_faces": 6,
+      "bounds_m": [
+        [
+          -2.5,
+          -2.5,
+          0.0
+        ],
+        [
+          2.5,
+          2.5,
+          0.18
+        ]
+      ]
+    },
+    {
+      "name": "Land | Paved ground block 5m",
+      "category": "component",
+      "description": "5 x 5 metre tile; footprint and actual datum top 0.18 m. Ground origin centred, Z bottom 0.",
+      "objects_direct": 19,
+      "expanded_meshes": 19,
+      "expanded_faces": 114,
+      "bounds_m": [
+        [
+          -2.5,
+          -2.5,
+          0.0
+        ],
+        [
+          2.5,
+          2.5,
+          0.1805
+        ]
+      ]
+    },
+    {
+      "name": "Land | Compacted soil block 5m",
+      "category": "component",
+      "description": "5 x 5 metre tile; footprint and actual datum top 0.18 m. Ground origin centred, Z bottom 0.",
+      "objects_direct": 1,
+      "expanded_meshes": 1,
+      "expanded_faces": 6,
+      "bounds_m": [
+        [
+          -2.5,
+          -2.5,
+          0.0
+        ],
+        [
+          2.5,
+          2.5,
+          0.18
+        ]
+      ]
+    },
+    {
+      "name": "Land | Raised grass platform tile",
+      "category": "component",
+      "description": "2 x 2 metre tile; footprint and actual datum top 0.72 m. Ground origin centred, Z bottom 0.",
+      "objects_direct": 1,
+      "expanded_meshes": 1,
+      "expanded_faces": 6,
+      "bounds_m": [
+        [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.72
+        ]
+      ]
+    },
+    {
+      "name": "Land | Raised paved platform tile",
+      "category": "component",
+      "description": "2 x 2 metre tile; footprint and actual datum top 0.72 m. Ground origin centred, Z bottom 0.",
+      "objects_direct": 7,
+      "expanded_meshes": 7,
+      "expanded_faces": 42,
+      "bounds_m": [
+        [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.7205
+        ]
+      ]
+    },
+    {
+      "name": "Land | Planted swale foundation tile",
+      "category": "component",
+      "description": "2 x 2 metre tile; footprint and actual datum top 0.055 m. Ground origin centred, Z bottom 0.",
+      "objects_direct": 1,
+      "expanded_meshes": 1,
+      "expanded_faces": 6,
+      "bounds_m": [
+        [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.055
+        ]
+      ]
+    },
+    {
+      "name": "Land | Curb entry transition",
+      "category": "component",
+      "description": "2 x 2 m accessible-looking visual transition from .08 lane datum to .18 plot/walk datum; not an accessibility compliance claim.",
+      "objects_direct": 3,
+      "expanded_meshes": 3,
+      "expanded_faces": 18,
+      "bounds_m": [
+        [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.2014
+        ]
+      ]
+    },
+    {
+      "name": "Land | Flush plot entry threshold",
+      "category": "component",
+      "description": "2 x .32 m paving seam strip on .18 m datum, with restrained warm trim; no raised threshold lip.",
+      "objects_direct": 1,
+      "expanded_meshes": 1,
+      "expanded_faces": 6,
+      "bounds_m": [
+        [
+          -1.0,
+          -0.16,
+          0.0
+        ],
+        [
+          1.0,
+          0.16,
+          0.18
+        ]
+      ]
+    },
+    {
+      "name": "Land | Straight plot edging curb",
+      "category": "component",
+      "description": "2 m terrain-edge curb, origin on top of land, local X axis along boundary.",
+      "objects_direct": 4,
+      "expanded_meshes": 4,
+      "expanded_faces": 24,
+      "bounds_m": [
+        [
+          -0.998,
+          -0.095,
+          0.0
+        ],
+        [
+          0.998,
+          0.095,
+          0.15
+        ]
+      ]
+    },
+    {
+      "name": "Land | Corner plot edging curb",
+      "category": "component",
+      "description": "0.4 m 90-degree L corner, high curbs outside a turnable ground tile.",
+      "objects_direct": 2,
+      "expanded_meshes": 2,
+      "expanded_faces": 12,
+      "bounds_m": [
+        [
+          -0.1,
+          -0.095,
+          0.0
+        ],
+        [
+          0.4,
+          0.4,
+          0.15
+        ]
+      ]
+    },
+    {
+      "name": "Land | Low plaster boundary wall",
+      "category": "component",
+      "description": "2 m garden wall, 0.58 m high including coping, local X span 2 m.",
+      "objects_direct": 6,
+      "expanded_meshes": 6,
+      "expanded_faces": 36,
+      "bounds_m": [
+        [
+          -1.0,
+          -0.18,
+          0.0
+        ],
+        [
+          1.0,
+          0.18,
+          0.58
+        ]
+      ]
+    },
+    {
+      "name": "Land | Masonry boundary corner pier",
+      "category": "component",
+      "description": "Independent square pier for low wall or garden gate ends; ground-contact base.",
+      "objects_direct": 11,
+      "expanded_meshes": 11,
+      "expanded_faces": 66,
+      "bounds_m": [
+        [
+          -0.21,
+          -0.21,
+          0.0
+        ],
+        [
+          0.21,
+          0.21,
+          0.69
+        ]
+      ]
+    },
+    {
+      "name": "Land | Low brick garden wall",
+      "category": "component",
+      "description": "2 m low warm brick boundary with staggered masonry relief and stone cap.",
+      "objects_direct": 70,
+      "expanded_meshes": 70,
+      "expanded_faces": 420,
+      "bounds_m": [
+        [
+          -1.0,
+          -0.16,
+          0.0
+        ],
+        [
+          1.0,
+          0.16,
+          0.5975
+        ]
+      ]
+    },
+    {
+      "name": "Land | Garden metal fence panel",
+      "category": "component",
+      "description": "2 m freestanding fence with muted green upright bars and posts; footprint on land.",
+      "objects_direct": 19,
+      "expanded_meshes": 19,
+      "expanded_faces": 114,
+      "bounds_m": [
+        [
+          -1.03,
+          -0.09,
+          0.0
+        ],
+        [
+          1.03,
+          0.09,
+          0.899
+        ]
+      ]
+    },
+    {
+      "name": "Land | Wooden garden fence panel",
+      "category": "component",
+      "description": "2 m low timber fence, tactile chamfered wood pickets and two cross rails.",
+      "objects_direct": 14,
+      "expanded_meshes": 14,
+      "expanded_faces": 84,
+      "bounds_m": [
+        [
+          -0.985,
+          -0.073,
+          0.0
+        ],
+        [
+          0.985,
+          0.054,
+          0.78
+        ]
+      ]
+    },
+    {
+      "name": "Land | Boundary garden gate",
+      "category": "component",
+      "description": "2 m freestanding open pair of gate leaves, center clearance 1.55 m; static.",
+      "objects_direct": 18,
+      "expanded_meshes": 18,
+      "expanded_faces": 108,
+      "bounds_m": [
+        [
+          -1.0,
+          -0.09,
+          0.0
+        ],
+        [
+          1.0,
+          0.81,
+          0.94
+        ]
+      ]
+    },
+    {
+      "name": "Land | Boundary fence corner post",
+      "category": "component",
+      "description": "Independent 90-degree corner connector, square foot base and capped green post.",
+      "objects_direct": 3,
+      "expanded_meshes": 3,
+      "expanded_faces": 18,
+      "bounds_m": [
+        [
+          -0.11,
+          -0.11,
+          0.0
+        ],
+        [
+          0.11,
+          0.11,
+          0.9625
+        ]
+      ]
+    },
+    {
+      "name": "Land | Straight hedge strip",
+      "category": "component",
+      "description": "2 x .54 m low dense hedge strip with compact crown and visible soil bed.",
+      "objects_direct": 22,
+      "expanded_meshes": 22,
+      "expanded_faces": 3828,
+      "bounds_m": [
+        [
+          -1.0,
+          -0.3,
+          0.0
+        ],
+        [
+          1.0,
+          0.3,
+          0.51
+        ]
+      ]
+    },
+    {
+      "name": "Land | Hedge corner connector",
+      "category": "component",
+      "description": "Compact ground-contact shrub square for two hedge strips meeting at 90 degrees.",
+      "objects_direct": 8,
+      "expanded_meshes": 8,
+      "expanded_faces": 1280,
+      "bounds_m": [
+        [
+          -0.34,
+          -0.3323,
+          0.0
+        ],
+        [
+          0.34,
+          0.3323,
+          0.505
+        ]
+      ]
+    },
+    {
+      "name": "Land | Long planter strip",
+      "category": "component",
+      "description": "2 x .62 m elevated open stone planting trough, filled soil and tactile flowering greenery.",
+      "objects_direct": 46,
+      "expanded_meshes": 46,
+      "expanded_faces": 4136,
+      "bounds_m": [
+        [
+          -1.0,
+          -0.32,
+          0.0
+        ],
+        [
+          1.0,
+          0.32,
+          0.4625
+        ]
+      ]
+    },
+    {
+      "name": "Land | Square tree planting bed",
+      "category": "component",
+      "description": "1.4 m stone square tree planting bed with soil inside; ground origin.",
+      "objects_direct": 6,
+      "expanded_meshes": 6,
+      "expanded_faces": 36,
+      "bounds_m": [
+        [
+          -0.7,
+          -0.7,
+          0.0
+        ],
+        [
+          0.7,
+          0.7,
+          0.23
+        ]
+      ]
+    },
+    {
+      "name": "Land | Compact landscaped tree",
+      "category": "component",
+      "description": "Small independent broadleaf tree with rounded foliage and articulated branchwork, grounded origin.",
+      "objects_direct": 28,
+      "expanded_meshes": 28,
+      "expanded_faces": 4202,
+      "bounds_m": [
+        [
+          -0.5874,
+          -0.5922,
+          0.0
+        ],
+        [
+          0.647,
+          0.5922,
+          2.19
+        ]
+      ]
+    },
+    {
+      "name": "Land | Small groundcover patch",
+      "category": "component",
+      "description": "Dense compact plant tuft to fill narrow verge or raised terrace. Ground origin.",
+      "objects_direct": 12,
+      "expanded_meshes": 12,
+      "expanded_faces": 2184,
+      "bounds_m": [
+        [
+          -0.2416,
+          -0.2312,
+          0.0
+        ],
+        [
+          0.2366,
+          0.2454,
+          0.18
+        ]
+      ]
+    },
+    {
+      "name": "Land | Ornamental grass tuft",
+      "category": "component",
+      "description": "Thin-curved grass leaves, rooted on surface and original.",
+      "objects_direct": 9,
+      "expanded_meshes": 9,
+      "expanded_faces": 126,
+      "bounds_m": [
+        [
+          -0.0869,
+          -0.0876,
+          -0.0025
+        ],
+        [
+          0.087,
+          0.0855,
+          0.3819
+        ]
+      ]
+    },
+    {
+      "name": "Land | Gentle paved landscape ramp",
+      "category": "component",
+      "description": "2 x 4 m continuous slope, z .18 south endpoint to .72 north endpoint; no compliance claim.",
+      "objects_direct": 8,
+      "expanded_meshes": 8,
+      "expanded_faces": 48,
+      "bounds_m": [
+        [
+          -1.0,
+          -2.0,
+          0.0
+        ],
+        [
+          1.0,
+          2.0,
+          0.72
+        ]
+      ]
+    },
+    {
+      "name": "Land | Grass landscape slope",
+      "category": "component",
+      "description": "2 x 4 m straight closed lawn slope between .18 and .72 m endpoints.",
+      "objects_direct": 1,
+      "expanded_meshes": 1,
+      "expanded_faces": 6,
+      "bounds_m": [
+        [
+          -1.0,
+          -2.0,
+          0.0
+        ],
+        [
+          1.0,
+          2.0,
+          0.72
+        ]
+      ]
+    },
+    {
+      "name": "Land | Terrace access steps",
+      "category": "component",
+      "description": "2 x 4 m access with three individually modeled .18 m risers and long treads; ends .18 and .72.",
+      "objects_direct": 7,
+      "expanded_meshes": 7,
+      "expanded_faces": 42,
+      "bounds_m": [
+        [
+          -1.0,
+          -2.0,
+          0.0
+        ],
+        [
+          1.0,
+          2.0,
+          0.72
+        ]
+      ]
+    },
+    {
+      "name": "Land | Terrace retaining wall straight",
+      "category": "component",
+      "description": "2 m long solid warm stone embankment face, intended for height difference .54 m.",
+      "objects_direct": 21,
+      "expanded_meshes": 21,
+      "expanded_faces": 126,
+      "bounds_m": [
+        [
+          -1.0,
+          -0.16,
+          0.0
+        ],
+        [
+          1.0,
+          0.16,
+          0.54
+        ]
+      ]
+    },
+    {
+      "name": "Land | Terrace retaining corner",
+      "category": "component",
+      "description": "L masonry corner section, exactly matching the .54 m retention height.",
+      "objects_direct": 4,
+      "expanded_meshes": 4,
+      "expanded_faces": 24,
+      "bounds_m": [
+        [
+          -0.165,
+          -0.165,
+          0.0
+        ],
+        [
+          0.89,
+          0.9,
+          0.54
+        ]
+      ]
+    },
+    {
+      "name": "Land | Raised walkway deck module",
+      "category": "component",
+      "description": "2m long x 1.40m walking deck with solid timber planks, hidden mounting beams and side trim; exact top .18m.",
+      "objects_direct": 18,
+      "expanded_meshes": 18,
+      "expanded_faces": 108,
+      "bounds_m": [
+        [
+          -0.7025,
+          -1.0,
+          0.0
+        ],
+        [
+          0.7025,
+          1.0,
+          0.18
+        ]
+      ]
+    },
+    {
+      "name": "Land | Walkway side rail",
+      "category": "component",
+      "description": "2 m long standalone side rail aligned along local Y, ground-contact origin at deck top.",
+      "objects_direct": 5,
+      "expanded_meshes": 5,
+      "expanded_faces": 30,
+      "bounds_m": [
+        [
+          -0.0375,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0375,
+          1.0,
+          0.68
+        ]
+      ]
+    },
+    {
+      "name": "Land | Simple gate path bollard",
+      "category": "component",
+      "description": "Short ground-mounted stone/painted-steel delineator for vehicle edges or garden entries.",
+      "objects_direct": 3,
+      "expanded_meshes": 3,
+      "expanded_faces": 150,
+      "bounds_m": [
+        [
+          -0.13,
+          -0.13,
+          0.0
+        ],
+        [
+          0.13,
+          0.13,
+          0.61
+        ]
+      ]
+    },
+    {
+      "name": "Land | Drainage channel strip",
+      "category": "component",
+      "description": "2 m long linear flush ground drain, nominal top .18 relative to its site foundation.",
+      "objects_direct": 27,
+      "expanded_meshes": 27,
+      "expanded_faces": 162,
+      "bounds_m": [
+        [
+          -1.0,
+          -0.14,
+          0.0
+        ],
+        [
+          1.0,
+          0.14,
+          0.18
+        ]
+      ]
+    },
+    {
+      "name": "Land | Plot corner marker",
+      "category": "component",
+      "description": "Small original numbered-looking color marker without lettering, locates plot corners visually.",
+      "objects_direct": 3,
+      "expanded_meshes": 3,
+      "expanded_faces": 18,
+      "bounds_m": [
+        [
+          -0.11,
+          -0.11,
+          0.0
+        ],
+        [
+          0.11,
+          0.11,
+          0.3385
+        ]
+      ]
+    },
+    {
+      "name": "Land | Connected ten metre mixed parcel",
+      "category": "scene",
+      "description": "10 x 10 m buildable mixed-surface land parcel; entirely tiled base, flush public-walk datum, entry, enclosure, planting and planted boardwalk strip.",
+      "objects_direct": 82,
+      "expanded_meshes": 1014,
+      "expanded_faces": 36440,
+      "bounds_m": [
+        [
+          -5.13,
+          -7.13,
+          -0.2
+        ],
+        [
+          5.13,
+          5.13,
+          2.336
+        ]
+      ]
+    },
+    {
+      "name": "Land | Connected raised garden terrace",
+      "category": "scene",
+      "description": "10 x 10 m split-height site. Four-metre access band transitions from low plot .18 m to high platform .72 m using real slope, stairs and raised planted terrace.",
+      "objects_direct": 44,
+      "expanded_meshes": 471,
+      "expanded_faces": 41582,
+      "bounds_m": [
+        [
+          -5.12,
+          -5.12,
+          -0.2
+        ],
+        [
+          5.12,
+          5.12,
+          2.9855
+        ]
+      ]
+    },
+    {
+      "name": "Land | Ground surface catalog",
+      "category": "composition",
+      "description": "Ground families with physical samples, roadway entry and plain paving; distinct base uses, not upgrade tiers.",
+      "objects_direct": 9,
+      "expanded_meshes": 27,
+      "expanded_faces": 162,
+      "bounds_m": [
+        [
+          -4.57,
+          -2.57,
+          -0.096
+        ],
+        [
+          4.57,
+          2.57,
+          0.1813
+        ]
+      ]
+    },
+    {
+      "name": "Land | Boundary and planting catalog",
+      "category": "composition",
+      "description": "Independent wall, fence, gate, hedge, planter, tree and site furnishings arranged for preview.",
+      "objects_direct": 20,
+      "expanded_meshes": 312,
+      "expanded_faces": 17010,
+      "bounds_m": [
+        [
+          -4.2,
+          -3.11,
+          -0.114
+        ],
+        [
+          4.2,
+          3.11,
+          1.8615
+        ]
+      ]
+    },
+    {
+      "name": "Land | Terrain access and walkway catalog",
+      "category": "composition",
+      "description": "Raised surface samples, ramp, step, planted slope, retaining components and raised walkway section.",
+      "objects_direct": 13,
+      "expanded_meshes": 80,
+      "expanded_faces": 480,
+      "bounds_m": [
+        [
+          -4.85,
+          -3.475,
+          -0.116
+        ],
+        [
+          4.85,
+          3.475,
+          0.86
+        ]
+      ]
+    }
+  ],
+  "preview_scenes": [
+    {
+      "name": "01 Connected parcel overview",
+      "file": "land-parcel-overview.png"
+    },
+    {
+      "name": "02 Parcel entry and walkway detail",
+      "file": "land-entry-detail.png"
+    },
+    {
+      "name": "03 Terraced landscape overview",
+      "file": "land-terrace-overview.png"
+    },
+    {
+      "name": "04 Ground surfaces catalog",
+      "file": "land-surface-catalog.png"
+    },
+    {
+      "name": "05 Boundaries catalog",
+      "file": "land-boundary-catalog.png"
+    },
+    {
+      "name": "06 Terrain access catalog",
+      "file": "land-access-catalog.png"
+    }
+  ]
+}

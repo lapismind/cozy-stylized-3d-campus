@@ -1,0 +1,936 @@
+{
+  "source": "src/urban_greenery.py",
+  "assets": {
+    "street_tree_round": {
+      "collection": "TownGreen_street_tree_round",
+      "kind": "standalone",
+      "min_m": [
+        -1.192,
+        -1.2394,
+        0.0
+      ],
+      "max_m": [
+        1.0905,
+        1.126,
+        3.935
+      ],
+      "size_m": [
+        2.2825,
+        2.3654,
+        3.935
+      ],
+      "evaluated_parts": 54,
+      "evaluated_triangles": 15848,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | bark",
+        "TownGreen | barklight",
+        "TownGreen | leaf",
+        "TownGreen | leaf2"
+      ]
+    },
+    "street_tree_column": {
+      "collection": "TownGreen_street_tree_column",
+      "kind": "standalone",
+      "min_m": [
+        -0.7224,
+        -0.7317,
+        0.0
+      ],
+      "max_m": [
+        0.7147,
+        0.6226,
+        4.595
+      ],
+      "size_m": [
+        1.4371,
+        1.3543,
+        4.595
+      ],
+      "evaluated_parts": 47,
+      "evaluated_triangles": 13712,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | bark",
+        "TownGreen | barklight",
+        "TownGreen | leaf2",
+        "TownGreen | leafdark"
+      ]
+    },
+    "street_tree_gold": {
+      "collection": "TownGreen_street_tree_gold",
+      "kind": "standalone",
+      "min_m": [
+        -1.1866,
+        -1.1771,
+        0.0
+      ],
+      "max_m": [
+        1.2704,
+        1.0642,
+        4.135
+      ],
+      "size_m": [
+        2.457,
+        2.2413,
+        4.135
+      ],
+      "evaluated_parts": 54,
+      "evaluated_triangles": 15720,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | bark",
+        "TownGreen | barklight",
+        "TownGreen | leafgold"
+      ]
+    },
+    "tree_pit_soil": {
+      "collection": "TownGreen_tree_pit_soil",
+      "kind": "standalone",
+      "min_m": [
+        -0.364,
+        -0.75,
+        0.0
+      ],
+      "max_m": [
+        0.3431,
+        0.75,
+        0.4126
+      ],
+      "size_m": [
+        0.7071,
+        1.5,
+        0.4126
+      ],
+      "evaluated_parts": 46,
+      "evaluated_triangles": 5368,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | concrete",
+        "TownGreen | leaf",
+        "TownGreen | leafdark",
+        "TownGreen | soil"
+      ]
+    },
+    "tree_pit_grate": {
+      "collection": "TownGreen_tree_pit_grate",
+      "kind": "standalone",
+      "min_m": [
+        -0.34,
+        -0.74,
+        0.0
+      ],
+      "max_m": [
+        0.34,
+        0.74,
+        0.106
+      ],
+      "size_m": [
+        0.68,
+        1.48,
+        0.106
+      ],
+      "evaluated_parts": 31,
+      "evaluated_triangles": 6212,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | deep",
+        "TownGreen | soil",
+        "TownGreen | steel"
+      ]
+    },
+    "hedge_strip": {
+      "collection": "TownGreen_hedge_strip",
+      "kind": "standalone",
+      "min_m": [
+        -0.3,
+        -1.465,
+        0.0
+      ],
+      "max_m": [
+        0.3,
+        1.465,
+        0.7092
+      ],
+      "size_m": [
+        0.6,
+        2.93,
+        0.7092
+      ],
+      "evaluated_parts": 92,
+      "evaluated_triangles": 25216,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | leaf",
+        "TownGreen | leaf2",
+        "TownGreen | leafdark",
+        "TownGreen | soil"
+      ]
+    },
+    "side_flower_strip": {
+      "collection": "TownGreen_side_flower_strip",
+      "kind": "standalone",
+      "min_m": [
+        -0.34,
+        -1.075,
+        0.0
+      ],
+      "max_m": [
+        0.34,
+        1.075,
+        0.4404
+      ],
+      "size_m": [
+        0.68,
+        2.15,
+        0.4404
+      ],
+      "evaluated_parts": 149,
+      "evaluated_triangles": 23148,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | clay",
+        "TownGreen | flowerpink",
+        "TownGreen | flowerpurple",
+        "TownGreen | flowerwhite",
+        "TownGreen | leaf",
+        "TownGreen | leafdark",
+        "TownGreen | ochre",
+        "TownGreen | soil"
+      ]
+    },
+    "round_flower_planter": {
+      "collection": "TownGreen_round_flower_planter",
+      "kind": "standalone",
+      "min_m": [
+        -0.5,
+        -0.5,
+        0.0
+      ],
+      "max_m": [
+        0.5,
+        0.5,
+        1.2018
+      ],
+      "size_m": [
+        1.0,
+        1.0,
+        1.2018
+      ],
+      "evaluated_parts": 86,
+      "evaluated_triangles": 15840,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | clay",
+        "TownGreen | concrete",
+        "TownGreen | cream",
+        "TownGreen | flowerpink",
+        "TownGreen | flowerwhite",
+        "TownGreen | leaf",
+        "TownGreen | leaf2",
+        "TownGreen | leafdark",
+        "TownGreen | ochre",
+        "TownGreen | soil"
+      ]
+    },
+    "square_flower_planter": {
+      "collection": "TownGreen_square_flower_planter",
+      "kind": "standalone",
+      "min_m": [
+        -0.4753,
+        -0.4739,
+        0.0
+      ],
+      "max_m": [
+        0.4641,
+        0.4905,
+        0.7928
+      ],
+      "size_m": [
+        0.9394,
+        0.9644,
+        0.7928
+      ],
+      "evaluated_parts": 245,
+      "evaluated_triangles": 29688,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | clay",
+        "TownGreen | cream",
+        "TownGreen | flowerpink",
+        "TownGreen | leaf",
+        "TownGreen | leaf2",
+        "TownGreen | leafdark",
+        "TownGreen | ochre",
+        "TownGreen | soil"
+      ]
+    },
+    "curb_edge_straight": {
+      "collection": "TownGreen_curb_edge_straight",
+      "kind": "standalone",
+      "min_m": [
+        -0.1,
+        -1.0,
+        0.0
+      ],
+      "max_m": [
+        0.1,
+        1.0,
+        0.2325
+      ],
+      "size_m": [
+        0.2,
+        2.0,
+        0.2325
+      ],
+      "evaluated_parts": 2,
+      "evaluated_triangles": 376,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | concrete",
+        "TownGreen | ivory"
+      ]
+    },
+    "curb_edge_corner": {
+      "collection": "TownGreen_curb_edge_corner",
+      "kind": "standalone",
+      "min_m": [
+        0.1,
+        0.1,
+        0.0
+      ],
+      "max_m": [
+        0.9995,
+        0.9995,
+        0.22
+      ],
+      "size_m": [
+        0.8995,
+        0.8995,
+        0.22
+      ],
+      "evaluated_parts": 1,
+      "evaluated_triangles": 796,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | concrete"
+      ]
+    },
+    "curb_drain_visual": {
+      "collection": "TownGreen_curb_drain_visual",
+      "kind": "standalone",
+      "min_m": [
+        -0.1,
+        -0.39,
+        0.0
+      ],
+      "max_m": [
+        0.1,
+        0.39,
+        0.0915
+      ],
+      "size_m": [
+        0.2,
+        0.78,
+        0.0915
+      ],
+      "evaluated_parts": 12,
+      "evaluated_triangles": 2256,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | deep",
+        "TownGreen | steel"
+      ]
+    },
+    "irrigation_cover": {
+      "collection": "TownGreen_irrigation_cover",
+      "kind": "standalone",
+      "min_m": [
+        -0.16,
+        -0.16,
+        0.0
+      ],
+      "max_m": [
+        0.16,
+        0.16,
+        0.0935
+      ],
+      "size_m": [
+        0.32,
+        0.32,
+        0.0935
+      ],
+      "evaluated_parts": 8,
+      "evaluated_triangles": 1888,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | deep",
+        "TownGreen | navy",
+        "TownGreen | steel"
+      ]
+    },
+    "median_grass": {
+      "collection": "TownGreen_median_grass",
+      "kind": "standalone",
+      "min_m": [
+        -1.0,
+        -5.0,
+        0.0
+      ],
+      "max_m": [
+        1.0,
+        5.0,
+        0.2245
+      ],
+      "size_m": [
+        2.0,
+        10.0,
+        0.2245
+      ],
+      "evaluated_parts": 76,
+      "evaluated_triangles": 12712,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | concrete",
+        "TownGreen | ivory",
+        "TownGreen | leaf",
+        "TownGreen | leaf2",
+        "TownGreen | leafdark",
+        "TownGreen | soil"
+      ]
+    },
+    "median_hedge": {
+      "collection": "TownGreen_median_hedge",
+      "kind": "standalone",
+      "min_m": [
+        -1.0,
+        -5.0,
+        0.0
+      ],
+      "max_m": [
+        1.0,
+        5.0,
+        0.8268
+      ],
+      "size_m": [
+        2.0,
+        10.0,
+        0.8268
+      ],
+      "evaluated_parts": 277,
+      "evaluated_triangles": 77220,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | concrete",
+        "TownGreen | ivory",
+        "TownGreen | leaf",
+        "TownGreen | leaf2",
+        "TownGreen | leafdark",
+        "TownGreen | soil"
+      ]
+    },
+    "median_flower_strip": {
+      "collection": "TownGreen_median_flower_strip",
+      "kind": "standalone",
+      "min_m": [
+        -1.0,
+        -5.0,
+        0.0
+      ],
+      "max_m": [
+        1.0,
+        5.0,
+        0.5567
+      ],
+      "size_m": [
+        2.0,
+        10.0,
+        0.5567
+      ],
+      "evaluated_parts": 988,
+      "evaluated_triangles": 130216,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | concrete",
+        "TownGreen | flowerpink",
+        "TownGreen | flowerpurple",
+        "TownGreen | flowerwhite",
+        "TownGreen | ivory",
+        "TownGreen | leaf",
+        "TownGreen | leaf2",
+        "TownGreen | leafdark",
+        "TownGreen | ochre",
+        "TownGreen | soil"
+      ]
+    },
+    "median_tree_bed": {
+      "collection": "TownGreen_median_tree_bed",
+      "kind": "standalone",
+      "min_m": [
+        -1.0,
+        -5.0,
+        0.0
+      ],
+      "max_m": [
+        1.0,
+        5.0,
+        0.6955
+      ],
+      "size_m": [
+        2.0,
+        10.0,
+        0.6955
+      ],
+      "evaluated_parts": 216,
+      "evaluated_triangles": 31864,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | concrete",
+        "TownGreen | ivory",
+        "TownGreen | leaf",
+        "TownGreen | leaf2",
+        "TownGreen | leafdark",
+        "TownGreen | soil"
+      ]
+    },
+    "median_terminal": {
+      "collection": "TownGreen_median_terminal",
+      "kind": "standalone",
+      "min_m": [
+        -1.0,
+        -5.0,
+        0.0
+      ],
+      "max_m": [
+        1.0,
+        5.0,
+        0.7086
+      ],
+      "size_m": [
+        2.0,
+        10.0,
+        0.7086
+      ],
+      "evaluated_parts": 250,
+      "evaluated_triangles": 64188,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | concrete",
+        "TownGreen | flowerwhite",
+        "TownGreen | leaf",
+        "TownGreen | leaf2",
+        "TownGreen | leafdark",
+        "TownGreen | ochre",
+        "TownGreen | soil"
+      ]
+    },
+    "corner_flower_bed": {
+      "collection": "TownGreen_corner_flower_bed",
+      "kind": "standalone",
+      "min_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_m": [
+        2.4,
+        2.4,
+        0.6844
+      ],
+      "size_m": [
+        2.4,
+        2.4,
+        0.6844
+      ],
+      "evaluated_parts": 185,
+      "evaluated_triangles": 29564,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | clay",
+        "TownGreen | flowerpink",
+        "TownGreen | flowerpurple",
+        "TownGreen | flowerwhite",
+        "TownGreen | leaf",
+        "TownGreen | leaf2",
+        "TownGreen | leafdark",
+        "TownGreen | ochre",
+        "TownGreen | soil"
+      ]
+    },
+    "standard_street_surface": {
+      "collection": "TownGreen_standard_street_surface",
+      "kind": "standalone",
+      "min_m": [
+        -5.0,
+        -5.0,
+        0.0
+      ],
+      "max_m": [
+        5.0,
+        5.0,
+        0.184
+      ],
+      "size_m": [
+        10.0,
+        10.0,
+        0.184
+      ],
+      "evaluated_parts": 52,
+      "evaluated_triangles": 624,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | asphalt",
+        "TownGreen | concrete",
+        "TownGreen | cream",
+        "TownGreen | ivory"
+      ]
+    },
+    "wide_street_surface": {
+      "collection": "TownGreen_wide_street_surface",
+      "kind": "standalone",
+      "min_m": [
+        -6.0,
+        -5.0,
+        0.0
+      ],
+      "max_m": [
+        6.0,
+        5.0,
+        0.184
+      ],
+      "size_m": [
+        12.0,
+        10.0,
+        0.184
+      ],
+      "evaluated_parts": 49,
+      "evaluated_triangles": 588,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | asphalt",
+        "TownGreen | concrete",
+        "TownGreen | cream",
+        "TownGreen | ivory"
+      ]
+    },
+    "pit_round_tree": {
+      "collection": "TownGreen_pit_round_tree",
+      "kind": "composition",
+      "min_m": [
+        -1.192,
+        -1.2394,
+        0.0
+      ],
+      "max_m": [
+        1.0905,
+        1.126,
+        4.072
+      ],
+      "size_m": [
+        2.2825,
+        2.3654,
+        4.072
+      ],
+      "evaluated_parts": 100,
+      "evaluated_triangles": 21216,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | bark",
+        "TownGreen | barklight",
+        "TownGreen | concrete",
+        "TownGreen | leaf",
+        "TownGreen | leaf2",
+        "TownGreen | leafdark",
+        "TownGreen | soil"
+      ]
+    },
+    "pit_column_tree": {
+      "collection": "TownGreen_pit_column_tree",
+      "kind": "composition",
+      "min_m": [
+        -0.7224,
+        -0.74,
+        0.0
+      ],
+      "max_m": [
+        0.7147,
+        0.74,
+        4.701
+      ],
+      "size_m": [
+        1.4371,
+        1.48,
+        4.701
+      ],
+      "evaluated_parts": 78,
+      "evaluated_triangles": 19924,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | bark",
+        "TownGreen | barklight",
+        "TownGreen | deep",
+        "TownGreen | leaf2",
+        "TownGreen | leafdark",
+        "TownGreen | soil",
+        "TownGreen | steel"
+      ]
+    },
+    "pit_gold_tree": {
+      "collection": "TownGreen_pit_gold_tree",
+      "kind": "composition",
+      "min_m": [
+        -1.1866,
+        -1.1771,
+        0.0
+      ],
+      "max_m": [
+        1.2704,
+        1.0642,
+        4.272
+      ],
+      "size_m": [
+        2.457,
+        2.2413,
+        4.272
+      ],
+      "evaluated_parts": 100,
+      "evaluated_triangles": 21088,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | bark",
+        "TownGreen | barklight",
+        "TownGreen | concrete",
+        "TownGreen | leaf",
+        "TownGreen | leafdark",
+        "TownGreen | leafgold",
+        "TownGreen | soil"
+      ]
+    },
+    "median_tree_row": {
+      "collection": "TownGreen_median_tree_row",
+      "kind": "composition",
+      "min_m": [
+        -1.0,
+        -5.0,
+        0.0
+      ],
+      "max_m": [
+        1.0,
+        5.0,
+        4.738
+      ],
+      "size_m": [
+        2.0,
+        10.0,
+        4.738
+      ],
+      "evaluated_parts": 310,
+      "evaluated_triangles": 59288,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | bark",
+        "TownGreen | barklight",
+        "TownGreen | concrete",
+        "TownGreen | ivory",
+        "TownGreen | leaf",
+        "TownGreen | leaf2",
+        "TownGreen | leafdark",
+        "TownGreen | soil"
+      ]
+    },
+    "showcase_standard_street_greenery": {
+      "collection": "TownGreen_showcase_standard_street_greenery",
+      "kind": "composition",
+      "min_m": [
+        -5.9204,
+        -10.0,
+        0.0
+      ],
+      "max_m": [
+        5.9204,
+        10.0,
+        4.885
+      ],
+      "size_m": [
+        11.8408,
+        20.0,
+        4.885
+      ],
+      "evaluated_parts": 1190,
+      "evaluated_triangles": 231456,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | asphalt",
+        "TownGreen | bark",
+        "TownGreen | barklight",
+        "TownGreen | clay",
+        "TownGreen | concrete",
+        "TownGreen | cream",
+        "TownGreen | deep",
+        "TownGreen | flowerpink",
+        "TownGreen | flowerpurple",
+        "TownGreen | flowerwhite",
+        "TownGreen | ivory",
+        "TownGreen | leaf",
+        "TownGreen | leaf2",
+        "TownGreen | leafdark",
+        "TownGreen | leafgold",
+        "TownGreen | ochre",
+        "TownGreen | soil",
+        "TownGreen | steel"
+      ]
+    },
+    "showcase_wide_median_street": {
+      "collection": "TownGreen_showcase_wide_median_street",
+      "kind": "composition",
+      "min_m": [
+        -6.3724,
+        -15.0,
+        0.0
+      ],
+      "max_m": [
+        6.3647,
+        15.0,
+        4.885
+      ],
+      "size_m": [
+        12.7371,
+        30.0,
+        4.885
+      ],
+      "evaluated_parts": 2631,
+      "evaluated_triangles": 494544,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | asphalt",
+        "TownGreen | bark",
+        "TownGreen | barklight",
+        "TownGreen | concrete",
+        "TownGreen | cream",
+        "TownGreen | deep",
+        "TownGreen | flowerpink",
+        "TownGreen | flowerpurple",
+        "TownGreen | flowerwhite",
+        "TownGreen | ivory",
+        "TownGreen | leaf",
+        "TownGreen | leaf2",
+        "TownGreen | leafdark",
+        "TownGreen | ochre",
+        "TownGreen | soil",
+        "TownGreen | steel"
+      ]
+    },
+    "showcase_greenery_catalog": {
+      "collection": "TownGreen_showcase_greenery_catalog",
+      "kind": "composition",
+      "min_m": [
+        -8.0,
+        -5.2,
+        -0.1
+      ],
+      "max_m": [
+        8.0,
+        5.2,
+        4.761
+      ],
+      "size_m": [
+        16.0,
+        10.4,
+        4.861
+      ],
+      "evaluated_parts": 1137,
+      "evaluated_triangles": 202956,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | bark",
+        "TownGreen | barklight",
+        "TownGreen | clay",
+        "TownGreen | concrete",
+        "TownGreen | cream",
+        "TownGreen | deep",
+        "TownGreen | flowerpink",
+        "TownGreen | flowerpurple",
+        "TownGreen | flowerwhite",
+        "TownGreen | ivory",
+        "TownGreen | leaf",
+        "TownGreen | leaf2",
+        "TownGreen | leafdark",
+        "TownGreen | leafgold",
+        "TownGreen | navy",
+        "TownGreen | ochre",
+        "TownGreen | soil",
+        "TownGreen | steel",
+        "TownGreen | wood"
+      ]
+    },
+    "showcase_median_kit": {
+      "collection": "TownGreen_showcase_median_kit",
+      "kind": "composition",
+      "min_m": [
+        -6.85,
+        -5.35,
+        -0.1
+      ],
+      "max_m": [
+        6.85,
+        5.35,
+        4.818
+      ],
+      "size_m": [
+        13.7,
+        10.7,
+        4.918
+      ],
+      "evaluated_parts": 1903,
+      "evaluated_triangles": 344000,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownGreen | bark",
+        "TownGreen | barklight",
+        "TownGreen | concrete",
+        "TownGreen | flowerpink",
+        "TownGreen | flowerpurple",
+        "TownGreen | flowerwhite",
+        "TownGreen | ivory",
+        "TownGreen | leaf",
+        "TownGreen | leaf2",
+        "TownGreen | leafdark",
+        "TownGreen | ochre",
+        "TownGreen | soil",
+        "TownGreen | wood"
+      ]
+    }
+  },
+  "units": "metres",
+  "axis": "+Z",
+  "notes": "Standard street 10\u00d710m road port 6m, lane .08, walk .18. Narrow planters occupy only outer sidewalk band. Wide street 12\u00d710m 3m lanes each with 2m median, different connector; not compatible with standard without dedicated transition. Median modules 2\u00d710m sit at Z=.08."
+}

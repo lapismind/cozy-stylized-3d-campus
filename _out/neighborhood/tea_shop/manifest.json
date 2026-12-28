@@ -1,0 +1,1008 @@
+{
+  "units": "m",
+  "source": "src/tea_shop.py",
+  "assets": [
+    {
+      "name": "Tea Shop | Sage tea tin",
+      "category": "component",
+      "description": "Metal tea caddy with original leaf motif and rolled lid.",
+      "objects_direct": 9,
+      "expanded_meshes": 9,
+      "expanded_faces": 1254,
+      "bounds_m": [
+        [
+          -0.064,
+          -0.0649,
+          0.0
+        ],
+        [
+          0.064,
+          0.064,
+          0.1635
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Dark green tea tin",
+      "category": "variant",
+      "description": "Metal tea caddy with original leaf motif and rolled lid.",
+      "objects_direct": 9,
+      "expanded_meshes": 9,
+      "expanded_faces": 1254,
+      "bounds_m": [
+        [
+          -0.064,
+          -0.0649,
+          0.0
+        ],
+        [
+          0.064,
+          0.064,
+          0.1635
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Terracotta tea tin",
+      "category": "variant",
+      "description": "Metal tea caddy with original leaf motif and rolled lid.",
+      "objects_direct": 9,
+      "expanded_meshes": 9,
+      "expanded_faces": 1254,
+      "bounds_m": [
+        [
+          -0.064,
+          -0.0649,
+          0.0
+        ],
+        [
+          0.064,
+          0.064,
+          0.1635
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Amber tea tin",
+      "category": "variant",
+      "description": "Metal tea caddy with original leaf motif and rolled lid.",
+      "objects_direct": 9,
+      "expanded_meshes": 9,
+      "expanded_faces": 1254,
+      "bounds_m": [
+        [
+          -0.064,
+          -0.0649,
+          0.0
+        ],
+        [
+          0.064,
+          0.064,
+          0.1635
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Square tea tin",
+      "category": "component",
+      "description": "Square dark green tin with decorative lid and blank leaf emblem.",
+      "objects_direct": 6,
+      "expanded_meshes": 6,
+      "expanded_faces": 172,
+      "bounds_m": [
+        [
+          -0.07,
+          -0.0621,
+          0.0
+        ],
+        [
+          0.07,
+          0.0595,
+          0.1595
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Paper tea cake",
+      "category": "component",
+      "description": "Round wrapped compressed tea cake, folded cream paper and stamped emblem.",
+      "objects_direct": 21,
+      "expanded_meshes": 21,
+      "expanded_faces": 1496,
+      "bounds_m": [
+        [
+          -0.101,
+          -0.101,
+          0.0
+        ],
+        [
+          0.101,
+          0.101,
+          0.0515
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Unwrapped compressed tea cake",
+      "category": "component",
+      "description": "Round compact brown tea leaf cake with subtly irregular pressed leaf fragments.",
+      "objects_direct": 91,
+      "expanded_meshes": 91,
+      "expanded_faces": 3254,
+      "bounds_m": [
+        [
+          -0.0985,
+          -0.1017,
+          0.0
+        ],
+        [
+          0.1035,
+          0.1017,
+          0.0464
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Tea cake holder",
+      "category": "component",
+      "description": "Small open wooden standing rack for a wrapped compressed cake.",
+      "objects_direct": 7,
+      "expanded_meshes": 7,
+      "expanded_faces": 42,
+      "bounds_m": [
+        [
+          -0.0835,
+          -0.0725,
+          0.0
+        ],
+        [
+          0.0835,
+          0.0725,
+          0.1605
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Wrapped cake display",
+      "category": "composition",
+      "description": "Tea cake on a dedicated open wood display holder.",
+      "objects_direct": 2,
+      "expanded_meshes": 28,
+      "expanded_faces": 1538,
+      "bounds_m": [
+        [
+          -0.101,
+          -0.0882,
+          0.0
+        ],
+        [
+          0.101,
+          0.0725,
+          0.2313
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Loose tea scoop",
+      "category": "component",
+      "description": "Curved wooden dry tea scoop with a gently concave bowl and long handle.",
+      "objects_direct": 3,
+      "expanded_meshes": 3,
+      "expanded_faces": 470,
+      "bounds_m": [
+        [
+          -0.036,
+          -0.0802,
+          0.0
+        ],
+        [
+          0.036,
+          0.1618,
+          0.027
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Green loose tea",
+      "category": "component",
+      "description": "Open shallow tray with green tea leaves.",
+      "objects_direct": 190,
+      "expanded_meshes": 190,
+      "expanded_faces": 6320,
+      "bounds_m": [
+        [
+          -0.105,
+          -0.076,
+          0.0
+        ],
+        [
+          0.105,
+          0.076,
+          0.036
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Oolong loose tea",
+      "category": "variant",
+      "description": "Open tray of dark curled oolong leaves.",
+      "objects_direct": 190,
+      "expanded_meshes": 190,
+      "expanded_faces": 6320,
+      "bounds_m": [
+        [
+          -0.105,
+          -0.076,
+          0.0
+        ],
+        [
+          0.105,
+          0.076,
+          0.036
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Black loose tea",
+      "category": "variant",
+      "description": "Open tray of warm brown black tea.",
+      "objects_direct": 190,
+      "expanded_meshes": 190,
+      "expanded_faces": 6320,
+      "bounds_m": [
+        [
+          -0.105,
+          -0.076,
+          0.0
+        ],
+        [
+          0.105,
+          0.076,
+          0.036
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Glass green tea sample jar",
+      "category": "component",
+      "description": "Glass sample jar with modeled tea, cork and original leaf label.",
+      "objects_direct": 32,
+      "expanded_meshes": 32,
+      "expanded_faces": 1422,
+      "bounds_m": [
+        [
+          -0.056,
+          -0.0581,
+          0.0
+        ],
+        [
+          0.056,
+          0.056,
+          0.162
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Glass oolong sample jar",
+      "category": "variant",
+      "description": "Glass sample jar with modeled tea, cork and original leaf label.",
+      "objects_direct": 32,
+      "expanded_meshes": 32,
+      "expanded_faces": 1422,
+      "bounds_m": [
+        [
+          -0.056,
+          -0.0581,
+          0.0
+        ],
+        [
+          0.056,
+          0.056,
+          0.162
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Glass black tea sample jar",
+      "category": "variant",
+      "description": "Glass sample jar with modeled tea, cork and original leaf label.",
+      "objects_direct": 32,
+      "expanded_meshes": 32,
+      "expanded_faces": 1422,
+      "bounds_m": [
+        [
+          -0.056,
+          -0.0581,
+          0.0
+        ],
+        [
+          0.056,
+          0.056,
+          0.162
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | White tasting cup",
+      "category": "component",
+      "description": "Small porcelain tea cup with visible inside and delicate rim.",
+      "objects_direct": 2,
+      "expanded_meshes": 2,
+      "expanded_faces": 706,
+      "bounds_m": [
+        [
+          -0.045,
+          -0.045,
+          0.0
+        ],
+        [
+          0.045,
+          0.045,
+          0.0474
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Jade tasting cup",
+      "category": "variant",
+      "description": "Sage ceramic tea cup material variant.",
+      "objects_direct": 2,
+      "expanded_meshes": 2,
+      "expanded_faces": 706,
+      "bounds_m": [
+        [
+          -0.045,
+          -0.045,
+          0.0
+        ],
+        [
+          0.045,
+          0.045,
+          0.0474
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Filled tasting cup",
+      "category": "variant",
+      "description": "Porcelain cup with tea surface.",
+      "objects_direct": 3,
+      "expanded_meshes": 3,
+      "expanded_faces": 804,
+      "bounds_m": [
+        [
+          -0.045,
+          -0.045,
+          0.0
+        ],
+        [
+          0.045,
+          0.045,
+          0.0474
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Gaiwan",
+      "category": "component",
+      "description": "Lidded porcelain brewing bowl with saucer and decorated rim.",
+      "objects_direct": 5,
+      "expanded_meshes": 5,
+      "expanded_faces": 1192,
+      "bounds_m": [
+        [
+          -0.066,
+          -0.066,
+          0.0
+        ],
+        [
+          0.066,
+          0.066,
+          0.1285
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Clay gongfu teapot",
+      "category": "component",
+      "description": "Small traditional earthenware teapot with curved spout, lid and handle.",
+      "objects_direct": 6,
+      "expanded_meshes": 6,
+      "expanded_faces": 902,
+      "bounds_m": [
+        [
+          -0.1356,
+          -0.079,
+          0.0
+        ],
+        [
+          0.1499,
+          0.079,
+          0.133
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Jade gongfu teapot",
+      "category": "variant",
+      "description": "Jade ceramic teapot color variation.",
+      "objects_direct": 6,
+      "expanded_meshes": 6,
+      "expanded_faces": 902,
+      "bounds_m": [
+        [
+          -0.1356,
+          -0.079,
+          0.0
+        ],
+        [
+          0.1499,
+          0.079,
+          0.133
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Tea strainer",
+      "category": "component",
+      "description": "Small shallow bamboo strainer with a close lattice.",
+      "objects_direct": 22,
+      "expanded_meshes": 22,
+      "expanded_faces": 546,
+      "bounds_m": [
+        [
+          -0.061,
+          -0.061,
+          0.0
+        ],
+        [
+          0.061,
+          0.131,
+          0.032
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Gongfu tea tray",
+      "category": "component",
+      "description": "Draining bamboo tea tray, slatted surface enclosed by a raised rim.",
+      "objects_direct": 17,
+      "expanded_meshes": 17,
+      "expanded_faces": 102,
+      "bounds_m": [
+        [
+          -0.24,
+          -0.1645,
+          0.0
+        ],
+        [
+          0.24,
+          0.1645,
+          0.0635
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Tea pet rabbit",
+      "category": "component",
+      "description": "Original tiny tea pet: rounded terracotta rabbit with folded ears.",
+      "objects_direct": 7,
+      "expanded_meshes": 7,
+      "expanded_faces": 1234,
+      "bounds_m": [
+        [
+          -0.029,
+          -0.0488,
+          0.0005
+        ],
+        [
+          0.029,
+          0.0404,
+          0.1071
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Gongfu tasting set",
+      "category": "composition",
+      "description": "Nested tea tray, clay teapot, gaiwan, three tiny tasting cups and tea pet.",
+      "objects_direct": 7,
+      "expanded_meshes": 44,
+      "expanded_faces": 5842,
+      "bounds_m": [
+        [
+          -0.24,
+          -0.1645,
+          0.0
+        ],
+        [
+          0.24,
+          0.1645,
+          0.1547
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Electric tea kettle",
+      "category": "component",
+      "description": "Rounded metal tea water kettle on a dark electric base.",
+      "objects_direct": 7,
+      "expanded_meshes": 7,
+      "expanded_faces": 846,
+      "bounds_m": [
+        [
+          -0.1217,
+          -0.091,
+          0.0
+        ],
+        [
+          0.14,
+          0.091,
+          0.202
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Kraft tea bag",
+      "category": "component",
+      "description": "Folded standup kraft bag with crimped seal and blank leaf emblem.",
+      "objects_direct": 6,
+      "expanded_meshes": 6,
+      "expanded_faces": 176,
+      "bounds_m": [
+        [
+          -0.075,
+          -0.041,
+          0.0
+        ],
+        [
+          0.075,
+          0.041,
+          0.184
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Wrapped tea cube",
+      "category": "component",
+      "description": "Small individual paper brick tea packet with tied seam.",
+      "objects_direct": 3,
+      "expanded_meshes": 3,
+      "expanded_faces": 18,
+      "bounds_m": [
+        [
+          -0.0575,
+          -0.0395,
+          0.0
+        ],
+        [
+          0.0575,
+          0.038,
+          0.0725
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Packet gift box",
+      "category": "component",
+      "description": "Rectangular dark green paper gift box with gold line and original emblem.",
+      "objects_direct": 5,
+      "expanded_meshes": 5,
+      "expanded_faces": 544,
+      "bounds_m": [
+        [
+          -0.0975,
+          -0.0755,
+          0.0
+        ],
+        [
+          0.0975,
+          0.0755,
+          0.0905
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Countertop packing scale",
+      "category": "component",
+      "description": "Compact packing scale with raised plate and a small display.",
+      "objects_direct": 7,
+      "expanded_meshes": 7,
+      "expanded_faces": 42,
+      "bounds_m": [
+        [
+          -0.14,
+          -0.134,
+          0.0
+        ],
+        [
+          0.14,
+          0.12,
+          0.0835
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Tall tea display cabinet",
+      "category": "component",
+      "description": "Open stepped wood-and-sage product shelving with lower drawers.",
+      "objects_direct": 16,
+      "expanded_meshes": 16,
+      "expanded_faces": 96,
+      "bounds_m": [
+        [
+          -0.7225,
+          -0.233,
+          0.0
+        ],
+        [
+          0.7225,
+          0.21,
+          2.2125
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Sample jar cabinet",
+      "category": "component",
+      "description": "Low wood counter cabinet with shallow drawers, open top shelf and peg handles.",
+      "objects_direct": 19,
+      "expanded_meshes": 19,
+      "expanded_faces": 850,
+      "bounds_m": [
+        [
+          -0.64,
+          -0.2575,
+          0.0
+        ],
+        [
+          0.64,
+          0.245,
+          0.7625
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Glass tea display counter",
+      "category": "component",
+      "description": "Low retail counter with transparent glass case and accessible showcase shelves.",
+      "objects_direct": 21,
+      "expanded_meshes": 21,
+      "expanded_faces": 126,
+      "bounds_m": [
+        [
+          -0.775,
+          -0.341,
+          0.0
+        ],
+        [
+          0.775,
+          0.3275,
+          1.102
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Shop register",
+      "category": "component",
+      "description": "Simple compact cash register on a slanted base with unlabeled keys.",
+      "objects_direct": 19,
+      "expanded_meshes": 19,
+      "expanded_faces": 114,
+      "bounds_m": [
+        [
+          -0.115,
+          -0.105,
+          0.0
+        ],
+        [
+          0.115,
+          0.105,
+          0.1932
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Tasting table",
+      "category": "component",
+      "description": "Compact solid wood tea table with thin edge and braced legs.",
+      "objects_direct": 7,
+      "expanded_meshes": 7,
+      "expanded_faces": 42,
+      "bounds_m": [
+        [
+          -0.65,
+          -0.38,
+          0.0
+        ],
+        [
+          0.65,
+          0.38,
+          0.729
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Tasting stool",
+      "category": "component",
+      "description": "Simple round cushioned wooden stool.",
+      "objects_direct": 6,
+      "expanded_meshes": 6,
+      "expanded_faces": 378,
+      "bounds_m": [
+        [
+          -0.185,
+          -0.185,
+          0.0
+        ],
+        [
+          0.185,
+          0.185,
+          0.479
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Bamboo blind",
+      "category": "component",
+      "description": "Rolled pale bamboo blind, rounded slats and hanging cords.",
+      "objects_direct": 26,
+      "expanded_meshes": 26,
+      "expanded_faces": 156,
+      "bounds_m": [
+        [
+          -0.68,
+          -0.0325,
+          -0.0
+        ],
+        [
+          0.68,
+          0.0325,
+          1.105
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Tea shop pictogram sign",
+      "category": "component",
+      "description": "Original leaf and oval emblem on a green blank signage plaque.",
+      "objects_direct": 5,
+      "expanded_meshes": 5,
+      "expanded_faces": 422,
+      "bounds_m": [
+        [
+          -0.51,
+          -0.052,
+          0.0
+        ],
+        [
+          0.51,
+          0.03,
+          0.4
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Paper shop bag",
+      "category": "component",
+      "description": "Small handled kraft carry bag with modeled folded top and a tiny tea motif.",
+      "objects_direct": 7,
+      "expanded_meshes": 7,
+      "expanded_faces": 250,
+      "bounds_m": [
+        [
+          -0.095,
+          -0.0651,
+          0.0
+        ],
+        [
+          0.095,
+          0.06,
+          0.3417
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Leafy floor plant",
+      "category": "component",
+      "description": "Potted house plant for tea shop, simple rounded sculpted leaves.",
+      "objects_direct": 20,
+      "expanded_meshes": 20,
+      "expanded_faces": 2460,
+      "bounds_m": [
+        [
+          -0.2048,
+          -0.2045,
+          0.0
+        ],
+        [
+          0.2028,
+          0.2035,
+          0.5168
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Tea tool holder",
+      "category": "component",
+      "description": "Upright bamboo tool cylinder with removable scoop, stirring pick, tea spatula and loose tweezers.",
+      "objects_direct": 16,
+      "expanded_meshes": 16,
+      "expanded_faces": 681,
+      "bounds_m": [
+        [
+          -0.05,
+          -0.0501,
+          0.0
+        ],
+        [
+          0.0508,
+          0.0503,
+          0.212
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Tea plaque illustration",
+      "category": "component",
+      "description": "Framed original abstract tea sprig illustration and geometric stamp. No typeface.",
+      "objects_direct": 9,
+      "expanded_meshes": 9,
+      "expanded_faces": 414,
+      "bounds_m": [
+        [
+          -0.34,
+          -0.044,
+          0.0
+        ],
+        [
+          0.34,
+          0.026,
+          0.46
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Tea tasting mat",
+      "category": "component",
+      "description": "Woven low-pile tea mat with tasteful sage stripe border.",
+      "objects_direct": 55,
+      "expanded_meshes": 55,
+      "expanded_faces": 330,
+      "bounds_m": [
+        [
+          -0.865,
+          -0.797,
+          0.0
+        ],
+        [
+          0.865,
+          0.797,
+          0.019
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Tea cake gift stack",
+      "category": "composition",
+      "description": "Three separately nested paper-wrapped tea cakes on a small bamboo serving board.",
+      "objects_direct": 4,
+      "expanded_meshes": 64,
+      "expanded_faces": 4494,
+      "bounds_m": [
+        [
+          -0.145,
+          -0.14,
+          0.0
+        ],
+        [
+          0.145,
+          0.14,
+          0.1715
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Wrapping paper packet",
+      "category": "component",
+      "description": "Flat sheets of kraft wrapping paper folded as a retail packing stack.",
+      "objects_direct": 7,
+      "expanded_meshes": 7,
+      "expanded_faces": 42,
+      "bounds_m": [
+        [
+          -0.1281,
+          -0.0915,
+          0.0005
+        ],
+        [
+          0.1281,
+          0.0957,
+          0.024
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Neighborhood tea shop",
+      "category": "scene",
+      "description": "Cozy local shop with tea displays, tasting nook, scale, packaging and a glass counter.",
+      "objects_direct": 247,
+      "expanded_meshes": 1397,
+      "expanded_faces": 80731,
+      "bounds_m": [
+        [
+          -2.88,
+          -2.225,
+          -0.19
+        ],
+        [
+          2.85,
+          2.25,
+          2.63
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Loose leaf and brewing display",
+      "category": "composition",
+      "description": "Small goods arranged on independent cream display base with tea trays and ceramics.",
+      "objects_direct": 16,
+      "expanded_meshes": 875,
+      "expanded_faces": 39524,
+      "bounds_m": [
+        [
+          -0.76,
+          -0.55,
+          -0.064
+        ],
+        [
+          0.76,
+          0.55,
+          0.2174
+        ]
+      ]
+    },
+    {
+      "name": "Tea Shop | Packing and tea tools display",
+      "category": "composition",
+      "description": "Counter goods on an independent cream display with scale, packets, bag, kettle, tools, bamboo strainer and ceramic ware.",
+      "objects_direct": 16,
+      "expanded_meshes": 168,
+      "expanded_faces": 12149,
+      "bounds_m": [
+        [
+          -0.725,
+          -0.52,
+          -0.064
+        ],
+        [
+          0.725,
+          0.52,
+          0.2938
+        ]
+      ]
+    }
+  ],
+  "preview_scenes": [
+    {
+      "name": "01 Tea shop overview",
+      "file": "tea-shop-overview.png"
+    },
+    {
+      "name": "02 Tea shelf and glass case",
+      "file": "tea-shop-retail-detail.png"
+    },
+    {
+      "name": "03 Gongfu tasting corner",
+      "file": "tea-shop-tasting-detail.png"
+    },
+    {
+      "name": "04 Tea goods catalog",
+      "file": "tea-goods-catalog.png"
+    },
+    {
+      "name": "05 Tea packing and tools catalog",
+      "file": "tea-packing-tools-catalog.png"
+    }
+  ]
+}

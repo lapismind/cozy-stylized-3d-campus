@@ -1,0 +1,50 @@
+[
+  {
+    "group": "办公 Office / 环景规划办公室",
+    "name": "完整大楼（中部规划办公层）",
+    "blend": "office/planning_office/planning-office.blend",
+    "collection": "Office.Tower stack showcase",
+    "images": [
+      "office/planning_office/tower-exterior.png"
+    ]
+  },
+  {
+    "group": "办公 Office / 环景规划办公室",
+    "name": "办公室结构剖面（展示用）",
+    "blend": "office/planning_office/planning-office.blend",
+    "collection": "Office.Cutaway planning office",
+    "images": [
+      "office/planning_office/office-cutaway-overview.png"
+    ]
+  },
+  {
+    "group": "办公 Office / 环景规划办公室",
+    "name": "四面真实玻璃 / 四方向观察",
+    "blend": "office/planning_office/planning-office.blend",
+    "collection": "Office.Full planning office floor",
+    "images": [
+      "office/planning_office/eye-south.png",
+      "office/planning_office/eye-west.png",
+      "office/planning_office/eye-north.png",
+      "office/planning_office/eye-east.png"
+    ]
+  },
+  {
+    "group": "办公 Office / 实体规划道具",
+    "name": "城市沙盘规划桌",
+    "blend": "office/planning_office/planning-office.blend",
+    "collection": "Office.City planning table setup",
+    "images": [
+      "office/planning_office/city-model-detail.png"
+    ]
+  },
+  {
+    "group": "办公 Office / 实体规划道具",
+    "name": "物件图录",
+    "blend": "office/planning_office/planning-office.blend",
+    "collection": "Office.Physical planning props showcase",
+    "images": [
+      "office/planning_office/physical-props-kit.png"
+    ]
+  }
+]

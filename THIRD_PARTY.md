@@ -13,3 +13,10 @@ The R9 cafeteria includes original Chinese signage outlines generated using Noto
 
 ## R10 lettering and symbols
 R10-A static generic lettering is mesh outlines generated from Noto Sans SC, OFL 1.1; no new font bytes are shipped. The sample neutral decorative podium uses no actual official flag; no third-party insignia or brands are licensed by the asset license. R10 source references in manifests are authoring records, not included full generator source.
+
+
+## v2.0.0 town collection
+
+The 37 added independent neighborhood, mall, office and town Blender files were inspected for linked external libraries, font datablocks and file-based external images. No new external font binaries, external texture packages or linked libraries are distributed with those files. Source signage, generic pictograms, packaging and geometry are original AI-assisted procedural art; no rights in third-party brands are asserted.
+
+The town combination render images include original Chinese lettering outlines made using Noto Sans SC (OFL 1.1). These mesh/raster graphical outputs are not a redistributed font file. The previously licensed Campus Sans SC subset and full OFL notice remain bundled for the original campus assets.

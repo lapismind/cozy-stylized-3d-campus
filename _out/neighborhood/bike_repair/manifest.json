@@ -1,0 +1,1090 @@
+{
+  "units": "m",
+  "axis": "+Z up",
+  "source": "src/bike_repair.py",
+  "notes": "32 base modules + 2 variants + 1 nested board assembly + 2 showcases. Static self-contained visual miniatures only.",
+  "assets": {
+    "street_bike": {
+      "collection": "BikeRepair_street_bike",
+      "kind": "standalone",
+      "min_m": [
+        -0.8988,
+        -0.2984,
+        0.0012
+      ],
+      "max_m": [
+        0.9088,
+        0.2984,
+        1.074
+      ],
+      "size_m": [
+        1.8076,
+        0.5968,
+        1.0728
+      ],
+      "evaluated_parts": 129,
+      "evaluated_triangles": 72212,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | black",
+        "BikeRepair | cream",
+        "BikeRepair | deep",
+        "BikeRepair | rubber",
+        "BikeRepair | rust",
+        "BikeRepair | steel"
+      ]
+    },
+    "delivery_bike": {
+      "collection": "BikeRepair_delivery_bike",
+      "kind": "variant",
+      "min_m": [
+        -0.8988,
+        -0.2984,
+        0.0012
+      ],
+      "max_m": [
+        0.9088,
+        0.2984,
+        1.074
+      ],
+      "size_m": [
+        1.8076,
+        0.5968,
+        1.0728
+      ],
+      "evaluated_parts": 129,
+      "evaluated_triangles": 72212,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | black",
+        "BikeRepair | cream",
+        "BikeRepair | deep",
+        "BikeRepair | rubber",
+        "BikeRepair | rust",
+        "BikeRepair | steel",
+        "BikeRepair | teal"
+      ]
+    },
+    "wheel_26": {
+      "collection": "BikeRepair_wheel_26",
+      "kind": "standalone",
+      "min_m": [
+        -0.3288,
+        -0.059,
+        0.0012
+      ],
+      "max_m": [
+        0.3288,
+        0.059,
+        0.6588
+      ],
+      "size_m": [
+        0.6576,
+        0.118,
+        0.6576
+      ],
+      "evaluated_parts": 39,
+      "evaluated_triangles": 27268,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | black",
+        "BikeRepair | deep",
+        "BikeRepair | rubber",
+        "BikeRepair | steel"
+      ]
+    },
+    "wheel_20": {
+      "collection": "BikeRepair_wheel_20",
+      "kind": "variant",
+      "min_m": [
+        -0.2538,
+        -0.059,
+        0.0012
+      ],
+      "max_m": [
+        0.2538,
+        0.059,
+        0.5088
+      ],
+      "size_m": [
+        0.5076,
+        0.118,
+        0.5076
+      ],
+      "evaluated_parts": 31,
+      "evaluated_triangles": 23204,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | black",
+        "BikeRepair | deep",
+        "BikeRepair | rubber",
+        "BikeRepair | steel"
+      ]
+    },
+    "spare_tyre": {
+      "collection": "BikeRepair_spare_tyre",
+      "kind": "standalone",
+      "min_m": [
+        -0.3215,
+        -0.3215,
+        0.0014
+      ],
+      "max_m": [
+        0.3215,
+        0.3215,
+        0.0566
+      ],
+      "size_m": [
+        0.643,
+        0.643,
+        0.0552
+      ],
+      "evaluated_parts": 54,
+      "evaluated_triangles": 17664,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | black",
+        "BikeRepair | rubber"
+      ]
+    },
+    "inner_tube": {
+      "collection": "BikeRepair_inner_tube",
+      "kind": "standalone",
+      "min_m": [
+        -0.177,
+        -0.177,
+        0.001
+      ],
+      "max_m": [
+        0.177,
+        0.177,
+        0.08
+      ],
+      "size_m": [
+        0.354,
+        0.354,
+        0.079
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 3576,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | black",
+        "BikeRepair | rubber",
+        "BikeRepair | steel"
+      ]
+    },
+    "repair_stand": {
+      "collection": "BikeRepair_repair_stand",
+      "kind": "standalone",
+      "min_m": [
+        -0.4235,
+        -0.394,
+        0.0
+      ],
+      "max_m": [
+        0.4235,
+        0.492,
+        1.23
+      ],
+      "size_m": [
+        0.847,
+        0.886,
+        1.23
+      ],
+      "evaluated_parts": 23,
+      "evaluated_triangles": 9788,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | black",
+        "BikeRepair | deep",
+        "BikeRepair | mint",
+        "BikeRepair | rubber",
+        "BikeRepair | rust",
+        "BikeRepair | steel"
+      ]
+    },
+    "workbench": {
+      "collection": "BikeRepair_workbench",
+      "kind": "standalone",
+      "min_m": [
+        -0.77,
+        -0.34,
+        0.0
+      ],
+      "max_m": [
+        0.77,
+        0.34,
+        0.961
+      ],
+      "size_m": [
+        1.54,
+        0.68,
+        0.961
+      ],
+      "evaluated_parts": 17,
+      "evaluated_triangles": 3196,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | black",
+        "BikeRepair | cream",
+        "BikeRepair | deep",
+        "BikeRepair | mint",
+        "BikeRepair | rubber",
+        "BikeRepair | teal",
+        "BikeRepair | wood"
+      ]
+    },
+    "pegboard": {
+      "collection": "BikeRepair_pegboard",
+      "kind": "standalone",
+      "min_m": [
+        -0.695,
+        -0.077,
+        0.0
+      ],
+      "max_m": [
+        0.695,
+        0.0435,
+        0.81
+      ],
+      "size_m": [
+        1.39,
+        0.1205,
+        0.81
+      ],
+      "evaluated_parts": 186,
+      "evaluated_triangles": 23448,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | deep",
+        "BikeRepair | ivory",
+        "BikeRepair | wood"
+      ]
+    },
+    "wheel_rack": {
+      "collection": "BikeRepair_wheel_rack",
+      "kind": "standalone",
+      "min_m": [
+        -0.555,
+        -0.285,
+        0.0
+      ],
+      "max_m": [
+        0.555,
+        0.285,
+        1.895
+      ],
+      "size_m": [
+        1.11,
+        0.57,
+        1.895
+      ],
+      "evaluated_parts": 16,
+      "evaluated_triangles": 2432,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | deep",
+        "BikeRepair | rubber",
+        "BikeRepair | steel",
+        "BikeRepair | teal"
+      ]
+    },
+    "parts_drawers": {
+      "collection": "BikeRepair_parts_drawers",
+      "kind": "standalone",
+      "min_m": [
+        -0.375,
+        -0.247,
+        0.0
+      ],
+      "max_m": [
+        0.375,
+        0.21,
+        1.021
+      ],
+      "size_m": [
+        0.75,
+        0.457,
+        1.021
+      ],
+      "evaluated_parts": 48,
+      "evaluated_triangles": 9024,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | cream",
+        "BikeRepair | deep",
+        "BikeRepair | paper",
+        "BikeRepair | steel",
+        "BikeRepair | teal",
+        "BikeRepair | wood"
+      ]
+    },
+    "rolling_tool_chest": {
+      "collection": "BikeRepair_rolling_tool_chest",
+      "kind": "standalone",
+      "min_m": [
+        -0.325,
+        -0.264,
+        -0.0
+      ],
+      "max_m": [
+        0.4285,
+        0.23,
+        0.7285
+      ],
+      "size_m": [
+        0.7535,
+        0.494,
+        0.7285
+      ],
+      "evaluated_parts": 22,
+      "evaluated_triangles": 7752,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | deep",
+        "BikeRepair | rubber",
+        "BikeRepair | rust",
+        "BikeRepair | steel"
+      ]
+    },
+    "stool": {
+      "collection": "BikeRepair_stool",
+      "kind": "standalone",
+      "min_m": [
+        -0.18,
+        -0.1824,
+        0.0025
+      ],
+      "max_m": [
+        0.2026,
+        0.1824,
+        0.489
+      ],
+      "size_m": [
+        0.3826,
+        0.3648,
+        0.4865
+      ],
+      "evaluated_parts": 9,
+      "evaluated_triangles": 6116,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | black",
+        "BikeRepair | deep",
+        "BikeRepair | teal",
+        "BikeRepair | wood"
+      ]
+    },
+    "floor_pump": {
+      "collection": "BikeRepair_floor_pump",
+      "kind": "standalone",
+      "min_m": [
+        -0.135,
+        -0.105,
+        0.0
+      ],
+      "max_m": [
+        0.169,
+        0.105,
+        0.837
+      ],
+      "size_m": [
+        0.304,
+        0.21,
+        0.837
+      ],
+      "evaluated_parts": 9,
+      "evaluated_triangles": 2788,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | deep",
+        "BikeRepair | rubber",
+        "BikeRepair | rust",
+        "BikeRepair | steel"
+      ]
+    },
+    "pressure_gauge": {
+      "collection": "BikeRepair_pressure_gauge",
+      "kind": "standalone",
+      "min_m": [
+        -0.052,
+        -0.083,
+        -0.0
+      ],
+      "max_m": [
+        0.052,
+        0.052,
+        0.057
+      ],
+      "size_m": [
+        0.104,
+        0.135,
+        0.057
+      ],
+      "evaluated_parts": 16,
+      "evaluated_triangles": 8128,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | cream",
+        "BikeRepair | deep",
+        "BikeRepair | rust",
+        "BikeRepair | steel"
+      ]
+    },
+    "open_spanner": {
+      "collection": "BikeRepair_open_spanner",
+      "kind": "standalone",
+      "min_m": [
+        -0.035,
+        -0.115,
+        0.0
+      ],
+      "max_m": [
+        0.028,
+        0.122,
+        0.0166
+      ],
+      "size_m": [
+        0.063,
+        0.237,
+        0.0166
+      ],
+      "evaluated_parts": 5,
+      "evaluated_triangles": 2140,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | steel"
+      ]
+    },
+    "adjustable_wrench": {
+      "collection": "BikeRepair_adjustable_wrench",
+      "kind": "standalone",
+      "min_m": [
+        -0.034,
+        -0.097,
+        0.0
+      ],
+      "max_m": [
+        0.034,
+        0.12,
+        0.035
+      ],
+      "size_m": [
+        0.068,
+        0.217,
+        0.035
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 1448,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | deep",
+        "BikeRepair | steel"
+      ]
+    },
+    "screwdriver": {
+      "collection": "BikeRepair_screwdriver",
+      "kind": "standalone",
+      "min_m": [
+        -0.022,
+        -0.086,
+        -0.002
+      ],
+      "max_m": [
+        0.022,
+        0.1335,
+        0.042
+      ],
+      "size_m": [
+        0.044,
+        0.2195,
+        0.044
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 2408,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | deep",
+        "BikeRepair | rust",
+        "BikeRepair | steel"
+      ]
+    },
+    "tyre_levers": {
+      "collection": "BikeRepair_tyre_levers",
+      "kind": "standalone",
+      "min_m": [
+        -0.0315,
+        -0.061,
+        0.001
+      ],
+      "max_m": [
+        0.0325,
+        0.086,
+        0.0324
+      ],
+      "size_m": [
+        0.064,
+        0.147,
+        0.0314
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 752,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | blue",
+        "BikeRepair | ochre"
+      ]
+    },
+    "pliers": {
+      "collection": "BikeRepair_pliers",
+      "kind": "standalone",
+      "min_m": [
+        -0.0625,
+        -0.1115,
+        -0.0
+      ],
+      "max_m": [
+        0.0625,
+        0.0693,
+        0.0325
+      ],
+      "size_m": [
+        0.125,
+        0.1808,
+        0.0325
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 2916,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | deep",
+        "BikeRepair | rust",
+        "BikeRepair | steel"
+      ]
+    },
+    "cleaning_brush": {
+      "collection": "BikeRepair_cleaning_brush",
+      "kind": "standalone",
+      "min_m": [
+        -0.023,
+        -0.095,
+        0.0
+      ],
+      "max_m": [
+        0.023,
+        0.095,
+        0.0495
+      ],
+      "size_m": [
+        0.046,
+        0.19,
+        0.0495
+      ],
+      "evaluated_parts": 10,
+      "evaluated_triangles": 1880,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | deep",
+        "BikeRepair | wood"
+      ]
+    },
+    "cloth": {
+      "collection": "BikeRepair_cloth",
+      "kind": "standalone",
+      "min_m": [
+        -0.1111,
+        -0.075,
+        0.0
+      ],
+      "max_m": [
+        0.105,
+        0.0832,
+        0.0599
+      ],
+      "size_m": [
+        0.2161,
+        0.1582,
+        0.0599
+      ],
+      "evaluated_parts": 8,
+      "evaluated_triangles": 712,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | clay",
+        "BikeRepair | fabric2"
+      ]
+    },
+    "hex_keys": {
+      "collection": "BikeRepair_hex_keys",
+      "kind": "standalone",
+      "min_m": [
+        -0.044,
+        -0.061,
+        0.0001
+      ],
+      "max_m": [
+        0.062,
+        0.0571,
+        0.01
+      ],
+      "size_m": [
+        0.106,
+        0.1181,
+        0.0099
+      ],
+      "evaluated_parts": 8,
+      "evaluated_triangles": 448,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | steel"
+      ]
+    },
+    "oil_bottle": {
+      "collection": "BikeRepair_oil_bottle",
+      "kind": "standalone",
+      "min_m": [
+        -0.036,
+        -0.0345,
+        0.0
+      ],
+      "max_m": [
+        0.036,
+        0.025,
+        0.183
+      ],
+      "size_m": [
+        0.072,
+        0.0595,
+        0.183
+      ],
+      "evaluated_parts": 5,
+      "evaluated_triangles": 2232,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | cream",
+        "BikeRepair | deep",
+        "BikeRepair | ochre",
+        "BikeRepair | teal"
+      ]
+    },
+    "patch_kit": {
+      "collection": "BikeRepair_patch_kit",
+      "kind": "standalone",
+      "min_m": [
+        -0.057,
+        -0.0395,
+        0.0
+      ],
+      "max_m": [
+        0.057,
+        0.0395,
+        0.0577
+      ],
+      "size_m": [
+        0.114,
+        0.079,
+        0.0577
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 1336,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | mint",
+        "BikeRepair | paper",
+        "BikeRepair | teal"
+      ]
+    },
+    "chain_loop": {
+      "collection": "BikeRepair_chain_loop",
+      "kind": "standalone",
+      "min_m": [
+        -0.0924,
+        -0.0924,
+        0.0
+      ],
+      "max_m": [
+        0.0924,
+        0.0924,
+        0.029
+      ],
+      "size_m": [
+        0.1848,
+        0.1848,
+        0.029
+      ],
+      "evaluated_parts": 48,
+      "evaluated_triangles": 16704,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | deep",
+        "BikeRepair | steel"
+      ]
+    },
+    "replacement_pedal": {
+      "collection": "BikeRepair_replacement_pedal",
+      "kind": "standalone",
+      "min_m": [
+        -0.124,
+        -0.048,
+        0.0
+      ],
+      "max_m": [
+        0.052,
+        0.048,
+        0.036
+      ],
+      "size_m": [
+        0.176,
+        0.096,
+        0.036
+      ],
+      "evaluated_parts": 8,
+      "evaluated_triangles": 1504,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | deep",
+        "BikeRepair | ochre",
+        "BikeRepair | rubber",
+        "BikeRepair | steel"
+      ]
+    },
+    "replacement_saddle": {
+      "collection": "BikeRepair_replacement_saddle",
+      "kind": "standalone",
+      "min_m": [
+        -0.141,
+        -0.0845,
+        0.0004
+      ],
+      "max_m": [
+        0.1275,
+        0.0845,
+        0.0975
+      ],
+      "size_m": [
+        0.2685,
+        0.169,
+        0.0971
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 1332,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | black",
+        "BikeRepair | steel"
+      ]
+    },
+    "basket": {
+      "collection": "BikeRepair_basket",
+      "kind": "standalone",
+      "min_m": [
+        -0.1564,
+        -0.1295,
+        0.0
+      ],
+      "max_m": [
+        0.1564,
+        0.1264,
+        0.33
+      ],
+      "size_m": [
+        0.3128,
+        0.2559,
+        0.33
+      ],
+      "evaluated_parts": 31,
+      "evaluated_triangles": 12892,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | teal",
+        "BikeRepair | wood"
+      ]
+    },
+    "shop_badge": {
+      "collection": "BikeRepair_shop_badge",
+      "kind": "standalone",
+      "min_m": [
+        -0.385,
+        -0.073,
+        0.0
+      ],
+      "max_m": [
+        0.385,
+        0.04,
+        0.48
+      ],
+      "size_m": [
+        0.77,
+        0.113,
+        0.48
+      ],
+      "evaluated_parts": 15,
+      "evaluated_triangles": 6924,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | cream",
+        "BikeRepair | deep",
+        "BikeRepair | teal"
+      ]
+    },
+    "a_frame_sign": {
+      "collection": "BikeRepair_a_frame_sign",
+      "kind": "standalone",
+      "min_m": [
+        -0.245,
+        -0.2374,
+        -0.0
+      ],
+      "max_m": [
+        0.245,
+        0.2308,
+        0.7575
+      ],
+      "size_m": [
+        0.49,
+        0.4682,
+        0.7575
+      ],
+      "evaluated_parts": 15,
+      "evaluated_triangles": 6084,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | cream",
+        "BikeRepair | deep",
+        "BikeRepair | mint",
+        "BikeRepair | steel",
+        "BikeRepair | wood"
+      ]
+    },
+    "wheel_parking": {
+      "collection": "BikeRepair_wheel_parking",
+      "kind": "standalone",
+      "min_m": [
+        -0.34,
+        -0.24,
+        0.0
+      ],
+      "max_m": [
+        0.34,
+        0.24,
+        0.4771
+      ],
+      "size_m": [
+        0.68,
+        0.48,
+        0.4771
+      ],
+      "evaluated_parts": 8,
+      "evaluated_triangles": 1136,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | deep",
+        "BikeRepair | steel",
+        "BikeRepair | teal"
+      ]
+    },
+    "window_panel": {
+      "collection": "BikeRepair_window_panel",
+      "kind": "standalone",
+      "min_m": [
+        -0.645,
+        -0.225,
+        -0.0
+      ],
+      "max_m": [
+        0.645,
+        0.06,
+        1.08
+      ],
+      "size_m": [
+        1.29,
+        0.285,
+        1.08
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 1316,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | blue",
+        "BikeRepair | cream",
+        "BikeRepair | wood"
+      ]
+    },
+    "room_shell": {
+      "collection": "BikeRepair_room_shell",
+      "kind": "standalone",
+      "min_m": [
+        -2.92,
+        -2.125,
+        -0.26
+      ],
+      "max_m": [
+        2.92,
+        2.145,
+        2.8375
+      ],
+      "size_m": [
+        5.84,
+        4.27,
+        3.0975
+      ],
+      "evaluated_parts": 139,
+      "evaluated_triangles": 26132,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | concrete",
+        "BikeRepair | cream",
+        "BikeRepair | mint",
+        "BikeRepair | wood"
+      ]
+    },
+    "toolboard_set": {
+      "collection": "BikeRepair_toolboard_set",
+      "kind": "composition",
+      "min_m": [
+        -0.695,
+        -0.1355,
+        0.0
+      ],
+      "max_m": [
+        0.695,
+        0.0435,
+        0.81
+      ],
+      "size_m": [
+        1.39,
+        0.179,
+        0.81
+      ],
+      "evaluated_parts": 246,
+      "evaluated_triangles": 36224,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | blue",
+        "BikeRepair | deep",
+        "BikeRepair | ivory",
+        "BikeRepair | ochre",
+        "BikeRepair | rust",
+        "BikeRepair | steel",
+        "BikeRepair | wood"
+      ]
+    },
+    "showcase_bicycle_repair_shop": {
+      "collection": "BikeRepair_showcase_bicycle_repair_shop",
+      "kind": "composition",
+      "min_m": [
+        -2.92,
+        -2.125,
+        -0.26
+      ],
+      "max_m": [
+        2.92,
+        2.145,
+        2.8375
+      ],
+      "size_m": [
+        5.84,
+        4.27,
+        3.0975
+      ],
+      "evaluated_parts": 1167,
+      "evaluated_triangles": 434908,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | black",
+        "BikeRepair | blue",
+        "BikeRepair | clay",
+        "BikeRepair | concrete",
+        "BikeRepair | cream",
+        "BikeRepair | deep",
+        "BikeRepair | fabric2",
+        "BikeRepair | ivory",
+        "BikeRepair | mint",
+        "BikeRepair | ochre",
+        "BikeRepair | paper",
+        "BikeRepair | rubber",
+        "BikeRepair | rust",
+        "BikeRepair | steel",
+        "BikeRepair | teal",
+        "BikeRepair | wood"
+      ]
+    },
+    "showcase_bicycle_repair_props": {
+      "collection": "BikeRepair_showcase_bicycle_repair_props",
+      "kind": "composition",
+      "min_m": [
+        -3.15,
+        -2.09,
+        -0.18
+      ],
+      "max_m": [
+        3.15,
+        2.09,
+        1.895
+      ],
+      "size_m": [
+        6.3,
+        4.18,
+        2.075
+      ],
+      "evaluated_parts": 707,
+      "evaluated_triangles": 212324,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "BikeRepair | black",
+        "BikeRepair | blue",
+        "BikeRepair | clay",
+        "BikeRepair | cream",
+        "BikeRepair | deep",
+        "BikeRepair | fabric2",
+        "BikeRepair | ivory",
+        "BikeRepair | mint",
+        "BikeRepair | ochre",
+        "BikeRepair | paper",
+        "BikeRepair | rubber",
+        "BikeRepair | rust",
+        "BikeRepair | steel",
+        "BikeRepair | teal",
+        "BikeRepair | wood"
+      ]
+    }
+  }
+}

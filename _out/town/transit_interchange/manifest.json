@@ -1,0 +1,1657 @@
+{
+  "name": "Cozy Stylized 3D - Town Transit Interchange",
+  "source": "src/transit_interchange.py",
+  "units": "metres",
+  "up": "+Z",
+  "planning": {
+    "grid_m": 10,
+    "lane_width_m": 6,
+    "road_top_m": 0.08,
+    "sidewalk_top_m": 0.18,
+    "front": "-Y",
+    "terminal": {
+      "bounds_xy_m": [
+        -15,
+        -10,
+        15,
+        10
+      ],
+      "through_lane_centers_x_m": [
+        -10,
+        0,
+        10
+      ],
+      "ports": [
+        {
+          "center_m": [
+            -10,
+            -10,
+            0.08
+          ],
+          "width_m": 6
+        },
+        {
+          "center_m": [
+            -10,
+            10,
+            0.08
+          ],
+          "width_m": 6
+        },
+        {
+          "center_m": [
+            0,
+            -10,
+            0.08
+          ],
+          "width_m": 6
+        },
+        {
+          "center_m": [
+            0,
+            10,
+            0.08
+          ],
+          "width_m": 6
+        },
+        {
+          "center_m": [
+            10,
+            -10,
+            0.08
+          ],
+          "width_m": 6
+        },
+        {
+          "center_m": [
+            10,
+            10,
+            0.08
+          ],
+          "width_m": 6
+        }
+      ],
+      "straight_bus_path_centerlines_x_m": [
+        -8.9,
+        1.1,
+        11.1
+      ],
+      "bus_heading": "-Y; existing +X passenger doors face adjacent raised platforms",
+      "pedestrian_platforms_x_m": [
+        [
+          -7,
+          -3
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "no_turn_radius_claim": true
+    },
+    "transfer": {
+      "bounds_xy_m": [
+        -10,
+        -10,
+        10,
+        10
+      ],
+      "ports": [
+        {
+          "center_m": [
+            -5,
+            -10,
+            0.08
+          ],
+          "width_m": 6
+        },
+        {
+          "center_m": [
+            -5,
+            10,
+            0.08
+          ],
+          "width_m": 6
+        },
+        {
+          "center_m": [
+            5,
+            -10,
+            0.08
+          ],
+          "width_m": 6
+        },
+        {
+          "center_m": [
+            5,
+            10,
+            0.08
+          ],
+          "width_m": 6
+        }
+      ],
+      "taxi_queue_centerline_x_m": -5,
+      "parking_straight_lane_centerlines_x_m": [
+        3.26,
+        6.7
+      ],
+      "pedestrian_platform_x_m": [
+        -2,
+        2
+      ],
+      "not_full_parking_lot": true
+    },
+    "limitations": "Straight labelled route envelopes only, no simulation of turning, reversing, boarding, ticketing, braking, legal road design, accessibility or traffic engineering. Paths need host-level network connection."
+  },
+  "reused_vehicles": {
+    "city_bus": {
+      "collection": "TownVehicle_city_bus",
+      "source": "_out/vehicles/vehicles.blend",
+      "counted_as_new_asset": false,
+      "min_m": [
+        -1.525,
+        -5.109,
+        -0.0
+      ],
+      "max_m": [
+        1.525,
+        5.0725,
+        3.498
+      ],
+      "size_m": [
+        3.05,
+        10.1815,
+        3.498
+      ],
+      "evaluated_parts": 252,
+      "evaluated_triangles": 92576,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | black",
+        "TownVehicle | cream",
+        "TownVehicle | deep",
+        "TownVehicle | headlamp",
+        "TownVehicle | indicator",
+        "TownVehicle | ivory",
+        "TownVehicle | mint",
+        "TownVehicle | navy",
+        "TownVehicle | ochre",
+        "TownVehicle | paint_sage",
+        "TownVehicle | paint_white",
+        "TownVehicle | rubber",
+        "TownVehicle | steel",
+        "TownVehicle | taillamp",
+        "TownVehicle | window"
+      ]
+    },
+    "compact_taxi": {
+      "collection": "TownVehicle_compact_taxi",
+      "source": "_out/vehicles/vehicles.blend",
+      "counted_as_new_asset": false,
+      "min_m": [
+        -0.99,
+        -2.07,
+        -0.0
+      ],
+      "max_m": [
+        0.99,
+        2.07,
+        1.755
+      ],
+      "size_m": [
+        1.98,
+        4.14,
+        1.755
+      ],
+      "evaluated_parts": 207,
+      "evaluated_triangles": 82324,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | black",
+        "TownVehicle | cream",
+        "TownVehicle | deep",
+        "TownVehicle | headlamp",
+        "TownVehicle | indicator",
+        "TownVehicle | ivory",
+        "TownVehicle | navy",
+        "TownVehicle | ochre",
+        "TownVehicle | paint_yellow",
+        "TownVehicle | rubber",
+        "TownVehicle | steel",
+        "TownVehicle | taillamp",
+        "TownVehicle | window"
+      ]
+    },
+    "city_car": {
+      "collection": "TownVehicle_city_car",
+      "source": "_out/vehicles/vehicles.blend",
+      "counted_as_new_asset": false,
+      "min_m": [
+        -0.99,
+        -2.07,
+        -0.0
+      ],
+      "max_m": [
+        0.99,
+        2.07,
+        1.57602
+      ],
+      "size_m": [
+        1.98,
+        4.14,
+        1.57602
+      ],
+      "evaluated_parts": 194,
+      "evaluated_triangles": 79880,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | black",
+        "TownVehicle | deep",
+        "TownVehicle | headlamp",
+        "TownVehicle | indicator",
+        "TownVehicle | ivory",
+        "TownVehicle | navy",
+        "TownVehicle | paint_blue",
+        "TownVehicle | rubber",
+        "TownVehicle | steel",
+        "TownVehicle | taillamp",
+        "TownVehicle | window"
+      ]
+    },
+    "cargo_bicycle": {
+      "collection": "TownVehicle_cargo_bicycle",
+      "source": "_out/vehicles/vehicles.blend",
+      "counted_as_new_asset": false,
+      "min_m": [
+        -0.315,
+        -1.33853,
+        0.0
+      ],
+      "max_m": [
+        0.315,
+        1.06853,
+        1.187
+      ],
+      "size_m": [
+        0.63,
+        2.40706,
+        1.187
+      ],
+      "evaluated_parts": 80,
+      "evaluated_triangles": 39000,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | black",
+        "TownVehicle | navy",
+        "TownVehicle | paint_blue",
+        "TownVehicle | rubber",
+        "TownVehicle | steel",
+        "TownVehicle | wood"
+      ]
+    },
+    "electric_scooter": {
+      "collection": "TownVehicle_electric_scooter",
+      "source": "_out/vehicles/vehicles.blend",
+      "counted_as_new_asset": false,
+      "min_m": [
+        -0.31,
+        -0.98267,
+        0.0
+      ],
+      "max_m": [
+        0.31,
+        0.98267,
+        1.204
+      ],
+      "size_m": [
+        0.62,
+        1.96533,
+        1.204
+      ],
+      "evaluated_parts": 66,
+      "evaluated_triangles": 34536,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | black",
+        "TownVehicle | deep",
+        "TownVehicle | headlamp",
+        "TownVehicle | navy",
+        "TownVehicle | paint_sage",
+        "TownVehicle | paint_white",
+        "TownVehicle | rubber",
+        "TownVehicle | steel",
+        "TownVehicle | taillamp"
+      ]
+    }
+  },
+  "assets": {
+    "station_nameboard": {
+      "collection": "transit_station_nameboard",
+      "description": "Long public terminal pictogram sign",
+      "category": "fixture",
+      "min_m": [
+        -0.925,
+        -0.0905,
+        0.0
+      ],
+      "max_m": [
+        0.925,
+        0.0425,
+        0.47
+      ],
+      "size_m": [
+        1.85,
+        0.133,
+        0.47
+      ],
+      "evaluated_parts": 8,
+      "evaluated_triangles": 3072,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - mintdeep",
+        "Transit - navymetal",
+        "Transit - offwhite",
+        "Transit - screenblue"
+      ]
+    },
+    "bay_marker_1": {
+      "collection": "transit_bay_marker_1",
+      "description": "Platform bay number-one dot marker and route panel",
+      "category": "fixture",
+      "min_m": [
+        -0.315,
+        -0.16,
+        0.0
+      ],
+      "max_m": [
+        0.315,
+        0.16,
+        2.475
+      ],
+      "size_m": [
+        0.63,
+        0.32,
+        2.475
+      ],
+      "evaluated_parts": 18,
+      "evaluated_triangles": 7080,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - metal",
+        "Transit - mintdeep",
+        "Transit - navymetal",
+        "Transit - offwhite",
+        "Transit - screenblue",
+        "Transit - yellow"
+      ]
+    },
+    "bay_marker_2": {
+      "collection": "transit_bay_marker_2",
+      "description": "Platform bay number-two dot marker",
+      "category": "variant",
+      "min_m": [
+        -0.315,
+        -0.16,
+        0.0
+      ],
+      "max_m": [
+        0.315,
+        0.16,
+        2.475
+      ],
+      "size_m": [
+        0.63,
+        0.32,
+        2.475
+      ],
+      "evaluated_parts": 19,
+      "evaluated_triangles": 7716,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - metal",
+        "Transit - mintdeep",
+        "Transit - navymetal",
+        "Transit - offwhite",
+        "Transit - screenblue",
+        "Transit - yellow"
+      ]
+    },
+    "bay_marker_3": {
+      "collection": "transit_bay_marker_3",
+      "description": "Platform bay number-three dot marker",
+      "category": "variant",
+      "min_m": [
+        -0.315,
+        -0.16,
+        0.0
+      ],
+      "max_m": [
+        0.315,
+        0.16,
+        2.475
+      ],
+      "size_m": [
+        0.63,
+        0.32,
+        2.475
+      ],
+      "evaluated_parts": 20,
+      "evaluated_triangles": 8352,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - metal",
+        "Transit - mintdeep",
+        "Transit - navymetal",
+        "Transit - offwhite",
+        "Transit - screenblue",
+        "Transit - yellow"
+      ]
+    },
+    "platform_canopy": {
+      "collection": "transit_platform_canopy",
+      "description": "Long linear terminal passenger platform canopy",
+      "category": "fixture",
+      "min_m": [
+        -0.89,
+        -3.51,
+        0.0
+      ],
+      "max_m": [
+        0.89,
+        3.51,
+        2.76
+      ],
+      "size_m": [
+        1.78,
+        7.02,
+        2.76
+      ],
+      "evaluated_parts": 23,
+      "evaluated_triangles": 6900,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - lamp",
+        "Transit - metal",
+        "Transit - navymetal",
+        "Transit - roof",
+        "Transit - wood"
+      ]
+    },
+    "depot_bench": {
+      "collection": "transit_depot_bench",
+      "description": "Warm depot bench with individual armrests",
+      "category": "furniture",
+      "min_m": [
+        -0.95,
+        -0.21,
+        0.0
+      ],
+      "max_m": [
+        0.95,
+        0.212,
+        0.93
+      ],
+      "size_m": [
+        1.9,
+        0.422,
+        0.93
+      ],
+      "evaluated_parts": 12,
+      "evaluated_triangles": 5280,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - lightwood",
+        "Transit - metal",
+        "Transit - mintdeep",
+        "Transit - wood"
+      ]
+    },
+    "glass_windbreak": {
+      "collection": "transit_glass_windbreak",
+      "description": "Transparent modular windbreak",
+      "category": "fixture",
+      "min_m": [
+        -0.86,
+        -0.075,
+        0.0
+      ],
+      "max_m": [
+        0.86,
+        0.075,
+        1.9865
+      ],
+      "size_m": [
+        1.72,
+        0.15,
+        1.9865
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 1800,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - metal",
+        "Transit - mintdeep",
+        "Transit - transparent windbreak"
+      ]
+    },
+    "platform_wait_set": {
+      "collection": "transit_platform_wait_set",
+      "description": "Complete narrow seven-metre waiting platform roof and benches",
+      "category": "composition",
+      "min_m": [
+        -0.89,
+        -3.51,
+        0.0
+      ],
+      "max_m": [
+        0.89,
+        3.51,
+        2.76
+      ],
+      "size_m": [
+        1.78,
+        7.02,
+        2.76
+      ],
+      "evaluated_parts": 77,
+      "evaluated_triangles": 28140,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - lamp",
+        "Transit - lightwood",
+        "Transit - metal",
+        "Transit - mintdeep",
+        "Transit - navymetal",
+        "Transit - roof",
+        "Transit - transparent windbreak",
+        "Transit - wood"
+      ]
+    },
+    "route_board": {
+      "collection": "transit_route_board",
+      "description": "Freestanding schematic transit wayfinding board",
+      "category": "fixture",
+      "min_m": [
+        -0.395,
+        -0.16,
+        0.0
+      ],
+      "max_m": [
+        0.395,
+        0.16,
+        1.8
+      ],
+      "size_m": [
+        0.79,
+        0.32,
+        1.8
+      ],
+      "evaluated_parts": 17,
+      "evaluated_triangles": 8124,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - bluegrey",
+        "Transit - metal",
+        "Transit - mintdeep",
+        "Transit - offwhite",
+        "Transit - yellow"
+      ]
+    },
+    "ticket_machine": {
+      "collection": "transit_ticket_machine",
+      "description": "Static transit ticket machine visual prop",
+      "category": "fixture",
+      "min_m": [
+        -0.235,
+        -0.274,
+        0.0
+      ],
+      "max_m": [
+        0.235,
+        0.215,
+        1.72
+      ],
+      "size_m": [
+        0.47,
+        0.489,
+        1.72
+      ],
+      "evaluated_parts": 12,
+      "evaluated_triangles": 4272,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - mintdeep",
+        "Transit - mintlight",
+        "Transit - navymetal",
+        "Transit - offwhite",
+        "Transit - screenblue"
+      ]
+    },
+    "station_office": {
+      "collection": "transit_station_office",
+      "description": "Compact station operations booth with side opening",
+      "category": "module",
+      "min_m": [
+        -1.085,
+        -1.51,
+        0.0
+      ],
+      "max_m": [
+        1.085,
+        1.245,
+        3.1042
+      ],
+      "size_m": [
+        2.17,
+        2.755,
+        3.1042
+      ],
+      "evaluated_parts": 24,
+      "evaluated_triangles": 7872,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - lightwood",
+        "Transit - mintdeep",
+        "Transit - mintlight",
+        "Transit - navymetal",
+        "Transit - offwhite",
+        "Transit - roof",
+        "Transit - screenblue",
+        "Transit - wall",
+        "Transit - wood"
+      ]
+    },
+    "station_bin": {
+      "collection": "transit_station_bin",
+      "description": "Transit public waste bin",
+      "category": "prop",
+      "min_m": [
+        -0.23,
+        -0.2295,
+        0.0
+      ],
+      "max_m": [
+        0.23,
+        0.22,
+        0.938
+      ],
+      "size_m": [
+        0.46,
+        0.4495,
+        0.938
+      ],
+      "evaluated_parts": 5,
+      "evaluated_triangles": 1500,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - darkleaf",
+        "Transit - mintdeep",
+        "Transit - navymetal",
+        "Transit - offwhite",
+        "Transit - waste"
+      ]
+    },
+    "lamppost": {
+      "collection": "transit_lamppost",
+      "description": "Dual head area lighting mast",
+      "category": "fixture",
+      "min_m": [
+        -0.785,
+        -0.14,
+        0.0
+      ],
+      "max_m": [
+        0.785,
+        0.14,
+        3.4425
+      ],
+      "size_m": [
+        1.57,
+        0.28,
+        3.4425
+      ],
+      "evaluated_parts": 8,
+      "evaluated_triangles": 3744,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - lamp",
+        "Transit - metal",
+        "Transit - navymetal"
+      ]
+    },
+    "platform_bollard": {
+      "collection": "transit_platform_bollard",
+      "description": "Platform boundary bollard",
+      "category": "fixture",
+      "min_m": [
+        -0.12,
+        -0.12,
+        0.0
+      ],
+      "max_m": [
+        0.12,
+        0.12,
+        0.8
+      ],
+      "size_m": [
+        0.24,
+        0.24,
+        0.8
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 1908,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - mintdeep",
+        "Transit - offwhite"
+      ]
+    },
+    "planter": {
+      "collection": "transit_planter",
+      "description": "Small compact plaza planter",
+      "category": "prop",
+      "min_m": [
+        -0.42,
+        -0.26,
+        0.0
+      ],
+      "max_m": [
+        0.42,
+        0.26,
+        0.78106
+      ],
+      "size_m": [
+        0.84,
+        0.52,
+        0.78106
+      ],
+      "evaluated_parts": 29,
+      "evaluated_triangles": 17280,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - darkleaf",
+        "Transit - green",
+        "Transit - green2",
+        "Transit - lightwood",
+        "Transit - soil",
+        "Transit - wood"
+      ]
+    },
+    "taxi_sign": {
+      "collection": "transit_taxi_sign",
+      "description": "Taxi rank marker with original pictogram",
+      "category": "fixture",
+      "min_m": [
+        -0.33,
+        -0.16,
+        0.0
+      ],
+      "max_m": [
+        0.33,
+        0.16,
+        2.45
+      ],
+      "size_m": [
+        0.66,
+        0.32,
+        2.45
+      ],
+      "evaluated_parts": 12,
+      "evaluated_triangles": 4944,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - metal",
+        "Transit - mintdeep",
+        "Transit - navymetal",
+        "Transit - offwhite",
+        "Transit - yellow"
+      ]
+    },
+    "cycle_sign": {
+      "collection": "transit_cycle_sign",
+      "description": "Cycle parking marker",
+      "category": "fixture",
+      "min_m": [
+        -0.295,
+        -0.16,
+        0.0
+      ],
+      "max_m": [
+        0.295,
+        0.16,
+        2.36
+      ],
+      "size_m": [
+        0.59,
+        0.32,
+        2.36
+      ],
+      "evaluated_parts": 12,
+      "evaluated_triangles": 6808,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - metal",
+        "Transit - mintdeep",
+        "Transit - offwhite"
+      ]
+    },
+    "parking_sign": {
+      "collection": "transit_parking_sign",
+      "description": "Parking access pictogram marker",
+      "category": "fixture",
+      "min_m": [
+        -0.39,
+        -0.16,
+        0.0
+      ],
+      "max_m": [
+        0.39,
+        0.16,
+        2.9412
+      ],
+      "size_m": [
+        0.78,
+        0.32,
+        2.9412
+      ],
+      "evaluated_parts": 10,
+      "evaluated_triangles": 5016,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - metal",
+        "Transit - navymetal",
+        "Transit - offwhite",
+        "Transit - yellow"
+      ]
+    },
+    "bike_shed": {
+      "collection": "transit_bike_shed",
+      "description": "Open cycle-parking canopy",
+      "category": "module",
+      "min_m": [
+        -2.48,
+        -1.311,
+        0.0
+      ],
+      "max_m": [
+        2.48,
+        1.275,
+        2.42
+      ],
+      "size_m": [
+        4.96,
+        2.586,
+        2.42
+      ],
+      "evaluated_parts": 25,
+      "evaluated_triangles": 10036,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - metal",
+        "Transit - mintdeep",
+        "Transit - offwhite",
+        "Transit - roof",
+        "Transit - wood"
+      ]
+    },
+    "bike_loop": {
+      "collection": "transit_bike_loop",
+      "description": "Independent inverted-U bicycle rack support",
+      "category": "fixture",
+      "min_m": [
+        -0.315,
+        -0.08,
+        0.0
+      ],
+      "max_m": [
+        0.315,
+        0.08,
+        0.90418
+      ],
+      "size_m": [
+        0.63,
+        0.16,
+        0.90418
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 932,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - metal",
+        "Transit - navymetal"
+      ]
+    },
+    "rack_group": {
+      "collection": "transit_rack_group",
+      "description": "Four rack support loops on mounting rail",
+      "category": "composition",
+      "min_m": [
+        -1.965,
+        -0.08,
+        0.0
+      ],
+      "max_m": [
+        1.965,
+        0.08,
+        0.99418
+      ],
+      "size_m": [
+        3.93,
+        0.16,
+        0.99418
+      ],
+      "evaluated_parts": 13,
+      "evaluated_triangles": 4028,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - metal",
+        "Transit - mintdeep",
+        "Transit - navymetal"
+      ]
+    },
+    "taxi_shelter": {
+      "collection": "transit_taxi_shelter",
+      "description": "Distinct short taxi waiting canopy and bench",
+      "category": "module",
+      "min_m": [
+        -1.76,
+        -0.8725,
+        0.0
+      ],
+      "max_m": [
+        1.76,
+        0.82,
+        2.73
+      ],
+      "size_m": [
+        3.52,
+        1.6925,
+        2.73
+      ],
+      "evaluated_parts": 17,
+      "evaluated_triangles": 5772,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - lightwood",
+        "Transit - mintdeep",
+        "Transit - mintlight",
+        "Transit - navymetal",
+        "Transit - offwhite",
+        "Transit - wood",
+        "Transit - yellow"
+      ]
+    },
+    "median_island": {
+      "collection": "transit_median_island",
+      "description": "Narrow gate median curb base",
+      "category": "module",
+      "min_m": [
+        -0.55,
+        -1.93,
+        0.0
+      ],
+      "max_m": [
+        0.55,
+        1.93,
+        0.1245
+      ],
+      "size_m": [
+        1.1,
+        3.86,
+        0.1245
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 900,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - curb",
+        "Transit - yellow"
+      ]
+    },
+    "raised_barrier": {
+      "collection": "transit_raised_barrier",
+      "description": "Parking barrier in static raised-open position",
+      "category": "fixture",
+      "min_m": [
+        -0.175,
+        -0.26,
+        0.0
+      ],
+      "max_m": [
+        0.175,
+        0.18,
+        2.95
+      ],
+      "size_m": [
+        0.35,
+        0.44,
+        2.95
+      ],
+      "evaluated_parts": 10,
+      "evaluated_triangles": 3336,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - berry",
+        "Transit - metal",
+        "Transit - mintdeep",
+        "Transit - navymetal",
+        "Transit - offwhite",
+        "Transit - yellow"
+      ]
+    },
+    "card_reader": {
+      "collection": "transit_card_reader",
+      "description": "Static parking ticket card-reader pedestal",
+      "category": "fixture",
+      "min_m": [
+        -0.17,
+        -0.17123,
+        0.0
+      ],
+      "max_m": [
+        0.17,
+        0.15952,
+        1.24642
+      ],
+      "size_m": [
+        0.34,
+        0.33075,
+        1.24642
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 1200,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - mintlight",
+        "Transit - navymetal",
+        "Transit - offwhite"
+      ]
+    },
+    "attendant_pod": {
+      "collection": "transit_attendant_pod",
+      "description": "Narrow parking control booth",
+      "category": "module",
+      "min_m": [
+        -0.665,
+        -0.83,
+        0.0
+      ],
+      "max_m": [
+        0.575,
+        0.83,
+        2.15
+      ],
+      "size_m": [
+        1.24,
+        1.66,
+        2.15
+      ],
+      "evaluated_parts": 17,
+      "evaluated_triangles": 5100,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - lightwood",
+        "Transit - mintdeep",
+        "Transit - mintlight",
+        "Transit - offwhite",
+        "Transit - roof",
+        "Transit - screenblue",
+        "Transit - wood"
+      ]
+    },
+    "gate_set": {
+      "collection": "transit_gate_set",
+      "description": "Raised pair of open barriers and median reader hardware",
+      "category": "composition",
+      "min_m": [
+        -0.55,
+        -1.93,
+        0.0
+      ],
+      "max_m": [
+        0.55,
+        1.93,
+        3.06
+      ],
+      "size_m": [
+        1.1,
+        3.86,
+        3.06
+      ],
+      "evaluated_parts": 31,
+      "evaluated_triangles": 9972,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - berry",
+        "Transit - curb",
+        "Transit - metal",
+        "Transit - mintdeep",
+        "Transit - mintlight",
+        "Transit - navymetal",
+        "Transit - offwhite",
+        "Transit - yellow"
+      ]
+    },
+    "pod_set": {
+      "collection": "transit_pod_set",
+      "description": "Parking entry booth and information marker",
+      "category": "composition",
+      "min_m": [
+        -0.665,
+        -1.45,
+        0.0
+      ],
+      "max_m": [
+        0.575,
+        1.45,
+        3.0512
+      ],
+      "size_m": [
+        1.24,
+        2.9,
+        3.0512
+      ],
+      "evaluated_parts": 28,
+      "evaluated_triangles": 10416,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - curb",
+        "Transit - lightwood",
+        "Transit - metal",
+        "Transit - mintdeep",
+        "Transit - mintlight",
+        "Transit - navymetal",
+        "Transit - offwhite",
+        "Transit - roof",
+        "Transit - screenblue",
+        "Transit - wood",
+        "Transit - yellow"
+      ]
+    },
+    "taxi_bay_mark": {
+      "collection": "transit_taxi_bay_mark",
+      "description": "Independent taxi-rank asphalt markings",
+      "category": "fixture",
+      "min_m": [
+        -1.325,
+        -2.438,
+        0.0
+      ],
+      "max_m": [
+        1.325,
+        2.438,
+        0.004
+      ],
+      "size_m": [
+        2.65,
+        4.876,
+        0.004
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 48,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - amber"
+      ]
+    },
+    "bus_bay_mark": {
+      "collection": "transit_bus_bay_mark",
+      "description": "Independent long terminal bay markings",
+      "category": "fixture",
+      "min_m": [
+        -1.866,
+        -5.85,
+        0.0
+      ],
+      "max_m": [
+        1.866,
+        5.85,
+        0.004
+      ],
+      "size_m": [
+        3.732,
+        11.7,
+        0.004
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 84,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - amber",
+        "Transit - mark"
+      ]
+    },
+    "tactile_strip": {
+      "collection": "transit_tactile_strip",
+      "description": "Static dotted tactile platform cue",
+      "category": "fixture",
+      "min_m": [
+        -0.23,
+        -0.6,
+        0.0
+      ],
+      "max_m": [
+        0.23,
+        0.6,
+        0.052
+      ],
+      "size_m": [
+        0.46,
+        1.2,
+        0.052
+      ],
+      "evaluated_parts": 22,
+      "evaluated_triangles": 13656,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - yellow"
+      ]
+    },
+    "road_arrow": {
+      "collection": "transit_road_arrow",
+      "description": "Directional paint graphic",
+      "category": "fixture",
+      "min_m": [
+        -0.24,
+        -0.72,
+        0.004
+      ],
+      "max_m": [
+        0.24,
+        0.63,
+        0.004
+      ],
+      "size_m": [
+        0.48,
+        1.35,
+        0.0
+      ],
+      "evaluated_parts": 1,
+      "evaluated_triangles": 5,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - mark"
+      ]
+    },
+    "depot_lot": {
+      "collection": "transit_depot_lot",
+      "description": "30x20m city terminal grid, 3 aligned 6m north/south lanes",
+      "category": "module",
+      "min_m": [
+        -15.0,
+        -10.0,
+        0.0
+      ],
+      "max_m": [
+        15.0,
+        10.0,
+        0.182
+      ],
+      "size_m": [
+        30.0,
+        20.0,
+        0.182
+      ],
+      "evaluated_parts": 75,
+      "evaluated_triangles": 858,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - amber",
+        "Transit - gutter",
+        "Transit - ivory",
+        "Transit - lane",
+        "Transit - mark",
+        "Transit - pave2"
+      ]
+    },
+    "transfer_lot": {
+      "collection": "transit_transfer_lot",
+      "description": "20x20m transfer plot, 2 aligned 6m north/south lanes",
+      "category": "module",
+      "min_m": [
+        -10.0,
+        -10.0,
+        0.0
+      ],
+      "max_m": [
+        10.0,
+        10.0,
+        0.182
+      ],
+      "size_m": [
+        20.0,
+        20.0,
+        0.182
+      ],
+      "evaluated_parts": 60,
+      "evaluated_triangles": 692,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - amber",
+        "Transit - gutter",
+        "Transit - ivory",
+        "Transit - lane",
+        "Transit - mark",
+        "Transit - pave2"
+      ]
+    },
+    "depot_base": {
+      "collection": "transit_depot_base",
+      "description": "Vehicle-free depot facility with three through-lane boarding positions",
+      "category": "composition",
+      "min_m": [
+        -15.0,
+        -10.0,
+        0.0
+      ],
+      "max_m": [
+        15.0,
+        10.0,
+        3.6225
+      ],
+      "size_m": [
+        30.0,
+        20.0,
+        3.6225
+      ],
+      "evaluated_parts": 664,
+      "evaluated_triangles": 282750,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - amber",
+        "Transit - bluegrey",
+        "Transit - darkleaf",
+        "Transit - green",
+        "Transit - green2",
+        "Transit - gutter",
+        "Transit - ivory",
+        "Transit - lamp",
+        "Transit - lane",
+        "Transit - lightwood",
+        "Transit - mark",
+        "Transit - metal",
+        "Transit - mintdeep",
+        "Transit - mintlight",
+        "Transit - navymetal",
+        "Transit - offwhite",
+        "Transit - pave2",
+        "Transit - roof",
+        "Transit - screenblue",
+        "Transit - soil",
+        "Transit - transparent windbreak",
+        "Transit - wall",
+        "Transit - waste",
+        "Transit - wood",
+        "Transit - yellow"
+      ]
+    },
+    "transfer_base": {
+      "collection": "transit_transfer_base",
+      "description": "Vehicle-free taxi/cycle/parking-entry facility",
+      "category": "composition",
+      "min_m": [
+        -10.0,
+        -10.0,
+        0.0
+      ],
+      "max_m": [
+        10.0,
+        10.0,
+        3.6225
+      ],
+      "size_m": [
+        20.0,
+        20.0,
+        3.6225
+      ],
+      "evaluated_parts": 329,
+      "evaluated_triangles": 128100,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - amber",
+        "Transit - berry",
+        "Transit - bluegrey",
+        "Transit - curb",
+        "Transit - darkleaf",
+        "Transit - green",
+        "Transit - green2",
+        "Transit - gutter",
+        "Transit - ivory",
+        "Transit - lamp",
+        "Transit - lane",
+        "Transit - lightwood",
+        "Transit - mark",
+        "Transit - metal",
+        "Transit - mintdeep",
+        "Transit - mintlight",
+        "Transit - navymetal",
+        "Transit - offwhite",
+        "Transit - pave2",
+        "Transit - roof",
+        "Transit - screenblue",
+        "Transit - soil",
+        "Transit - waste",
+        "Transit - wood",
+        "Transit - yellow"
+      ]
+    },
+    "depot_showcase": {
+      "collection": "transit_depot_showcase",
+      "description": "City bus terminal 3 bays with two reused sample buses",
+      "category": "showcase",
+      "min_m": [
+        -15.0,
+        -10.0,
+        0.0
+      ],
+      "max_m": [
+        15.0,
+        10.0,
+        3.6225
+      ],
+      "size_m": [
+        30.0,
+        20.0,
+        3.6225
+      ],
+      "evaluated_parts": 1168,
+      "evaluated_triangles": 467902,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | black",
+        "TownVehicle | cream",
+        "TownVehicle | deep",
+        "TownVehicle | headlamp",
+        "TownVehicle | indicator",
+        "TownVehicle | ivory",
+        "TownVehicle | mint",
+        "TownVehicle | navy",
+        "TownVehicle | ochre",
+        "TownVehicle | paint_sage",
+        "TownVehicle | paint_white",
+        "TownVehicle | rubber",
+        "TownVehicle | steel",
+        "TownVehicle | taillamp",
+        "TownVehicle | window",
+        "Transit - amber",
+        "Transit - bluegrey",
+        "Transit - darkleaf",
+        "Transit - green",
+        "Transit - green2",
+        "Transit - gutter",
+        "Transit - ivory",
+        "Transit - lamp",
+        "Transit - lane",
+        "Transit - lightwood",
+        "Transit - mark",
+        "Transit - metal",
+        "Transit - mintdeep",
+        "Transit - mintlight",
+        "Transit - navymetal",
+        "Transit - offwhite",
+        "Transit - pave2",
+        "Transit - roof",
+        "Transit - screenblue",
+        "Transit - soil",
+        "Transit - transparent windbreak",
+        "Transit - wall",
+        "Transit - waste",
+        "Transit - wood",
+        "Transit - yellow"
+      ]
+    },
+    "transfer_showcase": {
+      "collection": "transit_transfer_showcase",
+      "description": "Taxi rank, bicycle shelter and parking-entry demonstration with reused vehicles",
+      "category": "showcase",
+      "min_m": [
+        -10.0,
+        -10.0,
+        0.0
+      ],
+      "max_m": [
+        10.0,
+        10.0,
+        3.6225
+      ],
+      "size_m": [
+        20.0,
+        20.0,
+        3.6225
+      ],
+      "evaluated_parts": 1357,
+      "evaluated_triangles": 565044,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "TownVehicle | black",
+        "TownVehicle | cream",
+        "TownVehicle | deep",
+        "TownVehicle | headlamp",
+        "TownVehicle | indicator",
+        "TownVehicle | ivory",
+        "TownVehicle | navy",
+        "TownVehicle | ochre",
+        "TownVehicle | paint_blue",
+        "TownVehicle | paint_sage",
+        "TownVehicle | paint_white",
+        "TownVehicle | paint_yellow",
+        "TownVehicle | rubber",
+        "TownVehicle | steel",
+        "TownVehicle | taillamp",
+        "TownVehicle | window",
+        "TownVehicle | wood",
+        "Transit - amber",
+        "Transit - berry",
+        "Transit - bluegrey",
+        "Transit - curb",
+        "Transit - darkleaf",
+        "Transit - green",
+        "Transit - green2",
+        "Transit - gutter",
+        "Transit - ivory",
+        "Transit - lamp",
+        "Transit - lane",
+        "Transit - lightwood",
+        "Transit - mark",
+        "Transit - metal",
+        "Transit - mintdeep",
+        "Transit - mintlight",
+        "Transit - navymetal",
+        "Transit - offwhite",
+        "Transit - pave2",
+        "Transit - roof",
+        "Transit - screenblue",
+        "Transit - soil",
+        "Transit - waste",
+        "Transit - wood",
+        "Transit - yellow"
+      ]
+    },
+    "catalog": {
+      "collection": "transit_catalog",
+      "description": "Transit facility component catalog",
+      "category": "showcase",
+      "min_m": [
+        -6.0,
+        -4.0,
+        -0.155
+      ],
+      "max_m": [
+        6.0,
+        4.0,
+        3.1042
+      ],
+      "size_m": [
+        12.0,
+        8.0,
+        3.2592
+      ],
+      "evaluated_parts": 217,
+      "evaluated_triangles": 78084,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit - berry",
+        "Transit - bluegrey",
+        "Transit - curb",
+        "Transit - darkleaf",
+        "Transit - lamp",
+        "Transit - lightwood",
+        "Transit - metal",
+        "Transit - mintdeep",
+        "Transit - mintlight",
+        "Transit - navymetal",
+        "Transit - offwhite",
+        "Transit - roof",
+        "Transit - screenblue",
+        "Transit - wall",
+        "Transit - waste",
+        "Transit - wood",
+        "Transit - yellow"
+      ]
+    }
+  }
+}

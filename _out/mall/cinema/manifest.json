@@ -1,0 +1,932 @@
+{
+  "units": "m",
+  "source": "src/cinema.py",
+  "assets": [
+    {
+      "name": "Cinema | Brick cinema seat",
+      "category": "component",
+      "description": "Individual cushioned cinema seat, +Y facing with curved molded supports and cupholders.",
+      "objects_direct": 17,
+      "expanded_meshes": 17,
+      "expanded_faces": 674,
+      "bounds_m": [
+        [
+          -0.326,
+          -0.2828,
+          0.0
+        ],
+        [
+          0.326,
+          0.334,
+          1.0552
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Sage cinema seat",
+      "category": "variant",
+      "description": "Sage upholstered cinema seat material version.",
+      "objects_direct": 17,
+      "expanded_meshes": 17,
+      "expanded_faces": 674,
+      "bounds_m": [
+        [
+          -0.326,
+          -0.2828,
+          0.0
+        ],
+        [
+          0.326,
+          0.334,
+          1.0552
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Four-seat row",
+      "category": "composition",
+      "description": "Four separately editable cinema seats arranged at 0.67 m pitch.",
+      "objects_direct": 4,
+      "expanded_meshes": 68,
+      "expanded_faces": 2696,
+      "bounds_m": [
+        [
+          -1.331,
+          -0.2828,
+          0.0
+        ],
+        [
+          1.331,
+          0.334,
+          1.0552
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Aisle edge lamp",
+      "category": "component",
+      "description": "Low amber rectangular guide light in dark recessed housing.",
+      "objects_direct": 2,
+      "expanded_meshes": 2,
+      "expanded_faces": 12,
+      "bounds_m": [
+        [
+          -0.1,
+          -0.0345,
+          0.0
+        ],
+        [
+          0.1,
+          0.0275,
+          0.09
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Stair nosing module",
+      "category": "component",
+      "description": "Warm textured stair nosing with a thin amber guide strip.",
+      "objects_direct": 2,
+      "expanded_meshes": 2,
+      "expanded_faces": 12,
+      "bounds_m": [
+        [
+          -0.575,
+          -0.039,
+          0.0
+        ],
+        [
+          0.575,
+          0.035,
+          0.036
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Raised row platform",
+      "category": "component",
+      "description": "Modular 1.25 m deep auditorium row floor panel, nominal 0.18 m rise.",
+      "objects_direct": 2,
+      "expanded_meshes": 2,
+      "expanded_faces": 12,
+      "bounds_m": [
+        [
+          -1.59,
+          -0.625,
+          0.0
+        ],
+        [
+          1.59,
+          0.633,
+          0.185
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Acoustic wall panel",
+      "category": "component",
+      "description": "Soft fabric acoustic panel with fine vertical recessed battens.",
+      "objects_direct": 9,
+      "expanded_meshes": 9,
+      "expanded_faces": 54,
+      "bounds_m": [
+        [
+          -0.44,
+          -0.07,
+          0.0
+        ],
+        [
+          0.44,
+          0.045,
+          1.54
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Diamond acoustic panel",
+      "category": "variant",
+      "description": "Textured alternate wall acoustic panel with original simple diamond embossing.",
+      "objects_direct": 14,
+      "expanded_meshes": 14,
+      "expanded_faces": 84,
+      "bounds_m": [
+        [
+          -0.44,
+          -0.075,
+          0.0
+        ],
+        [
+          0.44,
+          0.045,
+          1.54
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Cinema screen",
+      "category": "component",
+      "description": "Large rectangular matte cinema screen with dark border, no reproduced movie content.",
+      "objects_direct": 6,
+      "expanded_meshes": 6,
+      "expanded_faces": 36,
+      "bounds_m": [
+        [
+          -2.875,
+          -0.104,
+          0.0
+        ],
+        [
+          2.875,
+          0.06,
+          2.76
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Cinema curtain",
+      "category": "component",
+      "description": "Vertical gathered dark muted terracotta theatre curtain module.",
+      "objects_direct": 2,
+      "expanded_meshes": 2,
+      "expanded_faces": 446,
+      "bounds_m": [
+        [
+          -0.365,
+          -0.071,
+          0.0
+        ],
+        [
+          0.365,
+          0.071,
+          2.6275
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Ceiling projector",
+      "category": "component",
+      "description": "Static visual representation of a compact cinema projector on a mounting bracket.",
+      "objects_direct": 12,
+      "expanded_meshes": 12,
+      "expanded_faces": 554,
+      "bounds_m": [
+        [
+          -0.215,
+          -0.1695,
+          0.0175
+        ],
+        [
+          0.215,
+          0.241,
+          0.275
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Wall sconce",
+      "category": "component",
+      "description": "Rounded shaded cinema wall lamp with amber diffuser.",
+      "objects_direct": 3,
+      "expanded_meshes": 3,
+      "expanded_faces": 18,
+      "bounds_m": [
+        [
+          -0.0775,
+          -0.101,
+          0.0025
+        ],
+        [
+          0.0775,
+          0.0185,
+          0.2375
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Exit double door",
+      "category": "component",
+      "description": "Generic closed double-door assembly, recessed windows and horizontal push bars.",
+      "objects_direct": 11,
+      "expanded_meshes": 11,
+      "expanded_faces": 66,
+      "bounds_m": [
+        [
+          -0.72,
+          -0.1425,
+          0.0
+        ],
+        [
+          0.72,
+          0.075,
+          2.2
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Generic exit marker",
+      "category": "component",
+      "description": "Simple original opening-door and arrow sign, no font or real-site label.",
+      "objects_direct": 7,
+      "expanded_meshes": 7,
+      "expanded_faces": 37,
+      "bounds_m": [
+        [
+          -0.185,
+          -0.042,
+          0.0
+        ],
+        [
+          0.185,
+          0.0275,
+          0.19
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Poster evening mountains",
+      "category": "component",
+      "description": "Original geometric printed artwork, no films/marks/typeface.",
+      "objects_direct": 7,
+      "expanded_meshes": 7,
+      "expanded_faces": 143,
+      "bounds_m": [
+        [
+          -0.295,
+          -0.0435,
+          0.0
+        ],
+        [
+          0.295,
+          0.0235,
+          0.8
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Poster colored circles",
+      "category": "variant",
+      "description": "Original geometric printed artwork, no films/marks/typeface.",
+      "objects_direct": 8,
+      "expanded_meshes": 8,
+      "expanded_faces": 396,
+      "bounds_m": [
+        [
+          -0.295,
+          -0.044,
+          0.0
+        ],
+        [
+          0.295,
+          0.0235,
+          0.8
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Poster abstract night sky",
+      "category": "variant",
+      "description": "Original geometric printed artwork, no films/marks/typeface.",
+      "objects_direct": 12,
+      "expanded_meshes": 12,
+      "expanded_faces": 188,
+      "bounds_m": [
+        [
+          -0.295,
+          -0.044,
+          0.0
+        ],
+        [
+          0.295,
+          0.0235,
+          0.8
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Freestanding poster frame",
+      "category": "component",
+      "description": "Portable poster display A-frame with wood feet and dark frame.",
+      "objects_direct": 6,
+      "expanded_meshes": 6,
+      "expanded_faces": 36,
+      "bounds_m": [
+        [
+          -0.365,
+          -0.104,
+          -0.0064
+        ],
+        [
+          0.365,
+          0.3612,
+          1.29
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Lobby poster display",
+      "category": "composition",
+      "description": "Original mounted geometric poster on portable wood A-frame.",
+      "objects_direct": 2,
+      "expanded_meshes": 13,
+      "expanded_faces": 179,
+      "bounds_m": [
+        [
+          -0.365,
+          -0.104,
+          -0.0064
+        ],
+        [
+          0.365,
+          0.3612,
+          1.29
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Ticket kiosk",
+      "category": "component",
+      "description": "Free-standing ticket purchase kiosk visual prop with a slanted touchscreen.",
+      "objects_direct": 10,
+      "expanded_meshes": 10,
+      "expanded_faces": 60,
+      "bounds_m": [
+        [
+          -0.26,
+          -0.24,
+          0.0
+        ],
+        [
+          0.26,
+          0.24,
+          1.4505
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Counter ticket printer",
+      "category": "component",
+      "description": "Small receipt printer with visible paper lip and output slot.",
+      "objects_direct": 4,
+      "expanded_meshes": 4,
+      "expanded_faces": 24,
+      "bounds_m": [
+        [
+          -0.105,
+          -0.11,
+          0.0
+        ],
+        [
+          0.105,
+          0.11,
+          0.1889
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Printed ticket pair",
+      "category": "component",
+      "description": "Two generic perforation-edge admission ticket rectangles with patterned markings.",
+      "objects_direct": 6,
+      "expanded_meshes": 6,
+      "expanded_faces": 36,
+      "bounds_m": [
+        [
+          -0.07,
+          -0.0663,
+          0.0015
+        ],
+        [
+          0.103,
+          0.032,
+          0.011
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Terminal reader",
+      "category": "component",
+      "description": "Countertop payment terminal with keypad and blank display.",
+      "objects_direct": 11,
+      "expanded_meshes": 11,
+      "expanded_faces": 66,
+      "bounds_m": [
+        [
+          -0.0625,
+          -0.1008,
+          -0.0128
+        ],
+        [
+          0.0625,
+          0.1008,
+          0.1196
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Queue stanchion",
+      "category": "component",
+      "description": "Portable brushed-metal queue pole with weighted base and fabric belt cap.",
+      "objects_direct": 4,
+      "expanded_meshes": 4,
+      "expanded_faces": 392,
+      "bounds_m": [
+        [
+          -0.145,
+          -0.145,
+          0.0
+        ],
+        [
+          0.145,
+          0.145,
+          0.9485
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Queue belt segment",
+      "category": "component",
+      "description": "A fabric queue barrier rail with modeled ends, 1.15m span.",
+      "objects_direct": 3,
+      "expanded_meshes": 3,
+      "expanded_faces": 18,
+      "bounds_m": [
+        [
+          -0.5935,
+          -0.012,
+          -0.0035
+        ],
+        [
+          0.5935,
+          0.012,
+          0.0915
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Ticket queue pair",
+      "category": "composition",
+      "description": "Two complete queue stanchions separated by one fabric belt.",
+      "objects_direct": 3,
+      "expanded_meshes": 11,
+      "expanded_faces": 802,
+      "bounds_m": [
+        [
+          -0.765,
+          -0.145,
+          0.0
+        ],
+        [
+          0.765,
+          0.145,
+          0.9485
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Waiting bench",
+      "category": "component",
+      "description": "Upholstered three-person waiting bench, full wood construction.",
+      "objects_direct": 9,
+      "expanded_meshes": 9,
+      "expanded_faces": 54,
+      "bounds_m": [
+        [
+          -0.9,
+          -0.245,
+          0.0
+        ],
+        [
+          0.9,
+          0.245,
+          0.86
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Red popcorn tub",
+      "category": "component",
+      "description": "Striped paper tub filled with individually modeled popcorn kernels.",
+      "objects_direct": 111,
+      "expanded_meshes": 111,
+      "expanded_faces": 6072,
+      "bounds_m": [
+        [
+          -0.088,
+          -0.088,
+          0.0
+        ],
+        [
+          0.088,
+          0.088,
+          0.2045
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Sage popcorn tub",
+      "category": "variant",
+      "description": "Muted sage striped popcorn tub, same reusable size.",
+      "objects_direct": 111,
+      "expanded_meshes": 111,
+      "expanded_faces": 6072,
+      "bounds_m": [
+        [
+          -0.088,
+          -0.088,
+          0.0
+        ],
+        [
+          0.088,
+          0.088,
+          0.2075
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Amber soda cup",
+      "category": "component",
+      "description": "Paper soda cup with lid, bendable straw and original circle; static prop.",
+      "objects_direct": 6,
+      "expanded_meshes": 6,
+      "expanded_faces": 1096,
+      "bounds_m": [
+        [
+          -0.052,
+          -0.052,
+          0.0
+        ],
+        [
+          0.052,
+          0.052,
+          0.2419
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Terracotta soda cup",
+      "category": "variant",
+      "description": "Soda paper cup terracotta variation.",
+      "objects_direct": 6,
+      "expanded_meshes": 6,
+      "expanded_faces": 1096,
+      "bounds_m": [
+        [
+          -0.052,
+          -0.052,
+          0.0
+        ],
+        [
+          0.052,
+          0.052,
+          0.2419
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Candy carton",
+      "category": "component",
+      "description": "Compact abstract candy carton with no brand names.",
+      "objects_direct": 5,
+      "expanded_meshes": 5,
+      "expanded_faces": 228,
+      "bounds_m": [
+        [
+          -0.0425,
+          -0.0274,
+          0.0
+        ],
+        [
+          0.0425,
+          0.022,
+          0.126
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Movie snack tray",
+      "category": "composition",
+      "description": "Reusable snack tray combining popcorn tub, lidded drink and candy carton.",
+      "objects_direct": 8,
+      "expanded_meshes": 127,
+      "expanded_faces": 7426,
+      "bounds_m": [
+        [
+          -0.155,
+          -0.11,
+          0.0
+        ],
+        [
+          0.155,
+          0.11,
+          0.2103
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Popcorn warmer",
+      "category": "component",
+      "description": "Small popcorn display/warmer with transparent sides, warm frame and faux popcorn mound.",
+      "objects_direct": 223,
+      "expanded_meshes": 223,
+      "expanded_faces": 15654,
+      "bounds_m": [
+        [
+          -0.3105,
+          -0.2435,
+          0.0
+        ],
+        [
+          0.3105,
+          0.235,
+          0.745
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Snack soda dispenser",
+      "category": "component",
+      "description": "Static countertop soda dispenser with three blank controls, no logo.",
+      "objects_direct": 16,
+      "expanded_meshes": 16,
+      "expanded_faces": 300,
+      "bounds_m": [
+        [
+          -0.29,
+          -0.251,
+          0.0
+        ],
+        [
+          0.29,
+          0.19,
+          0.614
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Snack shelf",
+      "category": "component",
+      "description": "Three-tier open candy and paper cup shelf with warm wood trims.",
+      "objects_direct": 7,
+      "expanded_meshes": 7,
+      "expanded_faces": 42,
+      "bounds_m": [
+        [
+          -0.5775,
+          -0.175,
+          0.0
+        ],
+        [
+          0.5775,
+          0.1775,
+          1.52
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Snack counter",
+      "category": "component",
+      "description": "Paneled lobby serving counter with dark sage and warm wood countertop.",
+      "objects_direct": 6,
+      "expanded_meshes": 6,
+      "expanded_faces": 36,
+      "bounds_m": [
+        [
+          -1.03,
+          -0.365,
+          0.0
+        ],
+        [
+          1.03,
+          0.365,
+          0.976
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Ticket service counter",
+      "category": "component",
+      "description": "Small ticket counter with blank inset front, shelf and dedicated countertop.",
+      "objects_direct": 7,
+      "expanded_meshes": 7,
+      "expanded_faces": 42,
+      "bounds_m": [
+        [
+          -0.74,
+          -0.355,
+          0.0
+        ],
+        [
+          0.74,
+          0.355,
+          0.92
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Cinema leaf pictogram plaque",
+      "category": "component",
+      "description": "Generic clapper/film-screen-like original geometric plaque, no text.",
+      "objects_direct": 7,
+      "expanded_meshes": 7,
+      "expanded_faces": 42,
+      "bounds_m": [
+        [
+          -0.6,
+          -0.0575,
+          0.0
+        ],
+        [
+          0.6,
+          0.0325,
+          0.44
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Premium reclining cinema seat",
+      "category": "variant",
+      "description": "Wider premium seat with visibly thicker upholstery, angled high back/head wings, broad armrests and fixed lowered foot support; static geometry upgrade.",
+      "objects_direct": 20,
+      "expanded_meshes": 20,
+      "expanded_faces": 868,
+      "bounds_m": [
+        [
+          -0.4295,
+          -0.3618,
+          0.0
+        ],
+        [
+          0.4295,
+          0.4925,
+          1.2294
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Premium ticket kiosk",
+      "category": "variant",
+      "description": "Wider self-service terminal with raised glass touch panel, integrated payment/receipt bays and side accessibility lip; static visual hardware alternative.",
+      "objects_direct": 18,
+      "expanded_meshes": 18,
+      "expanded_faces": 108,
+      "bounds_m": [
+        [
+          -0.31,
+          -0.323,
+          0.0
+        ],
+        [
+          0.31,
+          0.26,
+          1.544
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Cinema equipment upgrades",
+      "category": "composition",
+      "description": "Side-by-side physical comparison of ordinary seat/terminal and premium geometry models.",
+      "objects_direct": 5,
+      "expanded_meshes": 66,
+      "expanded_faces": 1716,
+      "bounds_m": [
+        [
+          -1.055,
+          -0.81,
+          -0.08
+        ],
+        [
+          1.055,
+          0.81,
+          1.2043
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Cinema auditorium",
+      "category": "scene",
+      "description": "Intimate 32-seat cutaway cinema, four rows with stepped platforms, center and side aisles, blank screen and acoustic treatment.",
+      "objects_direct": 65,
+      "expanded_meshes": 666,
+      "expanded_faces": 23645,
+      "bounds_m": [
+        [
+          -3.85,
+          -3.48,
+          -0.21
+        ],
+        [
+          3.85,
+          3.48,
+          3.87
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Cinema lobby and snack counter",
+      "category": "scene",
+      "description": "Warm mall cinema retail lobby with ticket kiosk, snack counter, queue and original poster artwork.",
+      "objects_direct": 183,
+      "expanded_meshes": 741,
+      "expanded_faces": 35043,
+      "bounds_m": [
+        [
+          -3.385,
+          -2.45,
+          -0.2
+        ],
+        [
+          3.36,
+          2.465,
+          3.01
+        ]
+      ]
+    },
+    {
+      "name": "Cinema | Cinema props catalog",
+      "category": "composition",
+      "description": "Small dimensioned original cinema retail props and individual seat assembly.",
+      "objects_direct": 18,
+      "expanded_meshes": 582,
+      "expanded_faces": 33329,
+      "bounds_m": [
+        [
+          -1.26,
+          -0.89,
+          -0.08
+        ],
+        [
+          1.26,
+          0.89,
+          0.8993
+        ]
+      ]
+    }
+  ],
+  "preview_scenes": [
+    {
+      "name": "01 Cinema auditorium overview",
+      "file": "cinema-auditorium-overview.png"
+    },
+    {
+      "name": "02 Cinema stepped seating detail",
+      "file": "cinema-seating-detail.png"
+    },
+    {
+      "name": "03 Cinema lobby overview",
+      "file": "cinema-lobby-overview.png"
+    },
+    {
+      "name": "04 Cinema snack and tickets",
+      "file": "cinema-snack-detail.png"
+    },
+    {
+      "name": "05 Cinema goods catalog",
+      "file": "cinema-props-catalog.png"
+    },
+    {
+      "name": "06 Cinema equipment upgrades",
+      "file": "cinema-equipment-upgrades.png"
+    }
+  ]
+}

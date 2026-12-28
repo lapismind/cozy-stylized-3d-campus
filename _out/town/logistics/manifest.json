@@ -1,0 +1,235 @@
+{
+  "file": "town-logistics-hub.blend",
+  "units": "m",
+  "up": "+Z",
+  "source": "src/logistics.py",
+  "assets": [
+    {
+      "collection": "Logistics | carton_small",
+      "description": "Small taped shipping carton",
+      "kind": "prop"
+    },
+    {
+      "collection": "Logistics | carton_medium",
+      "description": "Medium taped labelled shipping carton",
+      "kind": "prop"
+    },
+    {
+      "collection": "Logistics | carton_large",
+      "description": "Large carton",
+      "kind": "variant"
+    },
+    {
+      "collection": "Logistics | carton_open",
+      "description": "Open shipping carton with folded four flaps",
+      "kind": "prop"
+    },
+    {
+      "collection": "Logistics | padded_mailer",
+      "description": "Soft padded envelope",
+      "kind": "prop"
+    },
+    {
+      "collection": "Logistics | soft_mailer",
+      "description": "Soft packed shipping sack",
+      "kind": "prop"
+    },
+    {
+      "collection": "Logistics | flat_envelope",
+      "description": "Flat document envelope",
+      "kind": "prop"
+    },
+    {
+      "collection": "Logistics | tape_roll",
+      "description": "Packing tape roll with open cardboard core",
+      "kind": "prop"
+    },
+    {
+      "collection": "Logistics | tape_dispenser",
+      "description": "Static packing tape dispenser",
+      "kind": "prop"
+    },
+    {
+      "collection": "Logistics | label_printer",
+      "description": "Neutral thermal label printer",
+      "kind": "prop"
+    },
+    {
+      "collection": "Logistics | parcel_scale",
+      "description": "Static desktop shipping scale",
+      "kind": "prop"
+    },
+    {
+      "collection": "Logistics | hand_scanner",
+      "description": "Handheld barcode scanner on stand",
+      "kind": "prop"
+    },
+    {
+      "collection": "Logistics | clipboard",
+      "description": "Blank dispatch form clipboard",
+      "kind": "prop"
+    },
+    {
+      "collection": "Logistics | kraft_paper_roll",
+      "description": "Rolled kraft paper packing pad",
+      "kind": "prop"
+    },
+    {
+      "collection": "Logistics | open_tote",
+      "description": "Reusable ventilated stackable tote",
+      "kind": "prop"
+    },
+    {
+      "collection": "Logistics | blue_tote",
+      "description": "Alternate blue stackable tote",
+      "kind": "variant"
+    },
+    {
+      "collection": "Logistics | lidded_stock_bin",
+      "description": "Reusable lidded stock box",
+      "kind": "prop"
+    },
+    {
+      "collection": "Logistics | wooden_crate",
+      "description": "Slat-sided wooden transport crate",
+      "kind": "prop"
+    },
+    {
+      "collection": "Logistics | pallet",
+      "description": "Wood pallet with transparent slat structure",
+      "kind": "prop"
+    },
+    {
+      "collection": "Logistics | flat_trolley",
+      "description": "Compact platform rolling trolley",
+      "kind": "furniture"
+    },
+    {
+      "collection": "Logistics | cage_cart",
+      "description": "Freestanding delivery cage trolley",
+      "kind": "furniture"
+    },
+    {
+      "collection": "Logistics | sorting_bin",
+      "description": "Open taper-sided sorting bin",
+      "kind": "prop"
+    },
+    {
+      "collection": "Logistics | basic_packing_desk",
+      "description": "Packing workbench with underbench shelf",
+      "kind": "furniture"
+    },
+    {
+      "collection": "Logistics | basic_stock_shelf",
+      "description": "Basic three-level inventory rack",
+      "kind": "fixture"
+    },
+    {
+      "collection": "Logistics | drawer_unit",
+      "description": "Compact rolling drawer unit",
+      "kind": "furniture"
+    },
+    {
+      "collection": "Logistics | rollup_shutter",
+      "description": "Closed neutral loading bay roll shutter",
+      "kind": "module"
+    },
+    {
+      "collection": "Logistics | notice_board",
+      "description": "Generic dispatch notice board with abstract documents",
+      "kind": "prop"
+    },
+    {
+      "collection": "Logistics | cargo_box",
+      "description": "Independent open tricycle transport body",
+      "kind": "prop"
+    },
+    {
+      "collection": "Logistics | cargo_tricycle",
+      "description": "Static compact delivery cargo tricycle with grounded wheels and soft frame",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Logistics | loaded_tricycle",
+      "description": "Cargo tricycle loaded with separately editable cartons",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Logistics | upgraded_packing_station",
+      "description": "Same-footprint workbench with actual drawer cabinet, raised organizer shelf and packing equipment",
+      "kind": "upgrade"
+    },
+    {
+      "collection": "Logistics | upgraded_stock_shelf",
+      "description": "Higher capacity inventory rack with five reinforced levels and index rails",
+      "kind": "upgrade"
+    },
+    {
+      "collection": "Logistics | basic_shelf_loaded",
+      "description": "Three shelf stock rack loaded with separately editable parcels and containers",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Logistics | upgraded_shelf_loaded",
+      "description": "Higher-capacity loaded rack; boxes remain separate nested components",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Logistics | pallet_parcels",
+      "description": "Pallet with editable stacked parcel boxes",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Logistics | tote_parcels",
+      "description": "Reusable tote with parcel assortment",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Logistics | trolley_parcels",
+      "description": "Loaded flat delivery trolley",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Logistics | cage_parcels",
+      "description": "Loaded metal parcel cage",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Logistics Showcase | Local delivery hub",
+      "description": "Compact local packing and delivery stockroom; open architectural cutaway, no full factory",
+      "kind": "showcase"
+    },
+    {
+      "collection": "Logistics Showcase | Workstation and stock upgrades",
+      "description": "Basic and upgraded bench/shelf fixtures shown as independent reusable geometry",
+      "kind": "showcase"
+    },
+    {
+      "collection": "Logistics Showcase | Parcel and packing tools",
+      "description": "Individually editable boxes, mailers, shipping tools and tote variants",
+      "kind": "showcase"
+    }
+  ],
+  "showcases": [
+    {
+      "collection": "Logistics Showcase | Local delivery hub",
+      "images": [
+        "logistics-overview.png",
+        "packing-stock-detail.png",
+        "loading-delivery-detail.png"
+      ]
+    },
+    {
+      "collection": "Logistics Showcase | Workstation and stock upgrades",
+      "images": [
+        "logistics-upgrades.png"
+      ]
+    },
+    {
+      "collection": "Logistics Showcase | Parcel and packing tools",
+      "images": [
+        "parcel-tools-catalog.png"
+      ]
+    }
+  ]
+}

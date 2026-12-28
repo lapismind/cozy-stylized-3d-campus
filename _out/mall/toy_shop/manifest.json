@@ -1,0 +1,1782 @@
+{
+  "pack": "Mall toy shop",
+  "source": "src/toy_shop.py",
+  "blend": "mall-toy-shop.blend",
+  "assets": [
+    {
+      "id": "toyshop_plush_teddy",
+      "description": "Original seated sewn-style teddy bear",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.13636,
+          -0.0976,
+          0.0
+        ],
+        [
+          0.13636,
+          0.0695,
+          0.337
+        ]
+      ],
+      "evaluated_triangles": 12736,
+      "geometry_instances": 23,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | dark",
+        "Toyshop | ivory",
+        "Toyshop | plush_cocoa",
+        "Toyshop | plush_cream",
+        "Toyshop | plush_oat"
+      ]
+    },
+    {
+      "id": "toyshop_plush_teddy_blue",
+      "description": "Blue teddy material variant",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.13636,
+          -0.0976,
+          0.0
+        ],
+        [
+          0.13636,
+          0.0695,
+          0.337
+        ]
+      ],
+      "evaluated_triangles": 12736,
+      "geometry_instances": 23,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | dark",
+        "Toyshop | ivory",
+        "Toyshop | plush_blue",
+        "Toyshop | plush_cocoa",
+        "Toyshop | plush_cream"
+      ]
+    },
+    {
+      "id": "toyshop_plush_rabbit",
+      "description": "Original long-eared soft rabbit toy",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.11152,
+          -0.1006,
+          0.0
+        ],
+        [
+          0.11152,
+          0.1,
+          0.40895
+        ]
+      ],
+      "evaluated_triangles": 11968,
+      "geometry_instances": 21,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | dark",
+        "Toyshop | ivory",
+        "Toyshop | plush_cocoa",
+        "Toyshop | plush_corral",
+        "Toyshop | plush_cream",
+        "Toyshop | plush_mint"
+      ]
+    },
+    {
+      "id": "toyshop_plush_rabbit_pink",
+      "description": "Pink rabbit material variant",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.11152,
+          -0.1006,
+          0.0
+        ],
+        [
+          0.11152,
+          0.1,
+          0.40895
+        ]
+      ],
+      "evaluated_triangles": 11968,
+      "geometry_instances": 21,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | dark",
+        "Toyshop | ivory",
+        "Toyshop | plush_cocoa",
+        "Toyshop | plush_corral",
+        "Toyshop | plush_cream",
+        "Toyshop | plush_mint"
+      ]
+    },
+    {
+      "id": "toyshop_plush_fox",
+      "description": "Original burnt-orange seated stuffed fox",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.12112,
+          -0.0966,
+          0.0
+        ],
+        [
+          0.16854,
+          0.08971,
+          0.34948
+        ]
+      ],
+      "evaluated_triangles": 11912,
+      "geometry_instances": 22,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | dark",
+        "Toyshop | ivory",
+        "Toyshop | plush_cocoa",
+        "Toyshop | plush_cream",
+        "Toyshop | plush_orange"
+      ]
+    },
+    {
+      "id": "toyshop_plush_whale",
+      "description": "Original blue stuffed whale with stitched expression",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.131,
+          -0.11481,
+          0.002
+        ],
+        [
+          0.2187,
+          0.11481,
+          0.2045
+        ]
+      ],
+      "evaluated_triangles": 7120,
+      "geometry_instances": 14,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | dark",
+        "Toyshop | ivory",
+        "Toyshop | plush_blue",
+        "Toyshop | plush_cocoa",
+        "Toyshop | plush_cream",
+        "Toyshop | plush_mint"
+      ]
+    },
+    {
+      "id": "toyshop_plush_cat",
+      "description": "Original round pastel cat plush",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.1055,
+          -0.0986,
+          0.0
+        ],
+        [
+          0.13018,
+          0.0917,
+          0.23342
+        ]
+      ],
+      "evaluated_triangles": 8792,
+      "geometry_instances": 17,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | dark",
+        "Toyshop | ivory",
+        "Toyshop | plush_cocoa",
+        "Toyshop | plush_corral",
+        "Toyshop | plush_lilac"
+      ]
+    },
+    {
+      "id": "toyshop_block_cube",
+      "description": "Rounded painted wooden cube",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.04,
+          -0.04,
+          0.0
+        ],
+        [
+          0.04,
+          0.04,
+          0.08
+        ]
+      ],
+      "evaluated_triangles": 188,
+      "geometry_instances": 1,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | toy_red"
+      ]
+    },
+    {
+      "id": "toyshop_block_cube_mint",
+      "description": "Mint cube color variant",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.04,
+          -0.04,
+          0.0
+        ],
+        [
+          0.04,
+          0.04,
+          0.08
+        ]
+      ],
+      "evaluated_triangles": 188,
+      "geometry_instances": 1,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | toy_green"
+      ]
+    },
+    {
+      "id": "toyshop_block_brick",
+      "description": "Rectangular wooden block",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.08,
+          -0.04,
+          0.0
+        ],
+        [
+          0.08,
+          0.04,
+          0.068
+        ]
+      ],
+      "evaluated_triangles": 188,
+      "geometry_instances": 1,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | toy_blue"
+      ]
+    },
+    {
+      "id": "toyshop_block_cylinder",
+      "description": "Rounded cylindrical timber block",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.042,
+          -0.042,
+          0.0
+        ],
+        [
+          0.042,
+          0.042,
+          0.11
+        ]
+      ],
+      "evaluated_triangles": 508,
+      "geometry_instances": 1,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | toy_yellow"
+      ]
+    },
+    {
+      "id": "toyshop_block_triangle",
+      "description": "Rounded toy triangle prism",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.06358,
+          -0.04,
+          0.0
+        ],
+        [
+          0.06358,
+          0.04,
+          0.09499
+        ]
+      ],
+      "evaluated_triangles": 140,
+      "geometry_instances": 1,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | toy_lilac"
+      ]
+    },
+    {
+      "id": "toyshop_block_arch",
+      "description": "Open arched wooden bridge block",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.085,
+          -0.043,
+          0.0
+        ],
+        [
+          0.08183,
+          0.043,
+          0.082
+        ]
+      ],
+      "evaluated_triangles": 1052,
+      "geometry_instances": 1,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | toy_green"
+      ]
+    },
+    {
+      "id": "toyshop_wooden_blocks_tray",
+      "description": "Block set with actual individual toy blocks",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.161,
+          -0.12,
+          0.0
+        ],
+        [
+          0.161,
+          0.12,
+          0.095
+        ]
+      ],
+      "evaluated_triangles": 3204,
+      "geometry_instances": 11,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | oak",
+        "Toyshop | pine",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_green",
+        "Toyshop | toy_lilac",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow"
+      ]
+    },
+    {
+      "id": "toyshop_wooden_toy_car",
+      "description": "Original rounded wooden toy car",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.105,
+          -0.0805,
+          -0.0
+        ],
+        [
+          0.122,
+          0.0805,
+          0.136
+        ]
+      ],
+      "evaluated_triangles": 6020,
+      "geometry_instances": 15,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | cream",
+        "Toyshop | oak",
+        "Toyshop | sky",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow"
+      ]
+    },
+    {
+      "id": "toyshop_wooden_train_engine",
+      "description": "Painted wooden toy locomotive",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.144,
+          -0.0795,
+          0.001
+        ],
+        [
+          0.1145,
+          0.0795,
+          0.199
+        ]
+      ],
+      "evaluated_triangles": 9068,
+      "geometry_instances": 21,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | oak",
+        "Toyshop | sky",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_green",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow",
+        "Toyshop | walnut"
+      ]
+    },
+    {
+      "id": "toyshop_wooden_train_wagon",
+      "description": "Wooden open toy wagon",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0975,
+          -0.0805,
+          -0.0
+        ],
+        [
+          0.122,
+          0.0805,
+          0.145
+        ]
+      ],
+      "evaluated_triangles": 5512,
+      "geometry_instances": 14,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | oak",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow",
+        "Toyshop | walnut"
+      ]
+    },
+    {
+      "id": "toyshop_wooden_train_set",
+      "description": "Locomotive and wagon with block cargo",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.2355,
+          -0.0805,
+          -0.0
+        ],
+        [
+          0.2495,
+          0.0805,
+          0.199
+        ]
+      ],
+      "evaluated_triangles": 15276,
+      "geometry_instances": 37,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | oak",
+        "Toyshop | sky",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_green",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow",
+        "Toyshop | walnut"
+      ]
+    },
+    {
+      "id": "toyshop_stacking_rings",
+      "description": "Stacking rings on a wooden central peg",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.084,
+          -0.084,
+          0.0
+        ],
+        [
+          0.084,
+          0.084,
+          0.2175
+        ]
+      ],
+      "evaluated_triangles": 4180,
+      "geometry_instances": 8,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | oak",
+        "Toyshop | pine",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_green",
+        "Toyshop | toy_lilac",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow"
+      ]
+    },
+    {
+      "id": "toyshop_spinning_top",
+      "description": "Rounded painted wooden spinning top",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.057,
+          -0.057,
+          0.001
+        ],
+        [
+          0.057,
+          0.057,
+          0.1265
+        ]
+      ],
+      "evaluated_triangles": 2344,
+      "geometry_instances": 4,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | oak",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_red"
+      ]
+    },
+    {
+      "id": "toyshop_dollhouse_bed",
+      "description": "Wooden miniature bed with pillow and blanket",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0615,
+          -0.096,
+          0.0
+        ],
+        [
+          0.0615,
+          0.098,
+          0.1225
+        ]
+      ],
+      "evaluated_triangles": 2128,
+      "geometry_instances": 9,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | ivory",
+        "Toyshop | oak",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_red",
+        "Toyshop | walnut"
+      ]
+    },
+    {
+      "id": "toyshop_dollhouse_chair",
+      "description": "Mint miniature wooden chair",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.028,
+          -0.0275,
+          0.0
+        ],
+        [
+          0.028,
+          0.03,
+          0.1125
+        ]
+      ],
+      "evaluated_triangles": 1504,
+      "geometry_instances": 8,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | oak",
+        "Toyshop | toy_green"
+      ]
+    },
+    {
+      "id": "toyshop_dollhouse_table",
+      "description": "Tiny yellow wooden table",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.046,
+          -0.036,
+          0.0
+        ],
+        [
+          0.046,
+          0.036,
+          0.0875
+        ]
+      ],
+      "evaluated_triangles": 940,
+      "geometry_instances": 5,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | oak",
+        "Toyshop | toy_yellow"
+      ]
+    },
+    {
+      "id": "toyshop_dollhouse_sofa",
+      "description": "Tiny pastel sofa",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0645,
+          -0.039,
+          0.008
+        ],
+        [
+          0.0645,
+          0.0425,
+          0.1185
+        ]
+      ],
+      "evaluated_triangles": 1128,
+      "geometry_instances": 6,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | toy_blue",
+        "Toyshop | toy_cream"
+      ]
+    },
+    {
+      "id": "toyshop_dollhouse_cabinet",
+      "description": "Miniature paneled wardrobe",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.041,
+          -0.032,
+          0.0
+        ],
+        [
+          0.041,
+          0.021,
+          0.132
+        ]
+      ],
+      "evaluated_triangles": 1812,
+      "geometry_instances": 5,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | gold",
+        "Toyshop | oak",
+        "Toyshop | toy_cream"
+      ]
+    },
+    {
+      "id": "toyshop_wooden_dollhouse",
+      "description": "Open two-level wooden play house shell",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.23628,
+          -0.161,
+          0.0
+        ],
+        [
+          0.23628,
+          0.161,
+          0.58096
+        ]
+      ],
+      "evaluated_triangles": 2444,
+      "geometry_instances": 13,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | oak",
+        "Toyshop | pine",
+        "Toyshop | sky",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_red"
+      ]
+    },
+    {
+      "id": "toyshop_furnished_dollhouse",
+      "description": "Wooden dollhouse furnished with independent miniature furniture",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.23628,
+          -0.161,
+          0.0
+        ],
+        [
+          0.23628,
+          0.161,
+          0.58096
+        ]
+      ],
+      "evaluated_triangles": 9956,
+      "geometry_instances": 46,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | gold",
+        "Toyshop | ivory",
+        "Toyshop | oak",
+        "Toyshop | pine",
+        "Toyshop | sky",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_green",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow",
+        "Toyshop | walnut"
+      ]
+    },
+    {
+      "id": "toyshop_geometry_puzzle_board",
+      "description": "Original wooden geometric puzzle with separate mesh pieces",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.118,
+          -0.118,
+          0.0
+        ],
+        [
+          0.118,
+          0.118,
+          0.04
+        ]
+      ],
+      "evaluated_triangles": 1476,
+      "geometry_instances": 11,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | oak",
+        "Toyshop | pine",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_green",
+        "Toyshop | toy_lilac",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow"
+      ]
+    },
+    {
+      "id": "toyshop_bead_maze",
+      "description": "Wood bead maze with decorative curved tracks",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0925,
+          -0.06,
+          0.0
+        ],
+        [
+          0.0925,
+          0.06,
+          0.15455
+        ]
+      ],
+      "evaluated_triangles": 5772,
+      "geometry_instances": 11,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | pine",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_green",
+        "Toyshop | toy_lilac",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow"
+      ]
+    },
+    {
+      "id": "toyshop_toy_drum",
+      "description": "Small wooden drum with two mallets",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.082,
+          -0.082,
+          0.002
+        ],
+        [
+          0.082,
+          0.082,
+          0.132
+        ]
+      ],
+      "evaluated_triangles": 9712,
+      "geometry_instances": 18,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | oak",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow"
+      ]
+    },
+    {
+      "id": "toyshop_striped_play_ball",
+      "description": "Small painted play ball",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0674,
+          -0.067,
+          -0.0024
+        ],
+        [
+          0.0674,
+          0.067,
+          0.1324
+        ]
+      ],
+      "evaluated_triangles": 3056,
+      "geometry_instances": 5,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | toy_blue",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow"
+      ]
+    },
+    {
+      "id": "toyshop_wood_yoyo",
+      "description": "Simple wooden yo-yo with loose string",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.042,
+          -0.042,
+          0.00127
+        ],
+        [
+          0.10527,
+          0.042,
+          0.0605
+        ]
+      ],
+      "evaluated_triangles": 2692,
+      "geometry_instances": 7,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | cream",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_green",
+        "Toyshop | walnut"
+      ]
+    },
+    {
+      "id": "toyshop_toy_box_blocks",
+      "description": "Paperboard toy box with original block icon",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0775,
+          -0.0515,
+          -0.0005
+        ],
+        [
+          0.0775,
+          0.0415,
+          0.1825
+        ]
+      ],
+      "evaluated_triangles": 2200,
+      "geometry_instances": 10,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | ink2",
+        "Toyshop | ivory",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow"
+      ]
+    },
+    {
+      "id": "toyshop_toy_box_plush",
+      "description": "Paperboard box with original teddy pictogram",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.0775,
+          -0.054,
+          -0.0005
+        ],
+        [
+          0.0775,
+          0.0415,
+          0.1825
+        ]
+      ],
+      "evaluated_triangles": 4624,
+      "geometry_instances": 13,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | dark",
+        "Toyshop | ink2",
+        "Toyshop | ivory",
+        "Toyshop | plush_oat",
+        "Toyshop | toy_red"
+      ]
+    },
+    {
+      "id": "toyshop_toy_box_train",
+      "description": "Paperboard toy box with original train pictogram",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.0775,
+          -0.0515,
+          -0.0005
+        ],
+        [
+          0.0775,
+          0.0415,
+          0.1825
+        ]
+      ],
+      "evaluated_triangles": 2896,
+      "geometry_instances": 12,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | ink2",
+        "Toyshop | ivory",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_green",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow"
+      ]
+    },
+    {
+      "id": "toyshop_gift_wrapped_toy",
+      "description": "Wrapped gift box with ribbon knot",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.082,
+          -0.074,
+          0.0
+        ],
+        [
+          0.082,
+          0.074,
+          0.1738
+        ]
+      ],
+      "evaluated_triangles": 2960,
+      "geometry_instances": 9,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | toy_cream",
+        "Toyshop | toy_lilac",
+        "Toyshop | toy_red"
+      ]
+    },
+    {
+      "id": "toyshop_capsule_red",
+      "description": "Two-tone capsule toy container",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0292,
+          -0.0292,
+          0.0
+        ],
+        [
+          0.0292,
+          0.0292,
+          0.0645
+        ]
+      ],
+      "evaluated_triangles": 2528,
+      "geometry_instances": 4,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | cream",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_red"
+      ]
+    },
+    {
+      "id": "toyshop_capsule_blue",
+      "description": "Blue capsule container variant",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.0292,
+          -0.0292,
+          0.0
+        ],
+        [
+          0.0292,
+          0.0292,
+          0.0645
+        ]
+      ],
+      "evaluated_triangles": 2528,
+      "geometry_instances": 4,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | cream",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_cream"
+      ]
+    },
+    {
+      "id": "toyshop_capsule_green",
+      "description": "Mint capsule container variant",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.0292,
+          -0.0292,
+          0.0
+        ],
+        [
+          0.0292,
+          0.0292,
+          0.0645
+        ]
+      ],
+      "evaluated_triangles": 2528,
+      "geometry_instances": 4,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | cream",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_green"
+      ]
+    },
+    {
+      "id": "toyshop_capsule_machine_display",
+      "description": "Static stylized capsule vending prop; no working vending or payment mechanism",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.225,
+          -0.216,
+          0.0
+        ],
+        [
+          0.225,
+          0.2,
+          1.066
+        ]
+      ],
+      "evaluated_triangles": 211000,
+      "geometry_instances": 346,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | cream",
+        "Toyshop | dark",
+        "Toyshop | glass",
+        "Toyshop | steel",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_green",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow"
+      ]
+    },
+    {
+      "id": "toyshop_toy_display_shelf_lv0",
+      "description": "LEVEL 0: simple three-tier open rack, direct reach; standard toy stock",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.735,
+          -0.245,
+          0.0
+        ],
+        [
+          0.735,
+          0.245,
+          1.31
+        ]
+      ],
+      "evaluated_triangles": 1692,
+      "geometry_instances": 9,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | mint",
+        "Toyshop | oak",
+        "Toyshop | teal"
+      ]
+    },
+    {
+      "id": "toyshop_toy_display_shelf_lv1",
+      "description": "LEVEL 1: four-tier partitioned display, distinct category capacity",
+      "kind": "upgrade_variant",
+      "bounds_m": [
+        [
+          -0.735,
+          -0.26,
+          0.0
+        ],
+        [
+          0.735,
+          0.245,
+          1.65
+        ]
+      ],
+      "evaluated_triangles": 3196,
+      "geometry_instances": 17,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | ivory",
+        "Toyshop | mint",
+        "Toyshop | oak",
+        "Toyshop | teal",
+        "Toyshop | toy_green"
+      ]
+    },
+    {
+      "id": "toyshop_toy_display_shelf_lv2",
+      "description": "LEVEL 2: clear premium display with protected stock, cabinet drawers and overhead strip",
+      "kind": "upgrade_variant",
+      "bounds_m": [
+        [
+          -0.735,
+          -0.276,
+          0.0
+        ],
+        [
+          0.735,
+          0.245,
+          1.85
+        ]
+      ],
+      "evaluated_triangles": 6732,
+      "geometry_instances": 29,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | glass",
+        "Toyshop | ivory",
+        "Toyshop | mint",
+        "Toyshop | sky",
+        "Toyshop | steel",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_cream"
+      ]
+    },
+    {
+      "id": "toyshop_stocked_plush_shelf",
+      "description": "Tiered plush and package display",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.735,
+          -0.26,
+          0.0
+        ],
+        [
+          0.735,
+          0.245,
+          1.65
+        ]
+      ],
+      "evaluated_triangles": 183756,
+      "geometry_instances": 373,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | dark",
+        "Toyshop | ink2",
+        "Toyshop | ivory",
+        "Toyshop | mint",
+        "Toyshop | oak",
+        "Toyshop | plush_blue",
+        "Toyshop | plush_cocoa",
+        "Toyshop | plush_corral",
+        "Toyshop | plush_cream",
+        "Toyshop | plush_lilac",
+        "Toyshop | plush_mint",
+        "Toyshop | plush_oat",
+        "Toyshop | plush_orange",
+        "Toyshop | teal",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_green",
+        "Toyshop | toy_lilac",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow"
+      ]
+    },
+    {
+      "id": "toyshop_stocked_premium_shelf",
+      "description": "Premium display with independent miniatures and toy sets",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.735,
+          -0.276,
+          0.0
+        ],
+        [
+          0.735,
+          0.245,
+          1.85
+        ]
+      ],
+      "evaluated_triangles": 74744,
+      "geometry_instances": 230,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | cream",
+        "Toyshop | dark",
+        "Toyshop | glass",
+        "Toyshop | gold",
+        "Toyshop | ink2",
+        "Toyshop | ivory",
+        "Toyshop | mint",
+        "Toyshop | oak",
+        "Toyshop | pine",
+        "Toyshop | plush_oat",
+        "Toyshop | sky",
+        "Toyshop | steel",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_green",
+        "Toyshop | toy_lilac",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow",
+        "Toyshop | walnut"
+      ]
+    },
+    {
+      "id": "toyshop_double_sided_toy_gondola",
+      "description": "Low multi-tier double-sided toy island",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.6,
+          -0.345,
+          0.0
+        ],
+        [
+          0.6,
+          0.345,
+          0.9435
+        ]
+      ],
+      "evaluated_triangles": 1692,
+      "geometry_instances": 9,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | ivory",
+        "Toyshop | mint",
+        "Toyshop | oak",
+        "Toyshop | teal"
+      ]
+    },
+    {
+      "id": "toyshop_stocked_toy_gondola",
+      "description": "Stocked island combining toy boxes and small toys",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.6,
+          -0.345,
+          0.0
+        ],
+        [
+          0.6,
+          0.345,
+          0.9435
+        ]
+      ],
+      "evaluated_triangles": 79412,
+      "geometry_instances": 261,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | cream",
+        "Toyshop | dark",
+        "Toyshop | ink2",
+        "Toyshop | ivory",
+        "Toyshop | mint",
+        "Toyshop | oak",
+        "Toyshop | pine",
+        "Toyshop | plush_oat",
+        "Toyshop | sky",
+        "Toyshop | teal",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_green",
+        "Toyshop | toy_lilac",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow",
+        "Toyshop | walnut"
+      ]
+    },
+    {
+      "id": "toyshop_round_demo_table",
+      "description": "Rounded toy demonstration table",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.507,
+          -0.507,
+          0.0
+        ],
+        [
+          0.507,
+          0.507,
+          0.6245
+        ]
+      ],
+      "evaluated_triangles": 2804,
+      "geometry_instances": 5,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | mint",
+        "Toyshop | oak",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_green"
+      ]
+    },
+    {
+      "id": "toyshop_demo_play_table",
+      "description": "Display table with train, dollhouse, and open blocks",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.507,
+          -0.507,
+          0.0
+        ],
+        [
+          0.507,
+          0.507,
+          1.07815
+        ]
+      ],
+      "evaluated_triangles": 35420,
+      "geometry_instances": 107,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | gold",
+        "Toyshop | ivory",
+        "Toyshop | mint",
+        "Toyshop | oak",
+        "Toyshop | pine",
+        "Toyshop | sky",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_green",
+        "Toyshop | toy_lilac",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow",
+        "Toyshop | walnut"
+      ]
+    },
+    {
+      "id": "toyshop_wood_plush_bin",
+      "description": "Open wooden slatted toy bin",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.267,
+          -0.222,
+          0.0
+        ],
+        [
+          0.267,
+          0.222,
+          0.426
+        ]
+      ],
+      "evaluated_triangles": 8460,
+      "geometry_instances": 45,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | oak",
+        "Toyshop | pine"
+      ]
+    },
+    {
+      "id": "toyshop_filled_plush_bin",
+      "description": "Bin of independently reusable stuffed toys",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.267,
+          -0.222,
+          0.0
+        ],
+        [
+          0.31983,
+          0.222,
+          0.66406
+        ]
+      ],
+      "evaluated_triangles": 73144,
+      "geometry_instances": 164,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | dark",
+        "Toyshop | ivory",
+        "Toyshop | oak",
+        "Toyshop | pine",
+        "Toyshop | plush_blue",
+        "Toyshop | plush_cocoa",
+        "Toyshop | plush_corral",
+        "Toyshop | plush_cream",
+        "Toyshop | plush_lilac",
+        "Toyshop | plush_mint",
+        "Toyshop | plush_oat",
+        "Toyshop | plush_orange"
+      ]
+    },
+    {
+      "id": "toyshop_toy_checkout_counter",
+      "description": "Rounded modern shop checkout with original block pictogram",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.675,
+          -0.36,
+          0.0
+        ],
+        [
+          0.675,
+          0.36,
+          0.9425
+        ]
+      ],
+      "evaluated_triangles": 1316,
+      "geometry_instances": 7,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | mint",
+        "Toyshop | oak",
+        "Toyshop | teal",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_green",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow"
+      ]
+    },
+    {
+      "id": "toyshop_toy_checkout_terminal",
+      "description": "Inert shop display terminal",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.105,
+          -0.085,
+          0.0
+        ],
+        [
+          0.105,
+          0.085,
+          0.17023
+        ]
+      ],
+      "evaluated_triangles": 940,
+      "geometry_instances": 5,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | dark",
+        "Toyshop | ivory",
+        "Toyshop | teal",
+        "Toyshop | window"
+      ]
+    },
+    {
+      "id": "toyshop_open_back_display_window",
+      "description": "Open-backed glazed storefront display stand",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.83,
+          -0.38,
+          0.005
+        ],
+        [
+          0.83,
+          0.38,
+          1.305
+        ]
+      ],
+      "evaluated_triangles": 2444,
+      "geometry_instances": 13,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | glass",
+        "Toyshop | mint",
+        "Toyshop | oak",
+        "Toyshop | toy_cream"
+      ]
+    },
+    {
+      "id": "toyshop_stocked_display_window",
+      "description": "Storefront display with original toys",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.83,
+          -0.38,
+          0.005
+        ],
+        [
+          0.83,
+          0.38,
+          1.305
+        ]
+      ],
+      "evaluated_triangles": 51396,
+      "geometry_instances": 143,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | dark",
+        "Toyshop | glass",
+        "Toyshop | gold",
+        "Toyshop | ivory",
+        "Toyshop | mint",
+        "Toyshop | oak",
+        "Toyshop | pine",
+        "Toyshop | plush_cocoa",
+        "Toyshop | plush_corral",
+        "Toyshop | plush_cream",
+        "Toyshop | plush_lilac",
+        "Toyshop | plush_mint",
+        "Toyshop | sky",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_green",
+        "Toyshop | toy_lilac",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow",
+        "Toyshop | walnut"
+      ]
+    },
+    {
+      "id": "toyshop_round_display_plinth",
+      "description": "Round freestanding promotional plinth",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.39,
+          -0.39,
+          0.0
+        ],
+        [
+          0.39,
+          0.39,
+          0.2185
+        ]
+      ],
+      "evaluated_triangles": 1016,
+      "geometry_instances": 2,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | toy_cream",
+        "Toyshop | toy_yellow"
+      ]
+    },
+    {
+      "id": "toyshop_toy_shop_room_shell",
+      "description": "Open miniature modern mall 6.35m × 4.65m shell",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -3.215,
+          -2.365,
+          -0.2
+        ],
+        [
+          3.215,
+          2.365,
+          2.8525
+        ]
+      ],
+      "evaluated_triangles": 22560,
+      "geometry_instances": 120,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | grout",
+        "Toyshop | ivory",
+        "Toyshop | mint",
+        "Toyshop | oak",
+        "Toyshop | pine",
+        "Toyshop | tile2",
+        "Toyshop | wall"
+      ]
+    }
+  ],
+  "showcases": [
+    {
+      "id": "Showcase | mall toy boutique",
+      "bounds_m": [
+        [
+          -3.215,
+          -2.365,
+          -0.2
+        ],
+        [
+          3.215,
+          2.365,
+          2.8525
+        ]
+      ],
+      "evaluated_triangles": 811276,
+      "geometry_instances": 1994,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | cream",
+        "Toyshop | dark",
+        "Toyshop | glass",
+        "Toyshop | gold",
+        "Toyshop | grout",
+        "Toyshop | ink2",
+        "Toyshop | ivory",
+        "Toyshop | mint",
+        "Toyshop | oak",
+        "Toyshop | pine",
+        "Toyshop | plush_blue",
+        "Toyshop | plush_cocoa",
+        "Toyshop | plush_corral",
+        "Toyshop | plush_cream",
+        "Toyshop | plush_lilac",
+        "Toyshop | plush_mint",
+        "Toyshop | plush_oat",
+        "Toyshop | plush_orange",
+        "Toyshop | sky",
+        "Toyshop | steel",
+        "Toyshop | teal",
+        "Toyshop | tile2",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_green",
+        "Toyshop | toy_lilac",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow",
+        "Toyshop | wall",
+        "Toyshop | walnut",
+        "Toyshop | window"
+      ]
+    },
+    {
+      "id": "Showcase | original stuffed animals",
+      "bounds_m": [
+        [
+          -0.955,
+          -0.58,
+          -0.08
+        ],
+        [
+          0.955,
+          0.58,
+          0.40895
+        ]
+      ],
+      "evaluated_triangles": 80380,
+      "geometry_instances": 151,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | cream2",
+        "Toyshop | dark",
+        "Toyshop | ivory",
+        "Toyshop | plush_blue",
+        "Toyshop | plush_cocoa",
+        "Toyshop | plush_corral",
+        "Toyshop | plush_cream",
+        "Toyshop | plush_lilac",
+        "Toyshop | plush_mint",
+        "Toyshop | plush_oat",
+        "Toyshop | plush_orange",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_lilac",
+        "Toyshop | toy_red"
+      ]
+    },
+    {
+      "id": "Showcase | wooden toys and miniature playsets",
+      "bounds_m": [
+        [
+          -1.375,
+          -0.98,
+          -0.08
+        ],
+        [
+          1.375,
+          0.98,
+          0.6681
+        ]
+      ],
+      "evaluated_triangles": 92892,
+      "geometry_instances": 265,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | cream",
+        "Toyshop | cream2",
+        "Toyshop | dark",
+        "Toyshop | gold",
+        "Toyshop | ink2",
+        "Toyshop | ivory",
+        "Toyshop | oak",
+        "Toyshop | pine",
+        "Toyshop | plush_oat",
+        "Toyshop | sky",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_green",
+        "Toyshop | toy_lilac",
+        "Toyshop | toy_red",
+        "Toyshop | toy_yellow",
+        "Toyshop | walnut"
+      ]
+    },
+    {
+      "id": "Showcase | toy display shelf upgrade 0 1 2",
+      "bounds_m": [
+        [
+          -2.61,
+          -0.61,
+          -0.12
+        ],
+        [
+          2.61,
+          0.61,
+          1.85
+        ]
+      ],
+      "evaluated_triangles": 14856,
+      "geometry_instances": 62,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Toyshop | cream2",
+        "Toyshop | glass",
+        "Toyshop | ivory",
+        "Toyshop | mint",
+        "Toyshop | oak",
+        "Toyshop | sky",
+        "Toyshop | steel",
+        "Toyshop | teal",
+        "Toyshop | toy_blue",
+        "Toyshop | toy_cream",
+        "Toyshop | toy_green",
+        "Toyshop | toy_yellow"
+      ]
+    }
+  ],
+  "views": [
+    "overview.png",
+    "plush-and-play-detail.png",
+    "checkout-and-display-detail.png",
+    "plush-catalogue.png",
+    "wooden-toy-catalogue.png",
+    "shelf-upgrade-0-1-2.png"
+  ],
+  "view_collections": {
+    "overview.png": "Showcase | mall toy boutique",
+    "plush-and-play-detail.png": "Showcase | mall toy boutique",
+    "checkout-and-display-detail.png": "Showcase | mall toy boutique",
+    "plush-catalogue.png": "Showcase | original stuffed animals",
+    "wooden-toy-catalogue.png": "Showcase | wooden toys and miniature playsets",
+    "shelf-upgrade-0-1-2.png": "Showcase | toy display shelf upgrade 0 1 2"
+  },
+  "checks": [
+    "Saved file reopened, all collections asset marked.",
+    "Each marked collection appended into empty Blender scene, evaluated geometry bounds, triangles and materials measured.",
+    "No external library links, font objects, unpacked file images.",
+    "Original plush forms and box pictograms only; no borrowed characters or textures."
+  ],
+  "facility_upgrade_paths": {
+    "toy_display_shelf": [
+      "toyshop_toy_display_shelf_lv0",
+      "toyshop_toy_display_shelf_lv1",
+      "toyshop_toy_display_shelf_lv2"
+    ]
+  },
+  "limits": [
+    "Static editable art only. No animation, collision, material baking, physics, LOD or engine export tests."
+  ]
+}

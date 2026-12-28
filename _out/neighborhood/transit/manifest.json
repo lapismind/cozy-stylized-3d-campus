@@ -1,0 +1,804 @@
+{
+  "units": "m",
+  "axis": "+Z up",
+  "source": "src/transit.py",
+  "notes": "23 independently appendable modules/variations + 3 showcase compositions. No linked references. Bus is intentionally a partial interior and does not model a road-ready vehicle. Graphic map and destination panel are fictional.",
+  "assets": {
+    "pavement_module": {
+      "collection": "Transit_pavement_module",
+      "min_m": [
+        -1.5,
+        -0.71,
+        0.0
+      ],
+      "max_m": [
+        1.5,
+        1.25,
+        0.152
+      ],
+      "size_m": [
+        3.0,
+        1.96,
+        0.152
+      ],
+      "evaluated_parts": 10,
+      "evaluated_triangles": 1880,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | concrete",
+        "Transit | cream",
+        "Transit | ivory"
+      ]
+    },
+    "tactile_warning_tile": {
+      "collection": "Transit_tactile_warning_tile",
+      "min_m": [
+        -0.21,
+        -0.21,
+        0.0
+      ],
+      "max_m": [
+        0.21,
+        0.21,
+        0.04
+      ],
+      "size_m": [
+        0.42,
+        0.42,
+        0.04
+      ],
+      "evaluated_parts": 26,
+      "evaluated_triangles": 12888,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | gold",
+        "Transit | ochre"
+      ]
+    },
+    "road_segment": {
+      "collection": "Transit_road_segment",
+      "min_m": [
+        -1.5,
+        -1.4,
+        0.0
+      ],
+      "max_m": [
+        1.5,
+        1.4,
+        0.114
+      ],
+      "size_m": [
+        3.0,
+        2.8,
+        0.114
+      ],
+      "evaluated_parts": 5,
+      "evaluated_triangles": 940,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | asphalt",
+        "Transit | chalk",
+        "Transit | ivory"
+      ]
+    },
+    "shelter": {
+      "collection": "Transit_shelter",
+      "min_m": [
+        -1.735,
+        -0.805,
+        0.0
+      ],
+      "max_m": [
+        1.735,
+        0.805,
+        2.66
+      ],
+      "size_m": [
+        3.47,
+        1.61,
+        2.66
+      ],
+      "evaluated_parts": 31,
+      "evaluated_triangles": 5828,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | cream",
+        "Transit | deep",
+        "Transit | glass",
+        "Transit | light",
+        "Transit | mint",
+        "Transit | teal"
+      ]
+    },
+    "bench": {
+      "collection": "Transit_bench",
+      "min_m": [
+        -0.984,
+        -0.245,
+        0.0
+      ],
+      "max_m": [
+        0.984,
+        0.3021,
+        0.8902
+      ],
+      "size_m": [
+        1.968,
+        0.5471,
+        0.8902
+      ],
+      "evaluated_parts": 18,
+      "evaluated_triangles": 3736,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | deep",
+        "Transit | teal",
+        "Transit | wood"
+      ]
+    },
+    "stop_marker": {
+      "collection": "Transit_stop_marker",
+      "min_m": [
+        -0.235,
+        -0.125,
+        0.0
+      ],
+      "max_m": [
+        0.235,
+        0.125,
+        2.44
+      ],
+      "size_m": [
+        0.47,
+        0.25,
+        2.44
+      ],
+      "evaluated_parts": 14,
+      "evaluated_triangles": 2952,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | blue",
+        "Transit | cream",
+        "Transit | deep",
+        "Transit | ochre",
+        "Transit | rust",
+        "Transit | teal"
+      ]
+    },
+    "route_board": {
+      "collection": "Transit_route_board",
+      "min_m": [
+        -0.455,
+        -0.105,
+        0.0
+      ],
+      "max_m": [
+        0.455,
+        0.105,
+        2.07
+      ],
+      "size_m": [
+        0.91,
+        0.21,
+        2.07
+      ],
+      "evaluated_parts": 64,
+      "evaluated_triangles": 21080,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | black",
+        "Transit | blue",
+        "Transit | cream",
+        "Transit | deep",
+        "Transit | rust",
+        "Transit | teal"
+      ]
+    },
+    "litter_bin": {
+      "collection": "Transit_litter_bin",
+      "min_m": [
+        -0.195,
+        -0.203,
+        0.0
+      ],
+      "max_m": [
+        0.195,
+        0.185,
+        0.813
+      ],
+      "size_m": [
+        0.39,
+        0.388,
+        0.813
+      ],
+      "evaluated_parts": 8,
+      "evaluated_triangles": 1504,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | black",
+        "Transit | cream",
+        "Transit | deep",
+        "Transit | mint",
+        "Transit | teal"
+      ]
+    },
+    "safety_rail": {
+      "collection": "Transit_safety_rail",
+      "min_m": [
+        -0.58,
+        -0.085,
+        0.0
+      ],
+      "max_m": [
+        0.58,
+        0.085,
+        1.0121
+      ],
+      "size_m": [
+        1.16,
+        0.17,
+        1.0121
+      ],
+      "evaluated_parts": 5,
+      "evaluated_triangles": 876,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | cream",
+        "Transit | deep",
+        "Transit | teal"
+      ]
+    },
+    "planter": {
+      "collection": "Transit_planter",
+      "min_m": [
+        -0.335,
+        -0.2988,
+        0.0
+      ],
+      "max_m": [
+        0.335,
+        0.3007,
+        0.976
+      ],
+      "size_m": [
+        0.67,
+        0.5995,
+        0.976
+      ],
+      "evaluated_parts": 31,
+      "evaluated_triangles": 22756,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | clay",
+        "Transit | ivory",
+        "Transit | leaf",
+        "Transit | leaf2",
+        "Transit | soil"
+      ]
+    },
+    "cycle_rack": {
+      "collection": "Transit_cycle_rack",
+      "min_m": [
+        -0.66,
+        -0.37,
+        0.0
+      ],
+      "max_m": [
+        0.66,
+        0.37,
+        0.4977
+      ],
+      "size_m": [
+        1.32,
+        0.74,
+        0.4977
+      ],
+      "evaluated_parts": 10,
+      "evaluated_triangles": 1448,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | deep",
+        "Transit | steel",
+        "Transit | teal"
+      ]
+    },
+    "basket_bicycle": {
+      "collection": "Transit_basket_bicycle",
+      "min_m": [
+        -0.8715,
+        -0.2879,
+        0.0016
+      ],
+      "max_m": [
+        0.8815,
+        0.2879,
+        1.0045
+      ],
+      "size_m": [
+        1.753,
+        0.5758,
+        1.0029
+      ],
+      "evaluated_parts": 98,
+      "evaluated_triangles": 51920,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | black",
+        "Transit | cream",
+        "Transit | deep",
+        "Transit | gold",
+        "Transit | rubber",
+        "Transit | rust",
+        "Transit | steel",
+        "Transit | teal",
+        "Transit | wood"
+      ]
+    },
+    "electric_bicycle": {
+      "collection": "Transit_electric_bicycle",
+      "min_m": [
+        -0.8715,
+        -0.2879,
+        0.0016
+      ],
+      "max_m": [
+        0.8815,
+        0.2879,
+        1.0045
+      ],
+      "size_m": [
+        1.753,
+        0.5758,
+        1.0029
+      ],
+      "evaluated_parts": 75,
+      "evaluated_triangles": 41628,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | black",
+        "Transit | blue",
+        "Transit | cream",
+        "Transit | deep",
+        "Transit | rubber",
+        "Transit | rust",
+        "Transit | steel"
+      ]
+    },
+    "double_seat": {
+      "collection": "Transit_double_seat",
+      "min_m": [
+        -0.444,
+        -0.2325,
+        0.0
+      ],
+      "max_m": [
+        0.444,
+        0.2505,
+        1.1145
+      ],
+      "size_m": [
+        0.888,
+        0.483,
+        1.1145
+      ],
+      "evaluated_parts": 21,
+      "evaluated_triangles": 3948,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | cream",
+        "Transit | deep",
+        "Transit | fabric",
+        "Transit | mint",
+        "Transit | navy"
+      ]
+    },
+    "priority_double_seat": {
+      "collection": "Transit_priority_double_seat",
+      "min_m": [
+        -0.444,
+        -0.2325,
+        0.0
+      ],
+      "max_m": [
+        0.444,
+        0.2505,
+        1.1145
+      ],
+      "size_m": [
+        0.888,
+        0.483,
+        1.1145
+      ],
+      "evaluated_parts": 24,
+      "evaluated_triangles": 4512,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | clay",
+        "Transit | cream",
+        "Transit | deep",
+        "Transit | fabric2",
+        "Transit | navy",
+        "Transit | rust"
+      ]
+    },
+    "grab_pole": {
+      "collection": "Transit_grab_pole",
+      "min_m": [
+        -0.063,
+        -0.063,
+        0.0
+      ],
+      "max_m": [
+        0.063,
+        0.063,
+        2.059
+      ],
+      "size_m": [
+        0.126,
+        0.126,
+        2.059
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 3048,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | deep",
+        "Transit | gold",
+        "Transit | ochre",
+        "Transit | steel"
+      ]
+    },
+    "handstrap": {
+      "collection": "Transit_handstrap",
+      "min_m": [
+        -0.1371,
+        -0.0483,
+        -0.0024
+      ],
+      "max_m": [
+        0.1371,
+        0.0483,
+        0.4033
+      ],
+      "size_m": [
+        0.2742,
+        0.0966,
+        0.4057
+      ],
+      "evaluated_parts": 5,
+      "evaluated_triangles": 1828,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | cream",
+        "Transit | deep",
+        "Transit | ochre"
+      ]
+    },
+    "card_reader": {
+      "collection": "Transit_card_reader",
+      "min_m": [
+        -0.1175,
+        -0.1507,
+        0.0
+      ],
+      "max_m": [
+        0.1175,
+        0.11,
+        1.3746
+      ],
+      "size_m": [
+        0.235,
+        0.2607,
+        1.3746
+      ],
+      "evaluated_parts": 10,
+      "evaluated_triangles": 2200,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | cream",
+        "Transit | deep",
+        "Transit | display",
+        "Transit | mint",
+        "Transit | ochre"
+      ]
+    },
+    "destination_panel": {
+      "collection": "Transit_destination_panel",
+      "min_m": [
+        -0.46,
+        -0.0965,
+        0.0
+      ],
+      "max_m": [
+        0.46,
+        0.075,
+        0.276
+      ],
+      "size_m": [
+        0.92,
+        0.1715,
+        0.276
+      ],
+      "evaluated_parts": 18,
+      "evaluated_triangles": 3384,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | cream",
+        "Transit | display",
+        "Transit | navy",
+        "Transit | ochre"
+      ]
+    },
+    "driver_cockpit": {
+      "collection": "Transit_driver_cockpit",
+      "min_m": [
+        -0.455,
+        -0.8011,
+        0.0
+      ],
+      "max_m": [
+        0.455,
+        0.4386,
+        1.293
+      ],
+      "size_m": [
+        0.91,
+        1.2397,
+        1.293
+      ],
+      "evaluated_parts": 28,
+      "evaluated_triangles": 10980,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | black",
+        "Transit | cream",
+        "Transit | deep",
+        "Transit | display",
+        "Transit | fabric",
+        "Transit | navy"
+      ]
+    },
+    "entry_step": {
+      "collection": "Transit_entry_step",
+      "min_m": [
+        -0.475,
+        -0.23,
+        0.0
+      ],
+      "max_m": [
+        0.475,
+        0.23,
+        0.143
+      ],
+      "size_m": [
+        0.95,
+        0.46,
+        0.143
+      ],
+      "evaluated_parts": 12,
+      "evaluated_triangles": 2256,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | black",
+        "Transit | navy",
+        "Transit | ochre",
+        "Transit | rubber"
+      ]
+    },
+    "bus_cutaway_shell": {
+      "collection": "Transit_bus_cutaway_shell",
+      "min_m": [
+        -3.75,
+        -1.24,
+        0.0
+      ],
+      "max_m": [
+        3.75,
+        1.285,
+        2.22
+      ],
+      "size_m": [
+        7.5,
+        2.525,
+        2.22
+      ],
+      "evaluated_parts": 61,
+      "evaluated_triangles": 11468,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | blue",
+        "Transit | concrete",
+        "Transit | cream",
+        "Transit | deep",
+        "Transit | glass",
+        "Transit | light",
+        "Transit | mint",
+        "Transit | navy",
+        "Transit | ochre",
+        "Transit | teal"
+      ]
+    },
+    "overhead_rail": {
+      "collection": "Transit_overhead_rail",
+      "min_m": [
+        -3.07,
+        -0.026,
+        -0.0
+      ],
+      "max_m": [
+        3.07,
+        0.63,
+        0.1388
+      ],
+      "size_m": [
+        6.14,
+        0.656,
+        0.1388
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 964,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | ochre"
+      ]
+    },
+    "showcase_bus_stop": {
+      "collection": "Transit_showcase_bus_stop",
+      "min_m": [
+        -4.5,
+        -2.5,
+        -0.22
+      ],
+      "max_m": [
+        4.5,
+        2.5,
+        2.81
+      ],
+      "size_m": [
+        9.0,
+        5.0,
+        3.03
+      ],
+      "evaluated_parts": 582,
+      "evaluated_triangles": 252592,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | asphalt",
+        "Transit | black",
+        "Transit | blue",
+        "Transit | chalk",
+        "Transit | clay",
+        "Transit | concrete",
+        "Transit | cream",
+        "Transit | deep",
+        "Transit | glass",
+        "Transit | gold",
+        "Transit | ivory",
+        "Transit | leaf",
+        "Transit | leaf2",
+        "Transit | light",
+        "Transit | mint",
+        "Transit | ochre",
+        "Transit | rubber",
+        "Transit | rust",
+        "Transit | soil",
+        "Transit | steel",
+        "Transit | teal",
+        "Transit | wood"
+      ]
+    },
+    "showcase_bus_cutaway": {
+      "collection": "Transit_showcase_bus_cutaway",
+      "min_m": [
+        -3.99,
+        -1.61,
+        -0.18
+      ],
+      "max_m": [
+        3.99,
+        1.56,
+        2.269
+      ],
+      "size_m": [
+        7.98,
+        3.17,
+        2.449
+      ],
+      "evaluated_parts": 383,
+      "evaluated_triangles": 91440,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | black",
+        "Transit | blue",
+        "Transit | clay",
+        "Transit | concrete",
+        "Transit | cream",
+        "Transit | deep",
+        "Transit | display",
+        "Transit | fabric",
+        "Transit | fabric2",
+        "Transit | glass",
+        "Transit | gold",
+        "Transit | ivory",
+        "Transit | light",
+        "Transit | mint",
+        "Transit | navy",
+        "Transit | ochre",
+        "Transit | rubber",
+        "Transit | rust",
+        "Transit | steel",
+        "Transit | teal"
+      ]
+    },
+    "showcase_commuter_props": {
+      "collection": "Transit_showcase_commuter_props",
+      "min_m": [
+        -3.9,
+        -2.25,
+        -0.19
+      ],
+      "max_m": [
+        3.9,
+        2.25,
+        2.44
+      ],
+      "size_m": [
+        7.8,
+        4.5,
+        2.63
+      ],
+      "evaluated_parts": 474,
+      "evaluated_triangles": 193132,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Transit | black",
+        "Transit | blue",
+        "Transit | clay",
+        "Transit | cream",
+        "Transit | deep",
+        "Transit | display",
+        "Transit | fabric",
+        "Transit | fabric2",
+        "Transit | gold",
+        "Transit | ivory",
+        "Transit | leaf",
+        "Transit | leaf2",
+        "Transit | mint",
+        "Transit | navy",
+        "Transit | ochre",
+        "Transit | rubber",
+        "Transit | rust",
+        "Transit | soil",
+        "Transit | steel",
+        "Transit | teal",
+        "Transit | wood"
+      ]
+    }
+  }
+}

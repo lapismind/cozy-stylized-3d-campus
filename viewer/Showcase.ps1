@@ -1,4 +1,4 @@
-﻿param([switch]$SelfTest)
+﻿param([switch]$SelfTest,[switch]$CatalogTest)
 $ErrorActionPreference='Stop'
 Add-Type -AssemblyName System.Windows.Forms
 Add-Type -AssemblyName System.Drawing
@@ -21,29 +21,70 @@ function ResolveAsset([string]$relative){
     if([IO.Path]::IsPathRooted($relative)){throw 'Absolute asset path not allowed'}
     $full=[IO.Path]::GetFullPath((Join-Path $root $relative))
     if(-not $full.StartsWith($root+[IO.Path]::DirectorySeparatorChar,[StringComparison]::OrdinalIgnoreCase)){throw 'Asset outside _out'}
+    # Catalog references may not redirect through symlinks/junctions.
+    $node=$full
+    while($node -and $node.StartsWith($root,[StringComparison]::OrdinalIgnoreCase)){
+        if(Test-Path -LiteralPath $node){
+            $item=Get-Item -LiteralPath $node -Force
+            if(($item.Attributes -band [IO.FileAttributes]::ReparsePoint) -ne 0){throw 'Reparse-point asset path not allowed'}
+        }
+        if($node -eq $root){break}
+        $node=[IO.Path]::GetDirectoryName($node)
+    }
     return $full
 }
 $records=(Get-Content -LiteralPath (Join-Path $here 'catalog.json') -Encoding UTF8 -Raw | ConvertFrom-Json)
 $extDir=Join-Path $here 'catalog.d'
 if(Test-Path -LiteralPath $extDir){
     foreach($file in Get-ChildItem -LiteralPath $extDir -Filter '*.json' -File | Sort-Object Name){
-        try{$records+=(Get-Content -LiteralPath $file.FullName -Encoding UTF8 -Raw | ConvertFrom-Json)}catch{Write-Warning "Skipped $($file.Name): $_"}
+        try{$records+=(Get-Content -LiteralPath $file.FullName -Encoding UTF8 -Raw | ConvertFrom-Json)}catch{if($CatalogTest){throw}; Write-Warning "Skipped $($file.Name): $_"}
     }
 }
 $valid=New-Object 'System.Collections.Generic.List[Object]'
 foreach($row in $records){
     try{
         if(!$row.group -or !$row.name){throw 'Invalid record'}
-        $pics=@($row.images | ForEach-Object {ResolveAsset $_} | Where-Object {Test-Path -LiteralPath $_ -PathType Leaf})
-        if($pics.Count -eq 0){continue}
+        $pics=@($row.images | ForEach-Object {
+            $candidate=ResolveAsset $_
+            if([IO.Path]::GetExtension($candidate) -notin '.png','.jpg','.jpeg'){throw 'Unsupported preview extension'}
+            if(Test-Path -LiteralPath $candidate -PathType Leaf){$candidate}
+            elseif($CatalogTest){throw "Missing preview: $_"}
+        })
+        if($pics.Count -eq 0){if($CatalogTest){throw 'No preview'}; continue}
         $model=$null
-        if($row.blend){$candidate=ResolveAsset $row.blend; if([IO.Path]::GetExtension($candidate) -eq '.blend' -and (Test-Path -LiteralPath $candidate -PathType Leaf)){$model=$candidate}}
-        $valid.Add([pscustomobject]@{Group=$row.group;Name=$row.name;Images=$pics;Model=$model;Collection=$(if($row.collection -match '^[a-zA-Z0-9_ |\-]{1,80}$'){[string]$row.collection}else{''})})
-    }catch{Write-Warning "Skipped entry $($row.name): $_"}
+        if($row.blend){
+            $candidate=ResolveAsset $row.blend
+            if([IO.Path]::GetExtension($candidate) -eq '.blend' -and (Test-Path -LiteralPath $candidate -PathType Leaf)){$model=$candidate}
+            elseif($CatalogTest){throw "Missing or invalid model: $($row.blend)"}
+        }
+        if($row.collection -and $row.collection -notmatch '^[a-zA-Z0-9_ |.\-]{1,80}$'){throw 'Unsupported collection name'}
+        $valid.Add([pscustomobject]@{Group=$row.group;Name=$row.name;Images=$pics;Model=$model;Collection=[string]$row.collection})
+    }catch{if($CatalogTest){throw}; Write-Warning "Skipped entry $($row.name): $_"}
 }
 if($valid.Count -eq 0){throw 'No usable rendered asset previews'}
+if($CatalogTest){
+    if($valid.Count -ne @($records).Count){throw 'Catalog row count mismatch'}
+    $modelCount=@($valid|ForEach-Object {$_.Model}|Where-Object {$_}|Sort-Object -Unique).Count
+    $imageCount=($valid|ForEach-Object {$_.Images.Count}|Measure-Object -Sum).Sum
+    $decoded=0
+    foreach($asset in $valid){
+        foreach($path in $asset.Images){
+            $stream=[IO.File]::OpenRead($path)
+            try{
+                $image=[Drawing.Image]::FromStream($stream,$false,$true)
+                try{
+                    if($image.Width -lt 1 -or $image.Height -lt 1){throw "Invalid image size: $path"}
+                    $decoded++
+                }finally{$image.Dispose()}
+            }finally{$stream.Dispose()}
+        }
+    }
+    if($decoded -ne $imageCount){throw 'Preview decode count mismatch'}
+    Write-Output ("COZY_CATALOG_TEST entries="+$valid.Count+" images="+$imageCount+" decoded="+$decoded+" models="+$modelCount)
+    exit 0
+}
 $form=New-Object System.Windows.Forms.Form
-$form.Text='Cozy Campus | 校园资产展'
+$form.Text='Cozy Stylized 3D | 微缩手作资产展'
 $form.StartPosition='CenterScreen'
 $form.Size=New-Object Drawing.Size(1320,860)
 $form.MinimumSize=New-Object Drawing.Size(1160,660)
@@ -158,7 +199,7 @@ if($SelfTest){
     }
     $tree.SelectedNode=$tree.Nodes[0].Nodes[0]
     [Windows.Forms.Application]::DoEvents()
-    $test=Join-Path ([IO.Path]::GetTempPath()) 'CozyCampus-viewer-selftest.png'
+    $test=Join-Path ([IO.Path]::GetTempPath()) 'CozyStylized3D-viewer-selftest.png'
     $capture=New-Object Drawing.Bitmap($form.Width,$form.Height)
     $form.DrawToBitmap($capture,(New-Object Drawing.Rectangle(0,0,$form.Width,$form.Height)))
     $capture.Save($test,[Drawing.Imaging.ImageFormat]::Png)

@@ -1,0 +1,363 @@
+[
+  {
+    "group": "街区 Neighborhood / 街区总体",
+    "name": "清晨街角｜跨套件组合",
+    "images": [
+      "neighborhood/morning_street/morning-overview.png",
+      "neighborhood/morning_street/market-breakfast-detail.png",
+      "neighborhood/morning_street/flower-bus-stop-detail.png"
+    ],
+    "blend": "neighborhood/morning_street/morning-street.blend",
+    "collection": "Neighborhood Morning Street"
+  },
+  {
+    "group": "街区 Neighborhood / 住家生活",
+    "name": "客厅",
+    "images": [
+      "neighborhood/home/living-room-overview.png",
+      "neighborhood/home/living-room-detail.png"
+    ],
+    "blend": "neighborhood/home/home-life.blend",
+    "collection": "home_living_room"
+  },
+  {
+    "group": "街区 Neighborhood / 住家生活",
+    "name": "厨房与餐厅",
+    "images": [
+      "neighborhood/home/kitchen-room-overview.png",
+      "neighborhood/home/kitchen-counter-detail.png",
+      "neighborhood/home/kitchen-dining-detail.png"
+    ],
+    "blend": "neighborhood/home/home-life.blend",
+    "collection": "home_kitchen_room"
+  },
+  {
+    "group": "街区 Neighborhood / 住家生活",
+    "name": "客厅家具及小物件图录",
+    "images": [
+      "neighborhood/home/living-object-gallery.png"
+    ],
+    "blend": "neighborhood/home/home-life.blend",
+    "collection": "home_living_catalog"
+  },
+  {
+    "group": "街区 Neighborhood / 住家生活",
+    "name": "厨房电器和餐具图录",
+    "images": [
+      "neighborhood/home/kitchen-object-gallery.png"
+    ],
+    "blend": "neighborhood/home/home-life.blend",
+    "collection": "home_kitchen_catalog"
+  },
+  {
+    "group": "街区 Neighborhood / 早餐小店",
+    "name": "早餐铺与推车",
+    "images": [
+      "neighborhood/food_street/overview.png",
+      "neighborhood/food_street/counter-detail.png",
+      "neighborhood/food_street/dining-detail.png",
+      "neighborhood/food_street/pushcart-detail.png"
+    ],
+    "blend": "neighborhood/food_street/breakfast-neighborhood.blend",
+    "collection": "Showcase | neighborhood breakfast nook"
+  },
+  {
+    "group": "街区 Neighborhood / 早餐小店",
+    "name": "菜品与生活物件图录",
+    "images": [
+      "neighborhood/food_street/food-and-props-kit.png"
+    ],
+    "blend": "neighborhood/food_street/breakfast-neighborhood.blend",
+    "collection": "Showcase | breakfast tabletop and food kit"
+  },
+  {
+    "group": "街区 Neighborhood / 菜摊与花店",
+    "name": "早市生鲜摊",
+    "images": [
+      "neighborhood/market/market-overview.png",
+      "neighborhood/market/market-detail.png"
+    ],
+    "blend": "neighborhood/market/market.blend",
+    "collection": "Market | Morning produce market"
+  },
+  {
+    "group": "街区 Neighborhood / 菜摊与花店",
+    "name": "邻里花店",
+    "images": [
+      "neighborhood/market/flower-shop-overview.png",
+      "neighborhood/market/flower-shop-detail.png"
+    ],
+    "blend": "neighborhood/market/market.blend",
+    "collection": "Market | Neighborhood flower shop"
+  },
+  {
+    "group": "街区 Neighborhood / 菜摊与花店",
+    "name": "果蔬和花艺图录",
+    "images": [
+      "neighborhood/market/produce-catalog.png",
+      "neighborhood/market/floristry-catalog.png"
+    ]
+  },
+  {
+    "group": "街区 Neighborhood / 通勤交通",
+    "name": "公交站亭与骑行",
+    "images": [
+      "neighborhood/transit/bus-stop-overview.png",
+      "neighborhood/transit/shelter-detail.png",
+      "neighborhood/transit/cycle-parking-detail.png"
+    ],
+    "blend": "neighborhood/transit/transit.blend",
+    "collection": "Transit_showcase_bus_stop"
+  },
+  {
+    "group": "街区 Neighborhood / 通勤交通",
+    "name": "城市公交车内饰剖面",
+    "images": [
+      "neighborhood/transit/bus-interior-overview.png",
+      "neighborhood/transit/driver-detail.png",
+      "neighborhood/transit/seating-detail.png"
+    ],
+    "blend": "neighborhood/transit/transit.blend",
+    "collection": "Transit_showcase_bus_cutaway"
+  },
+  {
+    "group": "街区 Neighborhood / 通勤交通",
+    "name": "交通器具图录",
+    "images": [
+      "neighborhood/transit/commuter-props-overview.png",
+      "neighborhood/transit/previews/basket_bicycle.png",
+      "neighborhood/transit/previews/card_reader.png",
+      "neighborhood/transit/previews/double_seat.png",
+      "neighborhood/transit/previews/driver_cockpit.png",
+      "neighborhood/transit/previews/electric_bicycle.png",
+      "neighborhood/transit/previews/handstrap.png",
+      "neighborhood/transit/previews/priority_double_seat.png",
+      "neighborhood/transit/previews/route_board.png",
+      "neighborhood/transit/previews/shelter.png",
+      "neighborhood/transit/previews/stop_marker.png"
+    ],
+    "blend": "neighborhood/transit/transit.blend",
+    "collection": "Transit_showcase_commuter_props"
+  },
+  {
+    "group": "街区 Neighborhood / 手作工作室",
+    "name": "缝纫与旧物修复",
+    "images": [
+      "neighborhood/hobby/hobby-overview.png",
+      "neighborhood/hobby/sewing-detail.png",
+      "neighborhood/hobby/restoration-detail.png"
+    ],
+    "blend": "neighborhood/hobby/hobby-studio.blend",
+    "collection": "Hobby.Hobby studio room"
+  },
+  {
+    "group": "街区 Neighborhood / 手作工作室",
+    "name": "缝纫与修复物件图录",
+    "images": [
+      "neighborhood/hobby/sewing-kit.png",
+      "neighborhood/hobby/restoration-kit.png"
+    ]
+  },
+  {
+    "group": "街区 Neighborhood / 街巷和社区",
+    "name": "旧街店面与住家入口",
+    "images": [
+      "neighborhood/street_modules/lane-overview.png",
+      "neighborhood/street_modules/lane-entry-detail.png",
+      "neighborhood/street_modules/lane-shop-detail.png"
+    ],
+    "blend": "neighborhood/street_modules/street-modules.blend",
+    "collection": "NBL_ST_neighborhood_lane"
+  },
+  {
+    "group": "街区 Neighborhood / 街巷和社区",
+    "name": "社区喝茶休憩角",
+    "images": [
+      "neighborhood/street_modules/courtyard-overview.png",
+      "neighborhood/street_modules/courtyard-tea-detail.png"
+    ],
+    "blend": "neighborhood/street_modules/street-modules.blend",
+    "collection": "NBL_ST_neighborhood_courtyard"
+  },
+  {
+    "group": "街区 Neighborhood / 街巷和社区",
+    "name": "街道模块与日常用品",
+    "images": [
+      "neighborhood/street_modules/street-props-catalog.png"
+    ]
+  },
+  {
+    "group": "街区 Neighborhood / 老街 · 理发店",
+    "name": "理发店｜完整场景",
+    "blend": "neighborhood/barbershop/barbershop.blend",
+    "collection": "barber_barbershop",
+    "images": [
+      "neighborhood/barbershop/barbershop-overview.png",
+      "neighborhood/barbershop/barber-stations-detail.png",
+      "neighborhood/barbershop/shampoo-detail.png"
+    ]
+  },
+  {
+    "group": "街区 Neighborhood / 老街 · 理发店",
+    "name": "理发小物件图录",
+    "blend": "neighborhood/barbershop/barbershop.blend",
+    "collection": "barber_catalog_props",
+    "images": [
+      "neighborhood/barbershop/grooming-props-catalog.png"
+    ]
+  },
+  {
+    "group": "街区 Neighborhood / 老街 · 理发店",
+    "name": "理发家具图录",
+    "blend": "neighborhood/barbershop/barbershop.blend",
+    "collection": "barber_catalog_furniture",
+    "images": [
+      "neighborhood/barbershop/barber-furniture-catalog.png"
+    ]
+  },
+  {
+    "group": "街区 Neighborhood / 老街 · 照相馆",
+    "name": "照相馆｜完整场景",
+    "blend": "neighborhood/photo_studio/photo-studio.blend",
+    "collection": "Photo.Neighborhood photo studio",
+    "images": [
+      "neighborhood/photo_studio/studio-overview.png"
+    ]
+  },
+  {
+    "group": "街区 Neighborhood / 老街 · 照相馆",
+    "name": "布景和摄影机位",
+    "blend": "neighborhood/photo_studio/photo-studio.blend",
+    "collection": "Photo.Portrait equipment setup",
+    "images": [
+      "neighborhood/photo_studio/portrait-equipment-detail.png"
+    ]
+  },
+  {
+    "group": "街区 Neighborhood / 老街 · 照相馆",
+    "name": "照片打印台",
+    "blend": "neighborhood/photo_studio/photo-studio.blend",
+    "collection": "Photo.Photo service counter showcase",
+    "images": [
+      "neighborhood/photo_studio/print-counter-detail.png"
+    ]
+  },
+  {
+    "group": "街区 Neighborhood / 老街 · 照相馆",
+    "name": "摄影单件图录",
+    "blend": "neighborhood/photo_studio/photo-studio.blend",
+    "collection": "Photo.Photo small props catalog",
+    "images": [
+      "neighborhood/photo_studio/photo-small-objects.png"
+    ]
+  },
+  {
+    "group": "街区 Neighborhood / 老街 · 糕点铺",
+    "name": "糕点售卖与制作",
+    "blend": "neighborhood/bakery/neighborhood-bakery.blend",
+    "collection": "Bakery Showcase | Neighborhood pastry shop",
+    "images": [
+      "neighborhood/bakery/bakery-overview.png",
+      "neighborhood/bakery/pastry-counter-detail.png",
+      "neighborhood/bakery/bakery-prep-detail.png",
+      "neighborhood/bakery/bakery-seating-detail.png"
+    ]
+  },
+  {
+    "group": "街区 Neighborhood / 老街 · 糕点铺",
+    "name": "面包糕点图录",
+    "blend": "neighborhood/bakery/neighborhood-bakery.blend",
+    "collection": "Bakery Showcase | Bread and pastry catalog",
+    "images": [
+      "neighborhood/bakery/bread-pastry-catalog.png"
+    ]
+  },
+  {
+    "group": "街区 Neighborhood / 老街 · 糕点铺",
+    "name": "包装与工具图录",
+    "blend": "neighborhood/bakery/neighborhood-bakery.blend",
+    "collection": "Bakery Showcase | Packaging and tools catalog",
+    "images": [
+      "neighborhood/bakery/packaging-tools-catalog.png"
+    ]
+  },
+  {
+    "group": "街区 Neighborhood / 老街 · 书报文具",
+    "name": "书报文具店",
+    "blend": "neighborhood/bookshop/neighborhood-bookshop.blend",
+    "collection": "Showcase | neighborhood bookshop and stationery corner",
+    "images": [
+      "neighborhood/bookshop/overview.png",
+      "neighborhood/bookshop/books-and-reading-detail.png",
+      "neighborhood/bookshop/checkout-and-stationery-detail.png"
+    ]
+  },
+  {
+    "group": "街区 Neighborhood / 老街 · 书报文具",
+    "name": "街边报刊亭",
+    "blend": "neighborhood/bookshop/neighborhood-bookshop.blend",
+    "collection": "Showcase | neighborhood street newsstand",
+    "images": [
+      "neighborhood/bookshop/newsstand-overview.png"
+    ]
+  },
+  {
+    "group": "街区 Neighborhood / 老街 · 书报文具",
+    "name": "书籍与文具图录",
+    "blend": "neighborhood/bookshop/neighborhood-bookshop.blend",
+    "collection": "Showcase | books and stationery objects",
+    "images": [
+      "neighborhood/bookshop/books-and-stationery-kit.png"
+    ]
+  },
+  {
+    "group": "街区 Neighborhood / 老街 · 自行车维修",
+    "name": "修车铺",
+    "blend": "neighborhood/bike_repair/bike-repair.blend",
+    "collection": "BikeRepair_showcase_bicycle_repair_shop",
+    "images": [
+      "neighborhood/bike_repair/bike-repair-overview.png",
+      "neighborhood/bike_repair/workbench-detail.png",
+      "neighborhood/bike_repair/repair-stand-detail.png"
+    ]
+  },
+  {
+    "group": "街区 Neighborhood / 老街 · 自行车维修",
+    "name": "修理及小工具图录",
+    "blend": "neighborhood/bike_repair/bike-repair.blend",
+    "collection": "BikeRepair_showcase_bicycle_repair_props",
+    "images": [
+      "neighborhood/bike_repair/bike-repair-props.png",
+      "neighborhood/bike_repair/small-tools-detail.png"
+    ]
+  },
+  {
+    "group": "街区 Neighborhood / 老街 · 茶叶铺",
+    "name": "茶叶铺与试茶角",
+    "blend": "neighborhood/tea_shop/tea-shop.blend",
+    "collection": "Tea Shop | Neighborhood tea shop",
+    "images": [
+      "neighborhood/tea_shop/tea-shop-overview.png",
+      "neighborhood/tea_shop/tea-shop-retail-detail.png",
+      "neighborhood/tea_shop/tea-shop-tasting-detail.png"
+    ]
+  },
+  {
+    "group": "街区 Neighborhood / 老街 · 茶叶铺",
+    "name": "茶叶及茶具图录",
+    "blend": "neighborhood/tea_shop/tea-shop.blend",
+    "collection": "Tea Shop | Loose leaf and brewing display",
+    "images": [
+      "neighborhood/tea_shop/tea-goods-catalog.png"
+    ]
+  },
+  {
+    "group": "街区 Neighborhood / 老街 · 茶叶铺",
+    "name": "包装与茶工具图录",
+    "blend": "neighborhood/tea_shop/tea-shop.blend",
+    "collection": "Tea Shop | Packing and tea tools display",
+    "images": [
+      "neighborhood/tea_shop/tea-packing-tools-catalog.png"
+    ]
+  }
+]

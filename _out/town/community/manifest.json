@@ -1,0 +1,2033 @@
+{
+  "name": "Cozy Stylized 3D - Town Community Services",
+  "units": "metres",
+  "up": "+Z",
+  "origin": "floor or mounting edge; wall fixtures at local bottom",
+  "source": "src/community.py",
+  "assets": {
+    "sign_post": {
+      "collection": "community_sign_post",
+      "description": "Original postal envelope wall sign",
+      "category": "fixture",
+      "min_m": [
+        -0.33,
+        -0.058,
+        0.0
+      ],
+      "max_m": [
+        0.33,
+        0.03,
+        0.36
+      ],
+      "size_m": [
+        0.66,
+        0.088,
+        0.36
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 1556,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - cream",
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - smallink",
+        "Community - wood"
+      ]
+    },
+    "sign_clinic": {
+      "collection": "community_sign_clinic",
+      "description": "Original blue and white public-care wall sign",
+      "category": "fixture",
+      "min_m": [
+        -0.33,
+        -0.0635,
+        0.0
+      ],
+      "max_m": [
+        0.33,
+        0.03,
+        0.36
+      ],
+      "size_m": [
+        0.66,
+        0.0935,
+        0.36
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 2436,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - clinicblue",
+        "Community - offwhite",
+        "Community - smallink",
+        "Community - wood"
+      ]
+    },
+    "sign_info": {
+      "collection": "community_sign_info",
+      "description": "Generic information pictogram wall sign",
+      "category": "fixture",
+      "min_m": [
+        -0.26,
+        -0.053,
+        0.0
+      ],
+      "max_m": [
+        0.26,
+        0.03,
+        0.28
+      ],
+      "size_m": [
+        0.52,
+        0.083,
+        0.28
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 2136,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - smallink",
+        "Community - wood"
+      ]
+    },
+    "mailbox": {
+      "collection": "community_mailbox",
+      "description": "Individual mail cubby with slot and pull",
+      "category": "fixture",
+      "min_m": [
+        -0.16,
+        -0.15,
+        0.001
+      ],
+      "max_m": [
+        0.16,
+        0.125,
+        0.301
+      ],
+      "size_m": [
+        0.32,
+        0.275,
+        0.3
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 2136,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - gold",
+        "Community - metal",
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - postmint",
+        "Community - slate"
+      ]
+    },
+    "mail_bank": {
+      "collection": "community_mail_bank",
+      "description": "Sixteen mailbox cubbies assembled into a cabinet",
+      "category": "composition",
+      "min_m": [
+        -0.735,
+        -0.185,
+        0.004
+      ],
+      "max_m": [
+        0.735,
+        0.185,
+        1.454
+      ],
+      "size_m": [
+        1.47,
+        0.37,
+        1.45
+      ],
+      "evaluated_parts": 100,
+      "evaluated_triangles": 35376,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - gold",
+        "Community - lightwood",
+        "Community - metal",
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - postmint",
+        "Community - slate",
+        "Community - wood"
+      ]
+    },
+    "parcel_locker": {
+      "collection": "community_parcel_locker",
+      "description": "Six-door parcel locker cabinet",
+      "category": "fixture",
+      "min_m": [
+        -0.57,
+        -0.285,
+        0.0005
+      ],
+      "max_m": [
+        0.57,
+        0.26,
+        1.878
+      ],
+      "size_m": [
+        1.14,
+        0.545,
+        1.8775
+      ],
+      "evaluated_parts": 33,
+      "evaluated_triangles": 9900,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - clinicmint",
+        "Community - metal",
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - postmint",
+        "Community - smallink",
+        "Community - wood"
+      ]
+    },
+    "parcel_small": {
+      "collection": "community_parcel_small",
+      "description": "Small cardboard parcel with tape and abstract label",
+      "category": "prop",
+      "min_m": [
+        -0.145,
+        -0.121,
+        0.0
+      ],
+      "max_m": [
+        0.145,
+        0.1125,
+        0.1875
+      ],
+      "size_m": [
+        0.29,
+        0.2335,
+        0.1875
+      ],
+      "evaluated_parts": 15,
+      "evaluated_triangles": 4500,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - envelope",
+        "Community - kraft",
+        "Community - slate",
+        "Community - smallink",
+        "Community - tape",
+        "Community - walnut"
+      ]
+    },
+    "parcel_medium": {
+      "collection": "community_parcel_medium",
+      "description": "Medium parcel with realistic proportion change",
+      "category": "variant",
+      "min_m": [
+        -0.1975,
+        -0.1685,
+        0.0
+      ],
+      "max_m": [
+        0.1975,
+        0.16,
+        0.2675
+      ],
+      "size_m": [
+        0.395,
+        0.3285,
+        0.2675
+      ],
+      "evaluated_parts": 15,
+      "evaluated_triangles": 4500,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - envelope",
+        "Community - kraft",
+        "Community - slate",
+        "Community - smallink",
+        "Community - tape",
+        "Community - walnut"
+      ]
+    },
+    "parcel_stack": {
+      "collection": "community_parcel_stack",
+      "description": "Grouped stacked postal packages",
+      "category": "composition",
+      "min_m": [
+        -0.1975,
+        -0.1685,
+        0.0
+      ],
+      "max_m": [
+        0.1975,
+        0.16,
+        0.57825
+      ],
+      "size_m": [
+        0.395,
+        0.3285,
+        0.57825
+      ],
+      "evaluated_parts": 45,
+      "evaluated_triangles": 13500,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - envelope",
+        "Community - kraft",
+        "Community - slate",
+        "Community - smallink",
+        "Community - tape",
+        "Community - walnut"
+      ]
+    },
+    "envelope": {
+      "collection": "community_envelope",
+      "description": "Paper letter envelope with flap",
+      "category": "prop",
+      "min_m": [
+        -0.1125,
+        -0.0575,
+        0.0
+      ],
+      "max_m": [
+        0.1125,
+        0.0575,
+        0.00933
+      ],
+      "size_m": [
+        0.225,
+        0.115,
+        0.00933
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 656,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - envelope",
+        "Community - postgreen",
+        "Community - wood"
+      ]
+    },
+    "letter_stack": {
+      "collection": "community_letter_stack",
+      "description": "Offset envelopes for service counters",
+      "category": "composition",
+      "min_m": [
+        -0.11565,
+        -0.06239,
+        0.0
+      ],
+      "max_m": [
+        0.1155,
+        0.06338,
+        0.04533
+      ],
+      "size_m": [
+        0.23115,
+        0.12577,
+        0.04533
+      ],
+      "evaluated_parts": 15,
+      "evaluated_triangles": 3280,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - envelope",
+        "Community - postgreen",
+        "Community - wood"
+      ]
+    },
+    "form_sheet": {
+      "collection": "community_form_sheet",
+      "description": "Blank anonymous form sheet",
+      "category": "prop",
+      "min_m": [
+        -0.1,
+        -0.1415,
+        0.0
+      ],
+      "max_m": [
+        0.1,
+        0.1415,
+        0.006
+      ],
+      "size_m": [
+        0.2,
+        0.283,
+        0.006
+      ],
+      "evaluated_parts": 14,
+      "evaluated_triangles": 4200,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - clinicblue",
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - smallink"
+      ]
+    },
+    "form_stack": {
+      "collection": "community_form_stack",
+      "description": "Stacked public service forms",
+      "category": "composition",
+      "min_m": [
+        -0.10151,
+        -0.14362,
+        0.0
+      ],
+      "max_m": [
+        0.10149,
+        0.14404,
+        0.03
+      ],
+      "size_m": [
+        0.203,
+        0.28766,
+        0.03
+      ],
+      "evaluated_parts": 70,
+      "evaluated_triangles": 21000,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - clinicblue",
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - smallink"
+      ]
+    },
+    "tray": {
+      "collection": "community_tray",
+      "description": "Open paper document tray",
+      "category": "prop",
+      "min_m": [
+        -0.1335,
+        -0.1685,
+        0.0
+      ],
+      "max_m": [
+        0.1335,
+        0.169,
+        0.0765
+      ],
+      "size_m": [
+        0.267,
+        0.3375,
+        0.0765
+      ],
+      "evaluated_parts": 5,
+      "evaluated_triangles": 1500,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - postgreen",
+        "Community - postmint"
+      ]
+    },
+    "tray_forms": {
+      "collection": "community_tray_forms",
+      "description": "Document tray stocked with booklet forms",
+      "category": "composition",
+      "min_m": [
+        -0.1335,
+        -0.1685,
+        0.0
+      ],
+      "max_m": [
+        0.1335,
+        0.169,
+        0.0765
+      ],
+      "size_m": [
+        0.267,
+        0.3375,
+        0.0765
+      ],
+      "evaluated_parts": 75,
+      "evaluated_triangles": 22500,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - clinicblue",
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - postmint",
+        "Community - smallink"
+      ]
+    },
+    "clipboard": {
+      "collection": "community_clipboard",
+      "description": "Writing clipboard with anonymous sheet",
+      "category": "prop",
+      "min_m": [
+        -0.115,
+        -0.157,
+        0.0
+      ],
+      "max_m": [
+        0.115,
+        0.158,
+        0.052
+      ],
+      "size_m": [
+        0.23,
+        0.315,
+        0.052
+      ],
+      "evaluated_parts": 17,
+      "evaluated_triangles": 5436,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - clinicblue",
+        "Community - metal",
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - slate",
+        "Community - smallink",
+        "Community - wood"
+      ]
+    },
+    "pen": {
+      "collection": "community_pen",
+      "description": "Simple reusable writing pen",
+      "category": "prop",
+      "min_m": [
+        -0.007,
+        -0.08,
+        -0.001
+      ],
+      "max_m": [
+        0.007,
+        0.07,
+        0.013
+      ],
+      "size_m": [
+        0.014,
+        0.15,
+        0.014
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 1908,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - clinicblue",
+        "Community - metal",
+        "Community - slate"
+      ]
+    },
+    "pen_cup": {
+      "collection": "community_pen_cup",
+      "description": "Counter pen holder set",
+      "category": "prop",
+      "min_m": [
+        -0.052,
+        -0.052,
+        0.0
+      ],
+      "max_m": [
+        0.052,
+        0.052,
+        0.16028
+      ],
+      "size_m": [
+        0.104,
+        0.104,
+        0.16028
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 3680,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - clinicblue",
+        "Community - postmint",
+        "Community - wood"
+      ]
+    },
+    "stamp": {
+      "collection": "community_stamp",
+      "description": "Generic rubber office stamp",
+      "category": "prop",
+      "min_m": [
+        -0.041,
+        -0.035,
+        0.0
+      ],
+      "max_m": [
+        0.041,
+        0.035,
+        0.138
+      ],
+      "size_m": [
+        0.082,
+        0.07,
+        0.138
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 1860,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - slate",
+        "Community - walnut",
+        "Community - wood"
+      ]
+    },
+    "label_printer": {
+      "collection": "community_label_printer",
+      "description": "Compact label printer with output slip",
+      "category": "fixture",
+      "min_m": [
+        -0.1125,
+        -0.0915,
+        0.0
+      ],
+      "max_m": [
+        0.1125,
+        0.15747,
+        0.146
+      ],
+      "size_m": [
+        0.225,
+        0.24897,
+        0.146
+      ],
+      "evaluated_parts": 12,
+      "evaluated_triangles": 3936,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - envelope",
+        "Community - postgreen",
+        "Community - postmint",
+        "Community - slate",
+        "Community - smallink"
+      ]
+    },
+    "parcel_scale": {
+      "collection": "community_parcel_scale",
+      "description": "Static weighing platform and abstract display",
+      "category": "fixture",
+      "min_m": [
+        -0.21,
+        -0.18669,
+        0.0
+      ],
+      "max_m": [
+        0.21,
+        0.17,
+        0.14123
+      ],
+      "size_m": [
+        0.42,
+        0.35669,
+        0.14123
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 2100,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - blueglass",
+        "Community - metal",
+        "Community - offwhite",
+        "Community - postmint",
+        "Community - slate"
+      ]
+    },
+    "scale_parcel": {
+      "collection": "community_scale_parcel",
+      "description": "Parcel resting on scale platform",
+      "category": "composition",
+      "min_m": [
+        -0.21,
+        -0.18669,
+        0.0
+      ],
+      "max_m": [
+        0.21,
+        0.17,
+        0.3065
+      ],
+      "size_m": [
+        0.42,
+        0.35669,
+        0.3065
+      ],
+      "evaluated_parts": 22,
+      "evaluated_triangles": 6600,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - blueglass",
+        "Community - envelope",
+        "Community - kraft",
+        "Community - metal",
+        "Community - offwhite",
+        "Community - postmint",
+        "Community - slate",
+        "Community - smallink",
+        "Community - tape",
+        "Community - walnut"
+      ]
+    },
+    "terminal": {
+      "collection": "community_terminal",
+      "description": "Static card and number keypad terminal",
+      "category": "fixture",
+      "min_m": [
+        -0.086,
+        -0.107,
+        0.0
+      ],
+      "max_m": [
+        0.086,
+        0.06877,
+        0.20742
+      ],
+      "size_m": [
+        0.172,
+        0.17577,
+        0.20742
+      ],
+      "evaluated_parts": 12,
+      "evaluated_triangles": 3600,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - berry",
+        "Community - blueglass",
+        "Community - clinicmint",
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - slate"
+      ]
+    },
+    "queue_post": {
+      "collection": "community_queue_post",
+      "description": "Rounded weighted queue stanchion",
+      "category": "fixture",
+      "min_m": [
+        -0.15,
+        -0.15,
+        0.0
+      ],
+      "max_m": [
+        0.15,
+        0.15,
+        1.0185
+      ],
+      "size_m": [
+        0.3,
+        0.3,
+        1.0185
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 1908,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - metal",
+        "Community - postgreen"
+      ]
+    },
+    "queue_section": {
+      "collection": "community_queue_section",
+      "description": "Two weighted posts with fabric belt",
+      "category": "composition",
+      "min_m": [
+        -0.7,
+        -0.15,
+        0.0
+      ],
+      "max_m": [
+        0.7,
+        0.15,
+        1.0185
+      ],
+      "size_m": [
+        1.4,
+        0.3,
+        1.0185
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 4116,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - metal",
+        "Community - postgreen"
+      ]
+    },
+    "waiting_chair": {
+      "collection": "community_waiting_chair",
+      "description": "Individual sage padded public chair",
+      "category": "furniture",
+      "min_m": [
+        -0.33,
+        -0.2325,
+        0.015
+      ],
+      "max_m": [
+        0.33,
+        0.28198,
+        1.07969
+      ],
+      "size_m": [
+        0.66,
+        0.51448,
+        1.06469
+      ],
+      "evaluated_parts": 13,
+      "evaluated_triangles": 6588,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - metal",
+        "Community - seatcloth",
+        "Community - wood"
+      ]
+    },
+    "clinic_chair": {
+      "collection": "community_clinic_chair",
+      "description": "Blue upholstery chair variant",
+      "category": "variant",
+      "min_m": [
+        -0.33,
+        -0.2325,
+        0.015
+      ],
+      "max_m": [
+        0.33,
+        0.28198,
+        1.07969
+      ],
+      "size_m": [
+        0.66,
+        0.51448,
+        1.06469
+      ],
+      "evaluated_parts": 13,
+      "evaluated_triangles": 6588,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - bluecloth",
+        "Community - metal",
+        "Community - wood"
+      ]
+    },
+    "chair_row": {
+      "collection": "community_chair_row",
+      "description": "Three sage chairs in waiting row",
+      "category": "composition",
+      "min_m": [
+        -0.94,
+        -0.2325,
+        0.015
+      ],
+      "max_m": [
+        0.94,
+        0.28198,
+        1.07969
+      ],
+      "size_m": [
+        1.88,
+        0.51448,
+        1.06469
+      ],
+      "evaluated_parts": 39,
+      "evaluated_triangles": 19764,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - metal",
+        "Community - seatcloth",
+        "Community - wood"
+      ]
+    },
+    "clinic_chair_row": {
+      "collection": "community_clinic_chair_row",
+      "description": "Three blue chairs in waiting row",
+      "category": "composition",
+      "min_m": [
+        -0.94,
+        -0.2325,
+        0.015
+      ],
+      "max_m": [
+        0.94,
+        0.28198,
+        1.07969
+      ],
+      "size_m": [
+        1.88,
+        0.51448,
+        1.06469
+      ],
+      "evaluated_parts": 39,
+      "evaluated_triangles": 19764,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - bluecloth",
+        "Community - metal",
+        "Community - wood"
+      ]
+    },
+    "lowtable": {
+      "collection": "community_lowtable",
+      "description": "Small waiting area side table",
+      "category": "furniture",
+      "min_m": [
+        -0.33,
+        -0.24,
+        0.0
+      ],
+      "max_m": [
+        0.33,
+        0.24,
+        0.5645
+      ],
+      "size_m": [
+        0.66,
+        0.48,
+        0.5645
+      ],
+      "evaluated_parts": 5,
+      "evaluated_triangles": 1500,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - lightwood",
+        "Community - wood"
+      ]
+    },
+    "bench": {
+      "collection": "community_bench",
+      "description": "Long soft public seating bench",
+      "category": "furniture",
+      "min_m": [
+        -0.715,
+        -0.225,
+        0.0
+      ],
+      "max_m": [
+        0.715,
+        0.225,
+        0.589
+      ],
+      "size_m": [
+        1.43,
+        0.45,
+        0.589
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 1800,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - seatcloth",
+        "Community - wood"
+      ]
+    },
+    "ticket_kiosk": {
+      "collection": "community_ticket_kiosk",
+      "description": "Standing queue-ticket kiosk",
+      "category": "fixture",
+      "min_m": [
+        -0.245,
+        -0.20168,
+        0.0
+      ],
+      "max_m": [
+        0.245,
+        0.195,
+        1.41763
+      ],
+      "size_m": [
+        0.49,
+        0.39668,
+        1.41763
+      ],
+      "evaluated_parts": 9,
+      "evaluated_triangles": 2700,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - blueglass",
+        "Community - clinicmint",
+        "Community - envelope",
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - slate"
+      ]
+    },
+    "queue_display": {
+      "collection": "community_queue_display",
+      "description": "Generic abstract queue display",
+      "category": "fixture",
+      "min_m": [
+        -0.385,
+        -0.071,
+        0.0
+      ],
+      "max_m": [
+        0.385,
+        0.045,
+        0.38
+      ],
+      "size_m": [
+        0.77,
+        0.116,
+        0.38
+      ],
+      "evaluated_parts": 11,
+      "evaluated_triangles": 4308,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - postgreen",
+        "Community - postmint",
+        "Community - slate",
+        "Community - smallink"
+      ]
+    },
+    "noticeboard": {
+      "collection": "community_noticeboard",
+      "description": "Community noticeboard with anonymous papers",
+      "category": "fixture",
+      "min_m": [
+        -0.55,
+        -0.0615,
+        0.0
+      ],
+      "max_m": [
+        0.55,
+        0.0325,
+        0.92
+      ],
+      "size_m": [
+        1.1,
+        0.094,
+        0.92
+      ],
+      "evaluated_parts": 27,
+      "evaluated_triangles": 9780,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - berry",
+        "Community - envelope",
+        "Community - notice",
+        "Community - offwhite",
+        "Community - smallink",
+        "Community - wood"
+      ]
+    },
+    "wall_clock": {
+      "collection": "community_wall_clock",
+      "description": "Round wooden wall clock",
+      "category": "fixture",
+      "min_m": [
+        -0.2,
+        -0.056,
+        -0.0
+      ],
+      "max_m": [
+        0.2,
+        0.025,
+        0.4
+      ],
+      "size_m": [
+        0.4,
+        0.081,
+        0.4
+      ],
+      "evaluated_parts": 17,
+      "evaluated_triangles": 10800,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - gold",
+        "Community - offwhite",
+        "Community - slate",
+        "Community - wood"
+      ]
+    },
+    "service_counter": {
+      "collection": "community_service_counter",
+      "description": "High postal service counter",
+      "category": "furniture",
+      "min_m": [
+        -0.775,
+        -0.395,
+        0.0
+      ],
+      "max_m": [
+        0.775,
+        0.395,
+        1.0055
+      ],
+      "size_m": [
+        1.55,
+        0.79,
+        1.0055
+      ],
+      "evaluated_parts": 11,
+      "evaluated_triangles": 3300,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - lightwood",
+        "Community - metal",
+        "Community - postgreen",
+        "Community - postmint",
+        "Community - wood"
+      ]
+    },
+    "low_counter": {
+      "collection": "community_low_counter",
+      "description": "Lower desk with clear knee space",
+      "category": "furniture",
+      "min_m": [
+        -0.68,
+        -0.365,
+        0.0
+      ],
+      "max_m": [
+        0.68,
+        0.365,
+        0.802
+      ],
+      "size_m": [
+        1.36,
+        0.73,
+        0.802
+      ],
+      "evaluated_parts": 9,
+      "evaluated_triangles": 2700,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - lightwood",
+        "Community - metal",
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - postmint"
+      ]
+    },
+    "reception": {
+      "collection": "community_reception",
+      "description": "Clinic reception counter with neutral care icon",
+      "category": "furniture",
+      "min_m": [
+        -0.88,
+        -0.427,
+        0.001
+      ],
+      "max_m": [
+        0.88,
+        0.425,
+        1.0005
+      ],
+      "size_m": [
+        1.76,
+        0.852,
+        0.9995
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 2436,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - clinicblue",
+        "Community - clinicmint",
+        "Community - lightwood",
+        "Community - offwhite",
+        "Community - wood"
+      ]
+    },
+    "privacy_screen": {
+      "collection": "community_privacy_screen",
+      "description": "Optional transparent acrylic counter divider",
+      "category": "fixture",
+      "min_m": [
+        -0.7,
+        -0.035,
+        0.0
+      ],
+      "max_m": [
+        0.7,
+        0.125,
+        0.765
+      ],
+      "size_m": [
+        1.4,
+        0.16,
+        0.765
+      ],
+      "evaluated_parts": 7,
+      "evaluated_triangles": 2100,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - metal",
+        "Community - wood",
+        "Community acrylic transparent"
+      ]
+    },
+    "desk_monitor": {
+      "collection": "community_desk_monitor",
+      "description": "Abstract desktop monitor and keyboard",
+      "category": "fixture",
+      "min_m": [
+        -0.195,
+        -0.2265,
+        0.0
+      ],
+      "max_m": [
+        0.195,
+        0.0725,
+        0.425
+      ],
+      "size_m": [
+        0.39,
+        0.299,
+        0.425
+      ],
+      "evaluated_parts": 40,
+      "evaluated_triangles": 12336,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - blueglass",
+        "Community - clinicmint",
+        "Community - metal",
+        "Community - offwhite",
+        "Community - slate"
+      ]
+    },
+    "cupboard": {
+      "collection": "community_cupboard",
+      "description": "Tall clinic storage cupboard",
+      "category": "furniture",
+      "min_m": [
+        -0.555,
+        -0.2695,
+        0.004
+      ],
+      "max_m": [
+        0.555,
+        0.235,
+        2.1175
+      ],
+      "size_m": [
+        1.11,
+        0.5045,
+        2.1135
+      ],
+      "evaluated_parts": 11,
+      "evaluated_triangles": 3300,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - clinicblue",
+        "Community - clinicblue2",
+        "Community - clinicmint",
+        "Community - metal",
+        "Community - offwhite",
+        "Community - wood"
+      ]
+    },
+    "mail_shelf": {
+      "collection": "community_mail_shelf",
+      "description": "Open six-level postal shelving",
+      "category": "furniture",
+      "min_m": [
+        -0.775,
+        -0.2,
+        0.0
+      ],
+      "max_m": [
+        0.775,
+        0.2,
+        2.265
+      ],
+      "size_m": [
+        1.55,
+        0.4,
+        2.265
+      ],
+      "evaluated_parts": 10,
+      "evaluated_triangles": 3000,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - lightwood",
+        "Community - postgreen",
+        "Community - wall",
+        "Community - wood"
+      ]
+    },
+    "folder": {
+      "collection": "community_folder",
+      "description": "Individual upright document folder",
+      "category": "prop",
+      "min_m": [
+        -0.0285,
+        -0.135,
+        0.0
+      ],
+      "max_m": [
+        0.0285,
+        0.125,
+        0.31
+      ],
+      "size_m": [
+        0.057,
+        0.26,
+        0.31
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 1536,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - clinicmint",
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - slate"
+      ]
+    },
+    "folder_row": {
+      "collection": "community_folder_row",
+      "description": "Five aligned folders",
+      "category": "composition",
+      "min_m": [
+        -0.1685,
+        -0.135,
+        0.0
+      ],
+      "max_m": [
+        0.1685,
+        0.125,
+        0.31
+      ],
+      "size_m": [
+        0.337,
+        0.26,
+        0.31
+      ],
+      "evaluated_parts": 20,
+      "evaluated_triangles": 7680,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - clinicmint",
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - slate"
+      ]
+    },
+    "archive_box": {
+      "collection": "community_archive_box",
+      "description": "Paper document archive box",
+      "category": "prop",
+      "min_m": [
+        -0.165,
+        -0.136,
+        0.0
+      ],
+      "max_m": [
+        0.165,
+        0.135,
+        0.29
+      ],
+      "size_m": [
+        0.33,
+        0.271,
+        0.29
+      ],
+      "evaluated_parts": 5,
+      "evaluated_triangles": 1500,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - kraft",
+        "Community - offwhite",
+        "Community - postmint",
+        "Community - slate",
+        "Community - smallink"
+      ]
+    },
+    "parcel_cart": {
+      "collection": "community_parcel_cart",
+      "description": "Wheeled postal cart",
+      "category": "furniture",
+      "min_m": [
+        -0.33,
+        -0.235,
+        -0.0
+      ],
+      "max_m": [
+        0.33,
+        0.235,
+        0.822
+      ],
+      "size_m": [
+        0.66,
+        0.47,
+        0.822
+      ],
+      "evaluated_parts": 12,
+      "evaluated_triangles": 7296,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - metal",
+        "Community - postgreen",
+        "Community - postmint",
+        "Community - slate"
+      ]
+    },
+    "cart_load": {
+      "collection": "community_cart_load",
+      "description": "Postal cart with parcels",
+      "category": "composition",
+      "min_m": [
+        -0.33,
+        -0.235,
+        -0.0
+      ],
+      "max_m": [
+        0.33,
+        0.235,
+        0.822
+      ],
+      "size_m": [
+        0.66,
+        0.47,
+        0.822
+      ],
+      "evaluated_parts": 42,
+      "evaluated_triangles": 16296,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - envelope",
+        "Community - kraft",
+        "Community - metal",
+        "Community - postgreen",
+        "Community - postmint",
+        "Community - slate",
+        "Community - smallink",
+        "Community - tape",
+        "Community - walnut"
+      ]
+    },
+    "wall_leaflets": {
+      "collection": "community_wall_leaflets",
+      "description": "Four-tier wall leaflet holder and brochures",
+      "category": "fixture",
+      "min_m": [
+        -0.31,
+        -0.166,
+        0.01
+      ],
+      "max_m": [
+        0.31,
+        0.1335,
+        1.21878
+      ],
+      "size_m": [
+        0.62,
+        0.2995,
+        1.20878
+      ],
+      "evaluated_parts": 34,
+      "evaluated_triangles": 10200,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - acrylic",
+        "Community - clinicblue",
+        "Community - clinicmint",
+        "Community - lightwood",
+        "Community - offwhite",
+        "Community - wood"
+      ]
+    },
+    "water_cooler": {
+      "collection": "community_water_cooler",
+      "description": "Quiet waiting room water cooler",
+      "category": "fixture",
+      "min_m": [
+        -0.175,
+        -0.229,
+        0.005
+      ],
+      "max_m": [
+        0.175,
+        0.155,
+        1.435
+      ],
+      "size_m": [
+        0.35,
+        0.384,
+        1.43
+      ],
+      "evaluated_parts": 10,
+      "evaluated_triangles": 4928,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - blueglass",
+        "Community - clinicblue",
+        "Community - clinicmint",
+        "Community - metal",
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - slate"
+      ]
+    },
+    "cup_stack": {
+      "collection": "community_cup_stack",
+      "description": "Nested paper cups",
+      "category": "prop",
+      "min_m": [
+        -0.042,
+        -0.042,
+        0.0
+      ],
+      "max_m": [
+        0.042,
+        0.042,
+        0.15
+      ],
+      "size_m": [
+        0.084,
+        0.084,
+        0.15
+      ],
+      "evaluated_parts": 5,
+      "evaluated_triangles": 1580,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - envelope"
+      ]
+    },
+    "sanitizer": {
+      "collection": "community_sanitizer",
+      "description": "Generic closed pump bottle",
+      "category": "prop",
+      "min_m": [
+        -0.041,
+        -0.0605,
+        0.0
+      ],
+      "max_m": [
+        0.041,
+        0.0335,
+        0.274
+      ],
+      "size_m": [
+        0.082,
+        0.094,
+        0.274
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 2472,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - clinicblue",
+        "Community - gel",
+        "Community - metal",
+        "Community - offwhite",
+        "Community - postgreen"
+      ]
+    },
+    "sanit_station": {
+      "collection": "community_sanit_station",
+      "description": "Public sanitizer station and instruction icon",
+      "category": "composition",
+      "min_m": [
+        -0.215,
+        -0.2,
+        0.0
+      ],
+      "max_m": [
+        0.215,
+        0.2,
+        1.53
+      ],
+      "size_m": [
+        0.43,
+        0.4,
+        1.53
+      ],
+      "evaluated_parts": 13,
+      "evaluated_triangles": 4908,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - clinicblue",
+        "Community - clinicmint",
+        "Community - gel",
+        "Community - metal",
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - smallink",
+        "Community - wood"
+      ]
+    },
+    "tissues": {
+      "collection": "community_tissues",
+      "description": "Tissue box and folded tissue",
+      "category": "prop",
+      "min_m": [
+        -0.1025,
+        -0.0645,
+        0.0
+      ],
+      "max_m": [
+        0.1025,
+        0.06,
+        0.178
+      ],
+      "size_m": [
+        0.205,
+        0.1245,
+        0.178
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 903,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - clinicmint",
+        "Community - offwhite",
+        "Community - slate"
+      ]
+    },
+    "trashcan": {
+      "collection": "community_trashcan",
+      "description": "Rounded generic closed pedal bin",
+      "category": "prop",
+      "min_m": [
+        -0.139,
+        -0.1745,
+        0.0
+      ],
+      "max_m": [
+        0.139,
+        0.139,
+        0.4225
+      ],
+      "size_m": [
+        0.278,
+        0.3135,
+        0.4225
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 1252,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - clinicblue",
+        "Community - clinicmint",
+        "Community - metal"
+      ]
+    },
+    "plant": {
+      "collection": "community_plant",
+      "description": "Leafy potted plant",
+      "category": "prop",
+      "min_m": [
+        -0.24098,
+        -0.19873,
+        0.0
+      ],
+      "max_m": [
+        0.26413,
+        0.22186,
+        0.78677
+      ],
+      "size_m": [
+        0.50511,
+        0.42059,
+        0.78677
+      ],
+      "evaluated_parts": 32,
+      "evaluated_triangles": 19964,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - green",
+        "Community - green2",
+        "Community - leafgreen",
+        "Community - soil",
+        "Community - terracotta"
+      ]
+    },
+    "writing_stand": {
+      "collection": "community_writing_stand",
+      "description": "Public inclined writing table",
+      "category": "furniture",
+      "min_m": [
+        -0.43,
+        -0.2968,
+        0.01
+      ],
+      "max_m": [
+        0.43,
+        0.2968,
+        1.01654
+      ],
+      "size_m": [
+        0.86,
+        0.59359,
+        1.00654
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 1800,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - lightwood",
+        "Community - postgreen",
+        "Community - wood"
+      ]
+    },
+    "postal_shell": {
+      "collection": "community_postal_shell",
+      "description": "Warm mint and cream postal cutaway shell",
+      "category": "module",
+      "min_m": [
+        -3.315,
+        -2.465,
+        -0.205
+      ],
+      "max_m": [
+        3.315,
+        2.465,
+        2.887
+      ],
+      "size_m": [
+        6.63,
+        4.93,
+        3.092
+      ],
+      "evaluated_parts": 160,
+      "evaluated_triangles": 48000,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - blueglass",
+        "Community - cream",
+        "Community - grout",
+        "Community - lightwood",
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - postmint",
+        "Community - tileblue",
+        "Community - tilelight",
+        "Community - wall",
+        "Community - wood"
+      ]
+    },
+    "clinic_shell": {
+      "collection": "community_clinic_shell",
+      "description": "Clinic blue and cream shell variant",
+      "category": "variant",
+      "min_m": [
+        -3.315,
+        -2.465,
+        -0.205
+      ],
+      "max_m": [
+        3.315,
+        2.465,
+        2.887
+      ],
+      "size_m": [
+        6.63,
+        4.93,
+        3.092
+      ],
+      "evaluated_parts": 160,
+      "evaluated_triangles": 48000,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - blueglass",
+        "Community - clinicblue",
+        "Community - clinicmint",
+        "Community - cream",
+        "Community - grout",
+        "Community - lightwood",
+        "Community - offwhite",
+        "Community - tileblue",
+        "Community - wall",
+        "Community - wood"
+      ]
+    },
+    "stocked_shelf": {
+      "collection": "community_stocked_shelf",
+      "description": "Postal shelving stocked with parcels and folders",
+      "category": "composition",
+      "min_m": [
+        -0.775,
+        -0.2,
+        0.0
+      ],
+      "max_m": [
+        0.775,
+        0.2,
+        2.265
+      ],
+      "size_m": [
+        1.55,
+        0.4,
+        2.265
+      ],
+      "evaluated_parts": 210,
+      "evaluated_triangles": 66360,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - clinicmint",
+        "Community - envelope",
+        "Community - kraft",
+        "Community - lightwood",
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - postmint",
+        "Community - slate",
+        "Community - smallink",
+        "Community - tape",
+        "Community - wall",
+        "Community - walnut",
+        "Community - wood"
+      ]
+    },
+    "postal_room": {
+      "collection": "community_postal_room",
+      "description": "Complete postal and community-service reception",
+      "category": "scene",
+      "min_m": [
+        -3.315,
+        -2.465,
+        -0.205
+      ],
+      "max_m": [
+        3.315,
+        2.465,
+        2.887
+      ],
+      "size_m": [
+        6.63,
+        4.93,
+        3.092
+      ],
+      "evaluated_parts": 844,
+      "evaluated_triangles": 297768,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - berry",
+        "Community - blueglass",
+        "Community - clinicblue",
+        "Community - clinicmint",
+        "Community - cream",
+        "Community - envelope",
+        "Community - gold",
+        "Community - green",
+        "Community - green2",
+        "Community - grout",
+        "Community - kraft",
+        "Community - leafgreen",
+        "Community - lightwood",
+        "Community - metal",
+        "Community - notice",
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - postmint",
+        "Community - seatcloth",
+        "Community - slate",
+        "Community - smallink",
+        "Community - soil",
+        "Community - tape",
+        "Community - terracotta",
+        "Community - tileblue",
+        "Community - tilelight",
+        "Community - wall",
+        "Community - walnut",
+        "Community - wood",
+        "Community acrylic transparent"
+      ]
+    },
+    "clinic_room": {
+      "collection": "community_clinic_room",
+      "description": "Complete clinic waiting/reception vignette; no treatment devices",
+      "category": "scene",
+      "min_m": [
+        -3.315,
+        -2.465,
+        -0.205
+      ],
+      "max_m": [
+        3.315,
+        2.465,
+        2.887
+      ],
+      "size_m": [
+        6.63,
+        4.93,
+        3.092
+      ],
+      "evaluated_parts": 631,
+      "evaluated_triangles": 227962,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - acrylic",
+        "Community - berry",
+        "Community - bluecloth",
+        "Community - blueglass",
+        "Community - clinicblue",
+        "Community - clinicblue2",
+        "Community - clinicmint",
+        "Community - cream",
+        "Community - envelope",
+        "Community - gel",
+        "Community - gold",
+        "Community - green",
+        "Community - green2",
+        "Community - grout",
+        "Community - leafgreen",
+        "Community - lightwood",
+        "Community - metal",
+        "Community - notice",
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - postmint",
+        "Community - seatcloth",
+        "Community - slate",
+        "Community - smallink",
+        "Community - soil",
+        "Community - terracotta",
+        "Community - tileblue",
+        "Community - wall",
+        "Community - wood"
+      ]
+    },
+    "catalog_post": {
+      "collection": "community_catalog_post",
+      "description": "Postal small-prop presentation board",
+      "category": "showcase",
+      "min_m": [
+        -2.425,
+        -1.725,
+        -0.109
+      ],
+      "max_m": [
+        2.425,
+        1.725,
+        0.57825
+      ],
+      "size_m": [
+        4.85,
+        3.45,
+        0.68725
+      ],
+      "evaluated_parts": 246,
+      "evaluated_triangles": 75468,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - berry",
+        "Community - blueglass",
+        "Community - clinicblue",
+        "Community - clinicmint",
+        "Community - envelope",
+        "Community - gold",
+        "Community - kraft",
+        "Community - metal",
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - postmint",
+        "Community - slate",
+        "Community - smallink",
+        "Community - tape",
+        "Community - wall",
+        "Community - walnut",
+        "Community - wood"
+      ]
+    },
+    "catalog_furniture": {
+      "collection": "community_catalog_furniture",
+      "description": "Community furniture presentation board",
+      "category": "showcase",
+      "min_m": [
+        -3.225,
+        -2.325,
+        -0.129
+      ],
+      "max_m": [
+        3.225,
+        2.325,
+        1.878
+      ],
+      "size_m": [
+        6.45,
+        4.65,
+        2.007
+      ],
+      "evaluated_parts": 287,
+      "evaluated_triangles": 106508,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Community - bluecloth",
+        "Community - blueglass",
+        "Community - clinicblue",
+        "Community - clinicmint",
+        "Community - envelope",
+        "Community - gel",
+        "Community - gold",
+        "Community - kraft",
+        "Community - lightwood",
+        "Community - metal",
+        "Community - offwhite",
+        "Community - postgreen",
+        "Community - postmint",
+        "Community - seatcloth",
+        "Community - slate",
+        "Community - smallink",
+        "Community - tape",
+        "Community - wall",
+        "Community - walnut",
+        "Community - wood",
+        "Community acrylic transparent"
+      ]
+    }
+  }
+}

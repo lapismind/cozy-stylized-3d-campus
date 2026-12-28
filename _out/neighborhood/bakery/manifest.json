@@ -1,0 +1,311 @@
+{
+  "file": "neighborhood-bakery.blend",
+  "units": "m",
+  "up": "+Z",
+  "source": "src/bakery.py",
+  "assets": [
+    {
+      "collection": "Bakery | egg_tart",
+      "description": "Egg custard tart in a true fluted laminated shell",
+      "kind": "food"
+    },
+    {
+      "collection": "Bakery | pineapple_bun",
+      "description": "Hong Kong style crackled pineapple bun",
+      "kind": "food"
+    },
+    {
+      "collection": "Bakery | croissant",
+      "description": "Tapered crescent with rolled flaky seams",
+      "kind": "food"
+    },
+    {
+      "collection": "Bakery | small_loaf",
+      "description": "Small scored rustic bread loaf",
+      "kind": "food"
+    },
+    {
+      "collection": "Bakery | baguette",
+      "description": "Long hand scored baguette",
+      "kind": "food"
+    },
+    {
+      "collection": "Bakery | toast_slice",
+      "description": "Cut sandwich loaf slice with inset soft crumb",
+      "kind": "food"
+    },
+    {
+      "collection": "Bakery | red_bean_pastry",
+      "description": "Round layered sweet red bean pastry",
+      "kind": "food"
+    },
+    {
+      "collection": "Bakery | red_bean_half",
+      "description": "Half cut open pastry with dark red bean filling",
+      "kind": "food"
+    },
+    {
+      "collection": "Bakery | sesame_cookie",
+      "description": "Round baked sesame cookie",
+      "kind": "food"
+    },
+    {
+      "collection": "Bakery | mooncake",
+      "description": "Traditional scalloped pastry with original stamped rosette",
+      "kind": "food"
+    },
+    {
+      "collection": "Bakery | choc_cookie",
+      "description": "Chocolate chunk butter cookie",
+      "kind": "food"
+    },
+    {
+      "collection": "Bakery | butter_cookie",
+      "description": "Piped round butter cookie",
+      "kind": "food"
+    },
+    {
+      "collection": "Bakery | cinnamon_roll",
+      "description": "Baked cinnamon swirl roll",
+      "kind": "food"
+    },
+    {
+      "collection": "Bakery | strawberry_cake",
+      "description": "Layered shortcake slice with strawberry topper",
+      "kind": "food"
+    },
+    {
+      "collection": "Bakery | chocolate_cake",
+      "description": "Layered chocolate sponge cake slice",
+      "kind": "food"
+    },
+    {
+      "collection": "Bakery | baking_tray",
+      "description": "Shallow baking tray lined with parchment",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | pastry_plate",
+      "description": "Glazed individual pastry plate",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | paper_bag",
+      "description": "Handled kraft carry bag, folded seams",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | long_bread_bag",
+      "description": "Tall folded baguette sleeve",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | cake_box",
+      "description": "Folded takeaway pastry box",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | tongs",
+      "description": "Spring bakery serving tongs",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | cookie_jar",
+      "description": "Clear resealable empty cookie canister",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | cookie_jar_filled",
+      "description": "Clear canister with cookie stack",
+      "kind": "variant"
+    },
+    {
+      "collection": "Bakery | cake_dome",
+      "description": "Lidded transparent covered cake stand",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | cooling_rack",
+      "description": "Wire baking rack",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | proof_basket",
+      "description": "Rattan bread basket",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | price_card",
+      "description": "Simple small sign with abstract graphics",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | mug",
+      "description": "Earthenware cup with handle",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | takeaway_cup",
+      "description": "Paper takeaway cup with sleeve and lid",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | whisk",
+      "description": "Wire handheld whisk",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | flour_sack",
+      "description": "Soft paper flour sack",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | rolling_pin",
+      "description": "Wood roller and turned handles",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | spatula",
+      "description": "Silicone spatula with wood handle",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | oven_mitt",
+      "description": "Padded bakery oven mitten",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | stool",
+      "description": "Round padded dining stool",
+      "kind": "furniture"
+    },
+    {
+      "collection": "Bakery | table",
+      "description": "Round oak pedestal table",
+      "kind": "furniture"
+    },
+    {
+      "collection": "Bakery | bread_rack",
+      "description": "Tall open bakery shelf",
+      "kind": "fixture"
+    },
+    {
+      "collection": "Bakery | glass_case",
+      "description": "Two-level clear pastry display cabinet",
+      "kind": "fixture"
+    },
+    {
+      "collection": "Bakery | till_counter",
+      "description": "Slatted cashier counter",
+      "kind": "fixture"
+    },
+    {
+      "collection": "Bakery | cash_register",
+      "description": "Unbranded till display and keys",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | oven",
+      "description": "Static freestanding convection oven",
+      "kind": "fixture"
+    },
+    {
+      "collection": "Bakery | prep_counter",
+      "description": "Metal preparation counter with lower shelf",
+      "kind": "fixture"
+    },
+    {
+      "collection": "Bakery | stand_mixer",
+      "description": "Small static whisk mixer and open bowl",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | tart_tray",
+      "description": "Loaded pastry display tray; separate nested food models and baking tray",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Bakery | bun_tray",
+      "description": "Loaded pastry display tray; separate nested food models and baking tray",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Bakery | croissant_tray",
+      "description": "Loaded pastry display tray; separate nested food models and baking tray",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Bakery | traditional_tray",
+      "description": "Loaded pastry display tray; separate nested food models and baking tray",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Bakery | cake_tray",
+      "description": "Loaded pastry display tray; separate nested food models and baking tray",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Bakery | cookie_tray",
+      "description": "Loaded pastry display tray; separate nested food models and baking tray",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Bakery | bakery_sign",
+      "description": "Original bakery wall pictogram and line graphics",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | pot_plant",
+      "description": "Small foliage pot for neighborhood interiors",
+      "kind": "prop"
+    },
+    {
+      "collection": "Bakery | bread_island",
+      "description": "Low open bakery display island with lower storage shelf",
+      "kind": "fixture"
+    },
+    {
+      "collection": "Bakery | loaf_basket",
+      "description": "Woven bread basket with a single editable loaf",
+      "kind": "assembly"
+    },
+    {
+      "collection": "Bakery Showcase | Neighborhood pastry shop",
+      "description": "Full pastry shop composition with stocked glass display, ovens and seating",
+      "kind": "showcase"
+    },
+    {
+      "collection": "Bakery Showcase | Bread and pastry catalog",
+      "description": "Fifteen original edible product models at consistent scale",
+      "kind": "showcase"
+    },
+    {
+      "collection": "Bakery Showcase | Packaging and tools catalog",
+      "description": "Reusable bakery utensils and packaging display",
+      "kind": "showcase"
+    }
+  ],
+  "showcases": [
+    {
+      "collection": "Bakery Showcase | Neighborhood pastry shop",
+      "images": [
+        "bakery-overview.png",
+        "pastry-counter-detail.png",
+        "bakery-prep-detail.png",
+        "bakery-seating-detail.png"
+      ]
+    },
+    {
+      "collection": "Bakery Showcase | Bread and pastry catalog",
+      "images": [
+        "bread-pastry-catalog.png"
+      ]
+    },
+    {
+      "collection": "Bakery Showcase | Packaging and tools catalog",
+      "images": [
+        "packaging-tools-catalog.png"
+      ]
+    }
+  ]
+}

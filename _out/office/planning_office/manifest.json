@@ -1,0 +1,1031 @@
+{
+  "title": "Cozy Stylized 3D | City planning office",
+  "units": "metres, +Z up",
+  "assets": [
+    {
+      "id": "Stone floor bay 2m",
+      "collection": "Office.Stone floor bay 2m",
+      "description": "2m square modular stone floor surface",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.9995,
+          -0.9995,
+          0.0
+        ],
+        [
+          0.9995,
+          0.9995,
+          0.035
+        ]
+      ],
+      "direct_objects": 5,
+      "instances": 0
+    },
+    {
+      "id": "Oak floor bay 2m",
+      "collection": "Office.Oak floor bay 2m",
+      "description": "2m square modular staggered oak boards",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.9995,
+          -0.9995,
+          0.0
+        ],
+        [
+          0.9995,
+          0.9995,
+          0.035
+        ]
+      ],
+      "direct_objects": 25,
+      "instances": 0
+    },
+    {
+      "id": "Clear curtain wall bay",
+      "collection": "Office.Clear curtain wall bay",
+      "description": "Actual transparent thin glazing, 2m wide and 3.6m tall",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.0,
+          -0.063,
+          0.03
+        ],
+        [
+          1.0,
+          0.071,
+          3.63
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 0
+    },
+    {
+      "id": "Opaque shell curtain bay",
+      "collection": "Office.Opaque shell curtain bay",
+      "description": "Neutral tinted opaque shell for undetailed other tower stories",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -1.0,
+          -0.063,
+          0.03
+        ],
+        [
+          1.0,
+          0.071,
+          3.63
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 0
+    },
+    {
+      "id": "Curtain wall corner mullion",
+      "collection": "Office.Curtain wall corner mullion",
+      "description": "Narrow corner post at glazed envelope corners",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.0575,
+          -0.0575,
+          0.03
+        ],
+        [
+          0.0575,
+          0.0575,
+          3.63
+        ]
+      ],
+      "direct_objects": 1,
+      "instances": 0
+    },
+    {
+      "id": "Tower floor slab 16x14",
+      "collection": "Office.Tower floor slab 16x14",
+      "description": "Solid 16.08 x 14.08m plate and fascia seam",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -8.045,
+          -7.045,
+          -0.193
+        ],
+        [
+          8.045,
+          7.045,
+          0.0
+        ]
+      ],
+      "direct_objects": 2,
+      "instances": 0
+    },
+    {
+      "id": "Ceiling lighting panel",
+      "collection": "Office.Ceiling lighting panel",
+      "description": "1.2m recessed opal rectangular light module",
+      "kind": "fixture",
+      "bounds_m": [
+        [
+          -0.595,
+          -0.295,
+          -0.014
+        ],
+        [
+          0.595,
+          0.295,
+          0.074
+        ]
+      ],
+      "direct_objects": 2,
+      "instances": 0
+    },
+    {
+      "id": "Office ceiling assembly",
+      "collection": "Office.Office ceiling assembly",
+      "description": "Complete ceiling with 12 inset luminaires",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -8.04,
+          -7.04,
+          3.546
+        ],
+        [
+          8.04,
+          7.04,
+          3.78
+        ]
+      ],
+      "direct_objects": 13,
+      "instances": 12
+    },
+    {
+      "id": "Full clear four side envelope",
+      "collection": "Office.Full clear four side envelope",
+      "description": "30 clear framed facade bays, four actual transparent sides",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -8.063,
+          -7.063,
+          0.03
+        ],
+        [
+          8.063,
+          7.063,
+          3.63
+        ]
+      ],
+      "direct_objects": 34,
+      "instances": 34
+    },
+    {
+      "id": "Cutaway clear back envelope",
+      "collection": "Office.Cutaway clear back envelope",
+      "description": "Two far-side glass facades only, display cutaway",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -8.063,
+          -7.0,
+          0.03
+        ],
+        [
+          8.0,
+          7.063,
+          3.63
+        ]
+      ],
+      "direct_objects": 16,
+      "instances": 16
+    },
+    {
+      "id": "Exterior opaque shell envelope",
+      "collection": "Office.Exterior opaque shell envelope",
+      "description": "30 neutral shell facade bays for non-office floors",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -8.063,
+          -7.063,
+          0.03
+        ],
+        [
+          8.063,
+          7.063,
+          3.63
+        ]
+      ],
+      "direct_objects": 34,
+      "instances": 34
+    },
+    {
+      "id": "Closed elevator portal",
+      "collection": "Office.Closed elevator portal",
+      "description": "Decorative lift portal; no lift shaft or mechanism",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.72,
+          -0.084,
+          0.0
+        ],
+        [
+          0.72,
+          0.041,
+          2.6975
+        ]
+      ],
+      "direct_objects": 9,
+      "instances": 0
+    },
+    {
+      "id": "Service door portal",
+      "collection": "Office.Service door portal",
+      "description": "Closed service door visual module",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.495,
+          -0.145,
+          0.0
+        ],
+        [
+          0.495,
+          0.055,
+          2.1
+        ]
+      ],
+      "direct_objects": 4,
+      "instances": 0
+    },
+    {
+      "id": "Central elevator service core",
+      "collection": "Office.Central elevator service core",
+      "description": "4.42 x 3.82m sealed central core, two lift doors and service door",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -2.23,
+          -2.0505,
+          0.0
+        ],
+        [
+          2.395,
+          1.93,
+          3.606
+        ]
+      ],
+      "direct_objects": 14,
+      "instances": 3
+    },
+    {
+      "id": "Planning finance desk",
+      "collection": "Office.Planning finance desk",
+      "description": "1.75m wood desk with drawers",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.875,
+          -0.39,
+          0.0
+        ],
+        [
+          0.875,
+          0.39,
+          0.78
+        ]
+      ],
+      "direct_objects": 13,
+      "instances": 0
+    },
+    {
+      "id": "City model planning table",
+      "collection": "Office.City model planning table",
+      "description": "Large 2.48 x 1.42m oak model table",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -1.35,
+          -0.71,
+          0.0
+        ],
+        [
+          1.35,
+          0.71,
+          0.8475
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 0
+    },
+    {
+      "id": "Abstract tabletop city model",
+      "collection": "Office.Abstract tabletop city model",
+      "description": "Original fictional block study and green/road parcels",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -1.12,
+          -0.6,
+          0.0
+        ],
+        [
+          1.12,
+          0.6,
+          0.404
+        ]
+      ],
+      "direct_objects": 70,
+      "instances": 0
+    },
+    {
+      "id": "Office swivel chair",
+      "collection": "Office.Office swivel chair",
+      "description": "Five caster office chair",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.2865,
+          -0.3064,
+          0.002
+        ],
+        [
+          0.314,
+          0.3064,
+          0.9948
+        ]
+      ],
+      "direct_objects": 23,
+      "instances": 0
+    },
+    {
+      "id": "Studio stool",
+      "collection": "Office.Studio stool",
+      "description": "Grounded compact studio stool",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.215,
+          -0.215,
+          0.0
+        ],
+        [
+          0.215,
+          0.215,
+          0.4825
+        ]
+      ],
+      "direct_objects": 5,
+      "instances": 0
+    },
+    {
+      "id": "Articulating desk lamp",
+      "collection": "Office.Articulating desk lamp",
+      "description": "Sage desk lamp and metal hinge arm",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.1,
+          -0.224,
+          0.0
+        ],
+        [
+          0.1,
+          0.1,
+          0.435
+        ]
+      ],
+      "direct_objects": 5,
+      "instances": 0
+    },
+    {
+      "id": "Laptop visual prop",
+      "collection": "Office.Laptop visual prop",
+      "description": "Unbranded open laptop with editable geometry",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.1625,
+          -0.117,
+          0.0
+        ],
+        [
+          0.1625,
+          0.138,
+          0.2445
+        ]
+      ],
+      "direct_objects": 61,
+      "instances": 0
+    },
+    {
+      "id": "Open finance ledger",
+      "collection": "Office.Open finance ledger",
+      "description": "Physical ledger with original tabular rule geometry",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.161,
+          -0.129,
+          0.0
+        ],
+        [
+          0.161,
+          0.129,
+          0.043
+        ]
+      ],
+      "direct_objects": 28,
+      "instances": 0
+    },
+    {
+      "id": "Desktop calculator",
+      "collection": "Office.Desktop calculator",
+      "description": "Tactile non-branded calculator",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.053,
+          -0.0845,
+          0.0
+        ],
+        [
+          0.053,
+          0.0845,
+          0.046
+        ]
+      ],
+      "direct_objects": 15,
+      "instances": 0
+    },
+    {
+      "id": "Drafting plan sheets",
+      "collection": "Office.Drafting plan sheets",
+      "description": "Stack of original abstract gridded plans",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.11,
+          -0.092,
+          0.0015
+        ],
+        [
+          0.1388,
+          0.092,
+          0.02
+        ]
+      ],
+      "direct_objects": 14,
+      "instances": 0
+    },
+    {
+      "id": "Rolled plans",
+      "collection": "Office.Rolled plans",
+      "description": "Three rolled drafting plans with visible cores",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.092,
+          -0.062,
+          0.0
+        ],
+        [
+          0.09,
+          0.11,
+          0.318
+        ]
+      ],
+      "direct_objects": 12,
+      "instances": 0
+    },
+    {
+      "id": "Blueprint carry tube",
+      "collection": "Office.Blueprint carry tube",
+      "description": "Architectural drawing storage tube",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.053,
+          -0.053,
+          0.004
+        ],
+        [
+          0.1691,
+          0.053,
+          0.6005
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 0
+    },
+    {
+      "id": "Pen jar",
+      "collection": "Office.Pen jar",
+      "description": "Small cup of drafting pencils",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.048,
+          -0.048,
+          0.001
+        ],
+        [
+          0.048,
+          0.048,
+          0.1752
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 0
+    },
+    {
+      "id": "Desk tea mug",
+      "collection": "Office.Desk tea mug",
+      "description": "Stoneware mug with tea surface",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.041,
+          -0.041,
+          0.001
+        ],
+        [
+          0.079,
+          0.041,
+          0.102
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 0
+    },
+    {
+      "id": "Physical material samples",
+      "collection": "Office.Physical material samples",
+      "description": "Six editable building swatch blocks on wood tray",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.23,
+          -0.145,
+          0.0
+        ],
+        [
+          0.23,
+          0.145,
+          0.106
+        ]
+      ],
+      "direct_objects": 13,
+      "instances": 0
+    },
+    {
+      "id": "Material sample shelf",
+      "collection": "Office.Material sample shelf",
+      "description": "Tall storage shelf for physical building swatches",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.8175,
+          -0.231,
+          0.0
+        ],
+        [
+          0.8175,
+          0.22,
+          1.9
+        ]
+      ],
+      "direct_objects": 13,
+      "instances": 0
+    },
+    {
+      "id": "Material archive setup",
+      "collection": "Office.Material archive setup",
+      "description": "Loaded material blocks and drawings",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.8175,
+          -0.231,
+          0.0
+        ],
+        [
+          0.8175,
+          0.22,
+          1.9
+        ]
+      ],
+      "direct_objects": 7,
+      "instances": 7
+    },
+    {
+      "id": "Resident feedback letter box",
+      "collection": "Office.Resident feedback letter box",
+      "description": "Physical mail and feedback cabinet",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.335,
+          -0.233,
+          0.005
+        ],
+        [
+          0.335,
+          0.22,
+          1.1165
+        ]
+      ],
+      "direct_objects": 9,
+      "instances": 0
+    },
+    {
+      "id": "Resident notes corkboard",
+      "collection": "Office.Resident notes corkboard",
+      "description": "Physical feedback notes with abstract lines",
+      "kind": "fixture",
+      "bounds_m": [
+        [
+          -0.61,
+          -0.066,
+          0.0
+        ],
+        [
+          0.61,
+          0.025,
+          1.12
+        ]
+      ],
+      "direct_objects": 42,
+      "instances": 0
+    },
+    {
+      "id": "Planning blueprint whiteboard",
+      "collection": "Office.Planning blueprint whiteboard",
+      "description": "Physical drafting board with arbitrary grid and parcel motifs",
+      "kind": "fixture",
+      "bounds_m": [
+        [
+          -0.96,
+          -0.185,
+          0.0
+        ],
+        [
+          0.96,
+          0.035,
+          1.44
+        ]
+      ],
+      "direct_objects": 37,
+      "instances": 0
+    },
+    {
+      "id": "Rolling blueprint board",
+      "collection": "Office.Rolling blueprint board",
+      "description": "Movable whiteboard on grounded casters",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.96,
+          -0.24,
+          0.0
+        ],
+        [
+          0.96,
+          0.28,
+          2.22
+        ]
+      ],
+      "direct_objects": 9,
+      "instances": 1
+    },
+    {
+      "id": "Lounge sofa",
+      "collection": "Office.Lounge sofa",
+      "description": "Sage two-seat office lounge sofa",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -1.07,
+          -0.42,
+          0.0005
+        ],
+        [
+          1.07,
+          0.45,
+          1.045
+        ]
+      ],
+      "direct_objects": 9,
+      "instances": 0
+    },
+    {
+      "id": "Lounge coffee table",
+      "collection": "Office.Lounge coffee table",
+      "description": "Low soft-edge oak lounge table",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.6,
+          -0.31,
+          0.0
+        ],
+        [
+          0.6,
+          0.31,
+          0.4725
+        ]
+      ],
+      "direct_objects": 5,
+      "instances": 0
+    },
+    {
+      "id": "Tall office plant",
+      "collection": "Office.Tall office plant",
+      "description": "Cream planter and sculpted leaves",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.2937,
+          -0.2985,
+          0.001
+        ],
+        [
+          0.2937,
+          0.2985,
+          1.25
+        ]
+      ],
+      "direct_objects": 36,
+      "instances": 0
+    },
+    {
+      "id": "Lounge area rug",
+      "collection": "Office.Lounge area rug",
+      "description": "2.28m woven lounge rug",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -1.14,
+          -0.825,
+          0.0
+        ],
+        [
+          1.14,
+          0.825,
+          0.0335
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 0
+    },
+    {
+      "id": "City planning table setup",
+      "collection": "Office.City planning table setup",
+      "description": "Complete physical city model table and seats",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -1.35,
+          -1.3464,
+          0.0
+        ],
+        [
+          1.35,
+          0.71,
+          1.253
+        ]
+      ],
+      "direct_objects": 6,
+      "instances": 6
+    },
+    {
+      "id": "Finance desk setup",
+      "collection": "Office.Finance desk setup",
+      "description": "Physical ledger, calculator and laptop workstation",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.875,
+          -1.0464,
+          0.0
+        ],
+        [
+          0.875,
+          0.39,
+          1.215
+        ]
+      ],
+      "direct_objects": 8,
+      "instances": 8
+    },
+    {
+      "id": "Office lounge setup",
+      "collection": "Office.Office lounge setup",
+      "description": "Seating, rug, low table and small props",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -1.14,
+          -1.005,
+          0.0
+        ],
+        [
+          1.14,
+          0.87,
+          1.077
+        ]
+      ],
+      "direct_objects": 5,
+      "instances": 5
+    },
+    {
+      "id": "Planning office furnishings",
+      "collection": "Office.Planning office furnishings",
+      "description": "Central core, physical planning zones, free perimeter loop",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -6.1137,
+          -4.8485,
+          0.0
+        ],
+        [
+          6.0737,
+          4.145,
+          3.606
+        ]
+      ],
+      "direct_objects": 15,
+      "instances": 15
+    },
+    {
+      "id": "Office finish floor",
+      "collection": "Office.Office finish floor",
+      "description": "16 x 14 metre modular oak and stone floor",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -8.045,
+          -7.045,
+          -0.193
+        ],
+        [
+          8.045,
+          7.045,
+          0.035
+        ]
+      ],
+      "direct_objects": 57,
+      "instances": 57
+    },
+    {
+      "id": "Full planning office floor",
+      "collection": "Office.Full planning office floor",
+      "description": "Actual enclosed 360 office, four transparent walls and ceiling",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -8.063,
+          -7.063,
+          -0.193
+        ],
+        [
+          8.063,
+          7.063,
+          3.815
+        ]
+      ],
+      "direct_objects": 4,
+      "instances": 4
+    },
+    {
+      "id": "Cutaway planning office",
+      "collection": "Office.Cutaway planning office",
+      "description": "Display state only, two envelope sides plus unroofed office",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -8.063,
+          -7.045,
+          -0.193
+        ],
+        [
+          8.045,
+          7.063,
+          3.665
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 3
+    },
+    {
+      "id": "Modular undetailed tower story",
+      "collection": "Office.Modular undetailed tower story",
+      "description": "Shell-only story for unrelated floors, 3.78m pitch",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -8.063,
+          -7.063,
+          -0.193
+        ],
+        [
+          8.063,
+          7.063,
+          3.68
+        ]
+      ],
+      "direct_objects": 3,
+      "instances": 2
+    },
+    {
+      "id": "Tower stack showcase",
+      "collection": "Office.Tower stack showcase",
+      "description": "13-story modular tower with one full middle planning office",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -8.4,
+          -7.4,
+          -0.5
+        ],
+        [
+          8.4,
+          7.4,
+          49.09
+        ]
+      ],
+      "direct_objects": 15,
+      "instances": 13
+    },
+    {
+      "id": "Physical planning props showcase",
+      "collection": "Office.Physical planning props showcase",
+      "description": "Physical planning objects, ledger and materials",
+      "kind": "composition",
+      "bounds_m": [
+        [
+          -0.83,
+          -0.774,
+          -0.115
+        ],
+        [
+          1.015,
+          0.59,
+          0.6005
+        ]
+      ],
+      "direct_objects": 36,
+      "instances": 12
+    }
+  ],
+  "preview_scenes": [
+    "01 Cutaway office overview",
+    "02 Tower middle office",
+    "03 Eye level south",
+    "04 Eye level west",
+    "05 Eye level north",
+    "06 Eye level east",
+    "07 Planning table detail",
+    "08 Physical planning props"
+  ],
+  "previews": [
+    "office-cutaway-overview.png",
+    "tower-exterior.png",
+    "eye-south.png",
+    "eye-west.png",
+    "eye-north.png",
+    "eye-east.png",
+    "city-model-detail.png",
+    "physical-props-kit.png"
+  ],
+  "architecture": {
+    "floor_m": [
+      16,
+      14
+    ],
+    "window_height_m": 3.365,
+    "floor_pitch_m": 3.78,
+    "core_m": [
+      4.42,
+      3.82
+    ],
+    "perimeter_clear_ring_target_m": 1.6,
+    "tower_story_count": 13,
+    "office_story": 7,
+    "transparent_glazed_bays": 30,
+    "eye_height_m": 1.65,
+    "conservative_perimeter_clearance_m": {
+      "west": 1.8153,
+      "east": 1.8553,
+      "south": 2.0805,
+      "north": 2.784
+    },
+    "minimum_conservative_perimeter_clearance_m": 1.8153
+  },
+  "bounds_method": "evaluated isolated collection append mesh extents"
+}

@@ -1,0 +1,1571 @@
+{
+  "pack": "Neighborhood bookstore & stationery",
+  "source": "src/bookshop.py",
+  "blend": "neighborhood-bookshop.blend",
+  "assets": [
+    {
+      "id": "bookshop_hardback_mint",
+      "description": "Upright clothbound hardback, mint original abstract print",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0184,
+          -0.08035,
+          0.0
+        ],
+        [
+          0.0184,
+          0.0785,
+          0.207
+        ]
+      ],
+      "evaluated_triangles": 2820,
+      "geometry_instances": 15,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | cream",
+        "Bookshop | cream2",
+        "Bookshop | gold",
+        "Bookshop | ink",
+        "Bookshop | mint",
+        "Bookshop | pages"
+      ]
+    },
+    {
+      "id": "bookshop_hardback_clay",
+      "description": "Upright clothbound hardback, clay original abstract print",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.0244,
+          -0.0857,
+          0.0
+        ],
+        [
+          0.0244,
+          0.084,
+          0.252
+        ]
+      ],
+      "evaluated_triangles": 2632,
+      "geometry_instances": 14,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | clay",
+        "Bookshop | cream",
+        "Bookshop | cream2",
+        "Bookshop | gold",
+        "Bookshop | ink",
+        "Bookshop | pages"
+      ]
+    },
+    {
+      "id": "bookshop_hardback_mustard",
+      "description": "Upright clothbound hardback, mustard original abstract print",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.0204,
+          -0.09035,
+          0.0
+        ],
+        [
+          0.0204,
+          0.0885,
+          0.228
+        ]
+      ],
+      "evaluated_triangles": 2820,
+      "geometry_instances": 15,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | cream",
+        "Bookshop | cream2",
+        "Bookshop | gold",
+        "Bookshop | ink",
+        "Bookshop | mustard",
+        "Bookshop | pages"
+      ]
+    },
+    {
+      "id": "bookshop_hardback_blue",
+      "description": "Upright clothbound hardback, blue original abstract print",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.0169,
+          -0.0842,
+          0.0
+        ],
+        [
+          0.0169,
+          0.0825,
+          0.241
+        ]
+      ],
+      "evaluated_triangles": 2632,
+      "geometry_instances": 14,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | blue",
+        "Bookshop | cream",
+        "Bookshop | cream2",
+        "Bookshop | gold",
+        "Bookshop | ink",
+        "Bookshop | pages"
+      ]
+    },
+    {
+      "id": "bookshop_hardback_plum",
+      "description": "Upright clothbound hardback, plum original abstract print",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.0264,
+          -0.08785,
+          0.0
+        ],
+        [
+          0.0264,
+          0.086,
+          0.22
+        ]
+      ],
+      "evaluated_triangles": 2820,
+      "geometry_instances": 15,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | cream",
+        "Bookshop | cream2",
+        "Bookshop | gold",
+        "Bookshop | ink",
+        "Bookshop | pages",
+        "Bookshop | plum"
+      ]
+    },
+    {
+      "id": "bookshop_hardback_teal",
+      "description": "Upright clothbound hardback, teal original abstract print",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.0224,
+          -0.0817,
+          0.0
+        ],
+        [
+          0.0224,
+          0.08,
+          0.257
+        ]
+      ],
+      "evaluated_triangles": 2632,
+      "geometry_instances": 14,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | cream",
+        "Bookshop | cream2",
+        "Bookshop | gold",
+        "Bookshop | ink",
+        "Bookshop | pages",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_hardback_cream",
+      "description": "Upright clothbound hardback, cream original abstract print",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.0189,
+          -0.08535,
+          0.0
+        ],
+        [
+          0.0189,
+          0.0835,
+          0.211
+        ]
+      ],
+      "evaluated_triangles": 2820,
+      "geometry_instances": 15,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | cream",
+        "Bookshop | cream2",
+        "Bookshop | gold",
+        "Bookshop | ink",
+        "Bookshop | mint",
+        "Bookshop | pages"
+      ]
+    },
+    {
+      "id": "bookshop_hardback_rose",
+      "description": "Upright clothbound hardback, rose original abstract print",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.0159,
+          -0.0802,
+          0.0
+        ],
+        [
+          0.0159,
+          0.0785,
+          0.192
+        ]
+      ],
+      "evaluated_triangles": 2632,
+      "geometry_instances": 14,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | cream",
+        "Bookshop | cream2",
+        "Bookshop | gold",
+        "Bookshop | ink",
+        "Bookshop | pages",
+        "Bookshop | rose"
+      ]
+    },
+    {
+      "id": "bookshop_notebook",
+      "description": "Sage notebook",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0805,
+          -0.109,
+          0.0
+        ],
+        [
+          0.0775,
+          0.109,
+          0.0232
+        ]
+      ],
+      "evaluated_triangles": 1504,
+      "geometry_instances": 8,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | cream",
+        "Bookshop | ink2",
+        "Bookshop | mint",
+        "Bookshop | pages"
+      ]
+    },
+    {
+      "id": "bookshop_sketchbook",
+      "description": "Blue wirebound sketch notebook",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.091,
+          -0.109,
+          -0.0015
+        ],
+        [
+          0.0775,
+          0.109,
+          0.0255
+        ]
+      ],
+      "evaluated_triangles": 6624,
+      "geometry_instances": 28,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | cream",
+        "Bookshop | indigo",
+        "Bookshop | ink2",
+        "Bookshop | pages",
+        "Bookshop | steel"
+      ]
+    },
+    {
+      "id": "bookshop_geometric_notebook",
+      "description": "Coral notebook, abstract geometric cover",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.0805,
+          -0.109,
+          0.0
+        ],
+        [
+          0.0775,
+          0.109,
+          0.0232
+        ]
+      ],
+      "evaluated_triangles": 3028,
+      "geometry_instances": 11,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | blue",
+        "Bookshop | clay",
+        "Bookshop | cream",
+        "Bookshop | gold",
+        "Bookshop | ink2",
+        "Bookshop | pages",
+        "Bookshop | peach"
+      ]
+    },
+    {
+      "id": "bookshop_open_book",
+      "description": "Open book with curved pages and original abstract print",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.181,
+          -0.113,
+          0.0
+        ],
+        [
+          0.181,
+          0.113,
+          0.02616
+        ]
+      ],
+      "evaluated_triangles": 2492,
+      "geometry_instances": 45,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | ink2",
+        "Bookshop | pages",
+        "Bookshop | teal",
+        "Bookshop | walnut"
+      ]
+    },
+    {
+      "id": "bookshop_newspaper_bundle",
+      "description": "Folded newspaper stack with original abstract front page",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.126,
+          -0.1685,
+          -0.0005
+        ],
+        [
+          0.126,
+          0.1685,
+          0.0472
+        ]
+      ],
+      "evaluated_triangles": 6392,
+      "geometry_instances": 34,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | cream",
+        "Bookshop | cream2",
+        "Bookshop | dark",
+        "Bookshop | ink2",
+        "Bookshop | mint",
+        "Bookshop | paper"
+      ]
+    },
+    {
+      "id": "bookshop_magazine_arts",
+      "description": "Coral abstract arts magazine",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.1125,
+          -0.0127,
+          0.0
+        ],
+        [
+          0.1125,
+          0.00925,
+          0.306
+        ]
+      ],
+      "evaluated_triangles": 3592,
+      "geometry_instances": 14,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | blue",
+        "Bookshop | clay",
+        "Bookshop | cream",
+        "Bookshop | ink2",
+        "Bookshop | mustard",
+        "Bookshop | pages",
+        "Bookshop | peach"
+      ]
+    },
+    {
+      "id": "bookshop_magazine_travel",
+      "description": "Sage abstract landscape magazine",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.1125,
+          -0.0129,
+          0.0
+        ],
+        [
+          0.1125,
+          0.00925,
+          0.306
+        ]
+      ],
+      "evaluated_triangles": 2632,
+      "geometry_instances": 14,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | cream",
+        "Bookshop | cream2",
+        "Bookshop | gold",
+        "Bookshop | ink2",
+        "Bookshop | pages",
+        "Bookshop | sage",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_magazine_design",
+      "description": "Blue abstract lifestyle magazine",
+      "kind": "variant",
+      "bounds_m": [
+        [
+          -0.1125,
+          -0.0129,
+          0.0
+        ],
+        [
+          0.1125,
+          0.00925,
+          0.306
+        ]
+      ],
+      "evaluated_triangles": 2632,
+      "geometry_instances": 14,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | blue",
+        "Bookshop | cream",
+        "Bookshop | indigo",
+        "Bookshop | ink2",
+        "Bookshop | pages",
+        "Bookshop | peach",
+        "Bookshop | plum"
+      ]
+    },
+    {
+      "id": "bookshop_paper_stack",
+      "description": "A4 blank paper stack",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.105,
+          -0.148,
+          0.00035
+        ],
+        [
+          0.105,
+          0.148,
+          0.01895
+        ]
+      ],
+      "evaluated_triangles": 2256,
+      "geometry_instances": 12,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | ivory",
+        "Bookshop | paper"
+      ]
+    },
+    {
+      "id": "bookshop_stacked_books",
+      "description": "Stack of four flat clothbound hardbacks",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.085,
+          -0.11475,
+          0.0
+        ],
+        [
+          0.085,
+          0.112,
+          0.1138
+        ]
+      ],
+      "evaluated_triangles": 3948,
+      "geometry_instances": 21,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | blue",
+        "Bookshop | clay",
+        "Bookshop | cream",
+        "Bookshop | gold",
+        "Bookshop | pages",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_pencil",
+      "description": "Yellow wood pencil",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0042,
+          -0.093,
+          -0.0002
+        ],
+        [
+          0.0042,
+          0.084,
+          0.0082
+        ]
+      ],
+      "evaluated_triangles": 2148,
+      "geometry_instances": 5,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | graphite",
+        "Bookshop | pencil",
+        "Bookshop | pine",
+        "Bookshop | rose",
+        "Bookshop | steel"
+      ]
+    },
+    {
+      "id": "bookshop_ballpoint_pen",
+      "description": "Muted blue ballpoint pen",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.005,
+          -0.063,
+          -0.0
+        ],
+        [
+          0.0055,
+          0.079,
+          0.01
+        ]
+      ],
+      "evaluated_triangles": 2220,
+      "geometry_instances": 5,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | blue",
+        "Bookshop | dark",
+        "Bookshop | steel",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_ruler",
+      "description": "Wood ruler with geometry ticks",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.015,
+          -0.15,
+          0.0
+        ],
+        [
+          0.015,
+          0.15,
+          0.0066
+        ]
+      ],
+      "evaluated_triangles": 6016,
+      "geometry_instances": 32,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | pine",
+        "Bookshop | walnut"
+      ]
+    },
+    {
+      "id": "bookshop_eraser",
+      "description": "Paper-sleeved eraser",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0275,
+          -0.014,
+          -0.0004
+        ],
+        [
+          0.0275,
+          0.014,
+          0.0175
+        ]
+      ],
+      "evaluated_triangles": 564,
+      "geometry_instances": 3,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | blue",
+        "Bookshop | cream",
+        "Bookshop | ivory"
+      ]
+    },
+    {
+      "id": "bookshop_pencil_case",
+      "description": "Soft pencil pouch with zipper",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.1075,
+          -0.0385,
+          0.0
+        ],
+        [
+          0.1075,
+          0.0385,
+          0.0525
+        ]
+      ],
+      "evaluated_triangles": 6016,
+      "geometry_instances": 32,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | darkwood",
+        "Bookshop | rose",
+        "Bookshop | steel"
+      ]
+    },
+    {
+      "id": "bookshop_filled_pen_cup",
+      "description": "Ceramic cup with writing instruments",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.043,
+          -0.043,
+          0.001
+        ],
+        [
+          0.043,
+          0.043,
+          0.1695
+        ]
+      ],
+      "evaluated_triangles": 6364,
+      "geometry_instances": 11,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | blue",
+        "Bookshop | clay",
+        "Bookshop | cream",
+        "Bookshop | mint",
+        "Bookshop | pencil",
+        "Bookshop | plum"
+      ]
+    },
+    {
+      "id": "bookshop_sticker_sheet",
+      "description": "Original geometric sticker sheet",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0615,
+          -0.091,
+          0.0
+        ],
+        [
+          0.0615,
+          0.091,
+          0.0056
+        ]
+      ],
+      "evaluated_triangles": 4364,
+      "geometry_instances": 13,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | blue",
+        "Bookshop | ivory",
+        "Bookshop | mint",
+        "Bookshop | mustard",
+        "Bookshop | peach",
+        "Bookshop | plum"
+      ]
+    },
+    {
+      "id": "bookshop_postcard_stack",
+      "description": "Postcards with original geometric landscape motif",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.08291,
+          -0.0525,
+          0.0
+        ],
+        [
+          0.083,
+          0.05796,
+          0.0148
+        ]
+      ],
+      "evaluated_triangles": 1504,
+      "geometry_instances": 8,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | gold",
+        "Bookshop | mint",
+        "Bookshop | paper",
+        "Bookshop | sage",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_stationery_box",
+      "description": "Generic paper stationery box",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0785,
+          -0.0535,
+          -0.001
+        ],
+        [
+          0.0785,
+          0.0535,
+          0.0705
+        ]
+      ],
+      "evaluated_triangles": 1128,
+      "geometry_instances": 6,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | cream",
+        "Bookshop | cream2",
+        "Bookshop | ink",
+        "Bookshop | mint"
+      ]
+    },
+    {
+      "id": "bookshop_paper_shopping_bag",
+      "description": "Kraft shopping bag with geometric badge",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.0965,
+          -0.0457,
+          0.0
+        ],
+        [
+          0.0965,
+          0.0457,
+          0.3097
+        ]
+      ],
+      "evaluated_triangles": 1824,
+      "geometry_instances": 8,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | cream2",
+        "Bookshop | oak",
+        "Bookshop | teal",
+        "Bookshop | walnut"
+      ]
+    },
+    {
+      "id": "bookshop_shopping_basket",
+      "description": "Open basket with two handles",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.167,
+          -0.1226,
+          0.0
+        ],
+        [
+          0.167,
+          0.1226,
+          0.263
+        ]
+      ],
+      "evaluated_triangles": 9412,
+      "geometry_instances": 47,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | oak",
+        "Bookshop | pine",
+        "Bookshop | walnut"
+      ]
+    },
+    {
+      "id": "bookshop_tall_book_shelf",
+      "description": "Empty tall oak/sage bookshelf",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.76,
+          -0.2365,
+          -0.0005
+        ],
+        [
+          0.76,
+          0.215,
+          2.0
+        ]
+      ],
+      "evaluated_triangles": 2256,
+      "geometry_instances": 12,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | cream",
+        "Bookshop | mint",
+        "Bookshop | oak",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_stocked_tall_shelf",
+      "description": "Stocked shelf from independent book variants",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.76,
+          -0.2365,
+          -0.0005
+        ],
+        [
+          0.76,
+          0.215,
+          2.0
+        ]
+      ],
+      "evaluated_triangles": 356636,
+      "geometry_instances": 1897,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | blue",
+        "Bookshop | clay",
+        "Bookshop | cream",
+        "Bookshop | cream2",
+        "Bookshop | gold",
+        "Bookshop | ink",
+        "Bookshop | mint",
+        "Bookshop | mustard",
+        "Bookshop | oak",
+        "Bookshop | pages",
+        "Bookshop | plum",
+        "Bookshop | rose",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_low_browse_table",
+      "description": "Low book browse table and shelf",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.725,
+          -0.31,
+          0.0
+        ],
+        [
+          0.725,
+          0.31,
+          0.8635
+        ]
+      ],
+      "evaluated_triangles": 1316,
+      "geometry_instances": 7,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | mint",
+        "Bookshop | oak",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_magazine_rack",
+      "description": "Empty three-pocket oak magazine rack",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.372,
+          -0.228,
+          0.0
+        ],
+        [
+          0.372,
+          0.192,
+          1.2842
+        ]
+      ],
+      "evaluated_triangles": 2708,
+      "geometry_instances": 11,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | mint",
+        "Bookshop | oak",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_filled_magazine_rack",
+      "description": "Stocked rack with original magazine covers",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.372,
+          -0.228,
+          0.0
+        ],
+        [
+          0.372,
+          0.192,
+          1.2842
+        ]
+      ],
+      "evaluated_triangles": 29276,
+      "geometry_instances": 137,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | blue",
+        "Bookshop | clay",
+        "Bookshop | cream",
+        "Bookshop | cream2",
+        "Bookshop | gold",
+        "Bookshop | indigo",
+        "Bookshop | ink2",
+        "Bookshop | mint",
+        "Bookshop | mustard",
+        "Bookshop | oak",
+        "Bookshop | pages",
+        "Bookshop | peach",
+        "Bookshop | plum",
+        "Bookshop | sage",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_rotary_card_rack",
+      "description": "Empty three-tier rotary display rack",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.27,
+          -0.27,
+          0.0
+        ],
+        [
+          0.27,
+          0.27,
+          1.4675
+        ]
+      ],
+      "evaluated_triangles": 23592,
+      "geometry_instances": 60,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | mint",
+        "Bookshop | oak",
+        "Bookshop | steel",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_stocked_card_rack",
+      "description": "Rotary rack stocked with original postcard sleeves",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.27,
+          -0.27,
+          0.0
+        ],
+        [
+          0.27,
+          0.27,
+          1.4675
+        ]
+      ],
+      "evaluated_triangles": 32616,
+      "geometry_instances": 108,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | blue",
+        "Bookshop | clay",
+        "Bookshop | cream",
+        "Bookshop | mint",
+        "Bookshop | mustard",
+        "Bookshop | oak",
+        "Bookshop | paper",
+        "Bookshop | plum",
+        "Bookshop | rose",
+        "Bookshop | steel",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_checkout_counter",
+      "description": "Paneled shop checkout desk",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.65,
+          -0.36,
+          0.0025
+        ],
+        [
+          0.65,
+          0.36,
+          0.87
+        ]
+      ],
+      "evaluated_triangles": 3084,
+      "geometry_instances": 13,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | cream2",
+        "Bookshop | gold",
+        "Bookshop | mint",
+        "Bookshop | oak",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_cash_register",
+      "description": "Brand-free retro cash register",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.145,
+          -0.133,
+          0.0
+        ],
+        [
+          0.145,
+          0.12,
+          0.30043
+        ]
+      ],
+      "evaluated_triangles": 4888,
+      "geometry_instances": 26,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | cream",
+        "Bookshop | cream2",
+        "Bookshop | dark",
+        "Bookshop | ivory",
+        "Bookshop | mint",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_glass_stationery_display",
+      "description": "Empty glazed display with two shelves",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.535,
+          -0.295,
+          0.0
+        ],
+        [
+          0.535,
+          0.29,
+          1.059
+        ]
+      ],
+      "evaluated_triangles": 3760,
+      "geometry_instances": 20,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | glass",
+        "Bookshop | mint",
+        "Bookshop | oak",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_filled_stationery_display",
+      "description": "Glazed case containing independent stationery props",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.535,
+          -0.295,
+          0.0
+        ],
+        [
+          0.535,
+          0.29,
+          1.059
+        ]
+      ],
+      "evaluated_triangles": 36440,
+      "geometry_instances": 142,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | blue",
+        "Bookshop | clay",
+        "Bookshop | cream",
+        "Bookshop | cream2",
+        "Bookshop | darkwood",
+        "Bookshop | glass",
+        "Bookshop | gold",
+        "Bookshop | graphite",
+        "Bookshop | indigo",
+        "Bookshop | ink",
+        "Bookshop | ink2",
+        "Bookshop | ivory",
+        "Bookshop | mint",
+        "Bookshop | mustard",
+        "Bookshop | oak",
+        "Bookshop | pages",
+        "Bookshop | paper",
+        "Bookshop | peach",
+        "Bookshop | pencil",
+        "Bookshop | pine",
+        "Bookshop | plum",
+        "Bookshop | rose",
+        "Bookshop | sage",
+        "Bookshop | steel",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_book_trolley",
+      "description": "Two-tier wheeled book trolley",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.455,
+          -0.2285,
+          -0.0
+        ],
+        [
+          0.455,
+          0.2285,
+          0.841
+        ]
+      ],
+      "evaluated_triangles": 10272,
+      "geometry_instances": 24,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | oak",
+        "Bookshop | rubber",
+        "Bookshop | steel",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_stocked_book_trolley",
+      "description": "Book trolley stocked with papers and hardbacks",
+      "kind": "assembly",
+      "bounds_m": [
+        [
+          -0.455,
+          -0.2285,
+          -0.0
+        ],
+        [
+          0.455,
+          0.2285,
+          0.841
+        ]
+      ],
+      "evaluated_triangles": 27052,
+      "geometry_instances": 145,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | blue",
+        "Bookshop | clay",
+        "Bookshop | cream",
+        "Bookshop | cream2",
+        "Bookshop | dark",
+        "Bookshop | gold",
+        "Bookshop | ink2",
+        "Bookshop | mint",
+        "Bookshop | oak",
+        "Bookshop | pages",
+        "Bookshop | paper",
+        "Bookshop | rubber",
+        "Bookshop | steel",
+        "Bookshop | teal",
+        "Bookshop | walnut"
+      ]
+    },
+    {
+      "id": "bookshop_reading_table",
+      "description": "Small wood topped reading table",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.35,
+          -0.29,
+          0.0
+        ],
+        [
+          0.35,
+          0.29,
+          0.76
+        ]
+      ],
+      "evaluated_triangles": 1956,
+      "geometry_instances": 7,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | oak",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_reading_chair",
+      "description": "Rounded wooden reading chair",
+      "kind": "furniture",
+      "bounds_m": [
+        [
+          -0.229,
+          -0.2175,
+          0.0
+        ],
+        [
+          0.229,
+          0.22326,
+          0.89005
+        ]
+      ],
+      "evaluated_triangles": 2144,
+      "geometry_instances": 8,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | oak",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_reading_lamp",
+      "description": "Small desk lamp with enamel shade",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.085,
+          -0.095,
+          0.0005
+        ],
+        [
+          0.144,
+          0.085,
+          0.37
+        ]
+      ],
+      "evaluated_triangles": 3292,
+      "geometry_instances": 6,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | ivory",
+        "Bookshop | mint",
+        "Bookshop | steel",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_counter_plant",
+      "description": "Compact potted countertop plant",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.13492,
+          -0.11817,
+          0.002
+        ],
+        [
+          0.13492,
+          0.11817,
+          0.32139
+        ]
+      ],
+      "evaluated_triangles": 7936,
+      "geometry_instances": 14,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | clay",
+        "Bookshop | leaf",
+        "Bookshop | leaf2",
+        "Bookshop | sage",
+        "Bookshop | soil"
+      ]
+    },
+    {
+      "id": "bookshop_sidewalk_sign",
+      "description": "A-frame pavement sign with abstract lines",
+      "kind": "prop",
+      "bounds_m": [
+        [
+          -0.2285,
+          -0.18215,
+          -0.00433
+        ],
+        [
+          0.2285,
+          0.20209,
+          0.82933
+        ]
+      ],
+      "evaluated_triangles": 3536,
+      "geometry_instances": 12,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | cream",
+        "Bookshop | oak",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_shop_window",
+      "description": "Four-pane storefront window",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -0.795,
+          -0.136,
+          -0.008
+        ],
+        [
+          0.795,
+          0.046,
+          1.147
+        ]
+      ],
+      "evaluated_triangles": 1504,
+      "geometry_instances": 8,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | oak",
+        "Bookshop | window"
+      ]
+    },
+    {
+      "id": "bookshop_striped_canvas_awning",
+      "description": "Coral and cream striped shop awning",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -1.06,
+          -0.705,
+          -0.063
+        ],
+        [
+          1.06,
+          0.017,
+          0.407
+        ]
+      ],
+      "evaluated_triangles": 3216,
+      "geometry_instances": 20,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | clay",
+        "Bookshop | cream",
+        "Bookshop | teal"
+      ]
+    },
+    {
+      "id": "bookshop_bookshop_room_shell",
+      "description": "6.3 × 4.55 m plaster and tile room shell",
+      "kind": "module",
+      "bounds_m": [
+        [
+          -3.185,
+          -2.31,
+          -0.2
+        ],
+        [
+          3.185,
+          2.31,
+          2.8575
+        ]
+      ],
+      "evaluated_triangles": 40608,
+      "geometry_instances": 216,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | grout",
+        "Bookshop | mint",
+        "Bookshop | oak",
+        "Bookshop | teal",
+        "Bookshop | tile",
+        "Bookshop | tile2",
+        "Bookshop | wall"
+      ]
+    }
+  ],
+  "showcases": [
+    {
+      "id": "Showcase | neighborhood bookshop and stationery corner",
+      "bounds_m": [
+        [
+          -3.185,
+          -2.31,
+          -0.2
+        ],
+        [
+          3.185,
+          2.31,
+          2.8575
+        ]
+      ],
+      "evaluated_triangles": 974660,
+      "geometry_instances": 5030,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | blue",
+        "Bookshop | clay",
+        "Bookshop | cream",
+        "Bookshop | cream2",
+        "Bookshop | dark",
+        "Bookshop | darkwood",
+        "Bookshop | glass",
+        "Bookshop | gold",
+        "Bookshop | graphite",
+        "Bookshop | grout",
+        "Bookshop | indigo",
+        "Bookshop | ink",
+        "Bookshop | ink2",
+        "Bookshop | ivory",
+        "Bookshop | leaf",
+        "Bookshop | leaf2",
+        "Bookshop | mint",
+        "Bookshop | mustard",
+        "Bookshop | oak",
+        "Bookshop | pages",
+        "Bookshop | paper",
+        "Bookshop | peach",
+        "Bookshop | pencil",
+        "Bookshop | pine",
+        "Bookshop | plum",
+        "Bookshop | rose",
+        "Bookshop | rubber",
+        "Bookshop | sage",
+        "Bookshop | soil",
+        "Bookshop | steel",
+        "Bookshop | teal",
+        "Bookshop | tile",
+        "Bookshop | tile2",
+        "Bookshop | wall",
+        "Bookshop | walnut",
+        "Bookshop | window"
+      ]
+    },
+    {
+      "id": "Showcase | neighborhood street newsstand",
+      "bounds_m": [
+        [
+          -1.835,
+          -1.285,
+          -0.2
+        ],
+        [
+          1.835,
+          1.285,
+          2.76
+        ]
+      ],
+      "evaluated_triangles": 125064,
+      "geometry_instances": 550,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | blue",
+        "Bookshop | clay",
+        "Bookshop | cream",
+        "Bookshop | cream2",
+        "Bookshop | dark",
+        "Bookshop | gold",
+        "Bookshop | grout",
+        "Bookshop | indigo",
+        "Bookshop | ink2",
+        "Bookshop | leaf",
+        "Bookshop | leaf2",
+        "Bookshop | mint",
+        "Bookshop | mustard",
+        "Bookshop | oak",
+        "Bookshop | pages",
+        "Bookshop | paper",
+        "Bookshop | peach",
+        "Bookshop | plum",
+        "Bookshop | rose",
+        "Bookshop | rubber",
+        "Bookshop | sage",
+        "Bookshop | soil",
+        "Bookshop | steel",
+        "Bookshop | teal",
+        "Bookshop | tile",
+        "Bookshop | tile2",
+        "Bookshop | wall",
+        "Bookshop | walnut",
+        "Bookshop | window"
+      ]
+    },
+    {
+      "id": "Showcase | books and stationery objects",
+      "bounds_m": [
+        [
+          -1.22,
+          -0.83,
+          -0.104
+        ],
+        [
+          1.22,
+          0.83,
+          0.306
+        ]
+      ],
+      "evaluated_triangles": 96400,
+      "geometry_instances": 476,
+      "near_zero_area_triangles": 0,
+      "materials": [
+        "Bookshop | blue",
+        "Bookshop | clay",
+        "Bookshop | cream",
+        "Bookshop | cream2",
+        "Bookshop | dark",
+        "Bookshop | darkwood",
+        "Bookshop | gold",
+        "Bookshop | graphite",
+        "Bookshop | indigo",
+        "Bookshop | ink",
+        "Bookshop | ink2",
+        "Bookshop | ivory",
+        "Bookshop | mint",
+        "Bookshop | mustard",
+        "Bookshop | oak",
+        "Bookshop | pages",
+        "Bookshop | paper",
+        "Bookshop | peach",
+        "Bookshop | pencil",
+        "Bookshop | pine",
+        "Bookshop | plum",
+        "Bookshop | rose",
+        "Bookshop | sage",
+        "Bookshop | steel",
+        "Bookshop | teal",
+        "Bookshop | walnut"
+      ]
+    }
+  ],
+  "views": [
+    "overview.png",
+    "books-and-reading-detail.png",
+    "checkout-and-stationery-detail.png",
+    "newsstand-overview.png",
+    "books-and-stationery-kit.png"
+  ],
+  "view_collections": {
+    "overview.png": "Showcase | neighborhood bookshop and stationery corner",
+    "books-and-reading-detail.png": "Showcase | neighborhood bookshop and stationery corner",
+    "checkout-and-stationery-detail.png": "Showcase | neighborhood bookshop and stationery corner",
+    "newsstand-overview.png": "Showcase | neighborhood street newsstand",
+    "books-and-stationery-kit.png": "Showcase | books and stationery objects"
+  },
+  "checks": [
+    "Saved file reopened, all collections asset marked.",
+    "Each marked collection appended into empty Blender scene, evaluated geometry bounds, triangles and materials measured.",
+    "No external library links, font objects, unpacked file images.",
+    "All cover and newsprint motifs are original abstract physical mesh marks."
+  ],
+  "limits": [
+    "Static editable art only. No animation, collision, material baking, physics, LOD or engine export tests."
+  ]
+}
