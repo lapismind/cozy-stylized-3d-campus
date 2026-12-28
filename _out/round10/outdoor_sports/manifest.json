@@ -1,0 +1,588 @@
+{
+  "project": "Cozy Campus R10-C outdoor sports and exercise",
+  "source": "src/round10_outdoor_sports.py",
+  "new_assets": [
+    "r10s_outdoor_pingpong_table_01",
+    "r10s_parallel_bars_01",
+    "r10s_horizontal_bars_01",
+    "r10s_badminton_court_01",
+    "r10s_badminton_net_posts_01",
+    "r10s_long_jump_approach_01",
+    "r10s_long_jump_sandpit_01",
+    "r10s_sand_footprint_overlay_01",
+    "r10s_standing_jump_lane_01",
+    "r10s_waist_rotator_01",
+    "r10s_air_walker_01",
+    "r10s_incline_exercise_bench_01",
+    "r10s_spectator_bench_01"
+  ],
+  "reused_assets": [
+    "r6s_sports_table_tennis_paddle_red",
+    "r6s_sports_table_tennis_paddle_navy",
+    "r6s_sports_ball_pingpong",
+    "R5 Trimmed hedge 2m"
+  ],
+  "editable": "outdoor_sports.blend",
+  "gallery": "Showcase | outdoor campus exercise",
+  "views": [
+    "overview.png",
+    "pingpong_detail.png",
+    "exercise_detail.png",
+    "jump_detail.png",
+    "badminton_eye_level.png",
+    "exercise_eye_level.png"
+  ],
+  "assets": [
+    {
+      "id": "r10s_outdoor_pingpong_table_01",
+      "description": "Blue outdoor concrete-leg ping pong table with integral durable welded net.",
+      "origin": "ground plane centered XY, +Y back; metres",
+      "bounds_mm": [
+        [
+          -1370.0,
+          -841.5,
+          0.0
+        ],
+        [
+          1370.0,
+          841.5,
+          974.0
+        ]
+      ],
+      "dimensions_mm": [
+        2740.0,
+        1683.0,
+        974.0
+      ],
+      "triangles_evaluated": 6384,
+      "degenerate_triangles": 0,
+      "degenerate_objects": [],
+      "objects_evaluated": 27,
+      "materials": [
+        "Outdoor sports | court blue",
+        "Outdoor sports | court paint",
+        "Outdoor sports | dark mesh",
+        "Outdoor sports | deep teal",
+        "Outdoor sports | steel",
+        "Outdoor sports | stone",
+        "Outdoor sports | stone darker"
+      ]
+    },
+    {
+      "id": "r10s_parallel_bars_01",
+      "description": "Ground mount dual parallel grips, static geometry.",
+      "origin": "ground plane centered XY, +Y back; metres",
+      "bounds_mm": [
+        [
+          -1535.0,
+          -398.0,
+          0.0
+        ],
+        [
+          1535.0,
+          398.0,
+          1690.0
+        ]
+      ],
+      "dimensions_mm": [
+        3070.0,
+        796.0,
+        1690.0
+      ],
+      "triangles_evaluated": 5704,
+      "degenerate_triangles": 0,
+      "degenerate_objects": [],
+      "objects_evaluated": 26,
+      "materials": [
+        "Outdoor sports | deep teal",
+        "Outdoor sports | steel",
+        "Outdoor sports | stone darker",
+        "Outdoor sports | warm enamel"
+      ]
+    },
+    {
+      "id": "r10s_horizontal_bars_01",
+      "description": "Two height school horizontal bars, static geometry.",
+      "origin": "ground plane centered XY, +Y back; metres",
+      "bounds_mm": [
+        [
+          -1713.0,
+          -113.0,
+          0.0
+        ],
+        [
+          1713.0,
+          113.0,
+          2191.0
+        ]
+      ],
+      "dimensions_mm": [
+        3426.0,
+        226.0,
+        2191.0
+      ],
+      "triangles_evaluated": 5208,
+      "degenerate_triangles": 0,
+      "degenerate_objects": [],
+      "objects_evaluated": 26,
+      "materials": [
+        "Outdoor sports | deep teal",
+        "Outdoor sports | steel",
+        "Outdoor sports | stone darker",
+        "Outdoor sports | warm enamel"
+      ]
+    },
+    {
+      "id": "r10s_badminton_court_01",
+      "description": "Full double/single court markings and green border.",
+      "origin": "ground plane centered XY, +Y back; metres",
+      "bounds_mm": [
+        [
+          -3660.0,
+          -7310.0,
+          0.0
+        ],
+        [
+          3660.0,
+          7310.0,
+          33.9
+        ]
+      ],
+      "dimensions_mm": [
+        7320.0,
+        14620.0,
+        33.9
+      ],
+      "triangles_evaluated": 1200,
+      "degenerate_triangles": 0,
+      "degenerate_objects": [],
+      "objects_evaluated": 3,
+      "materials": [
+        "Outdoor sports | court blue",
+        "Outdoor sports | court green",
+        "Outdoor sports | court paint"
+      ]
+    },
+    {
+      "id": "r10s_badminton_net_posts_01",
+      "description": "Open suspended net with paired weighted posts, static.",
+      "origin": "ground plane centered XY, +Y back; metres",
+      "bounds_mm": [
+        [
+          -3413.0,
+          -200.0,
+          0.0
+        ],
+        [
+          3413.0,
+          200.0,
+          1578.0
+        ]
+      ],
+      "dimensions_mm": [
+        6826.0,
+        400.0,
+        1578.0
+      ],
+      "triangles_evaluated": 13884,
+      "degenerate_triangles": 0,
+      "degenerate_objects": [],
+      "objects_evaluated": 17,
+      "materials": [
+        "Outdoor sports | court paint",
+        "Outdoor sports | dark mesh",
+        "Outdoor sports | deep teal",
+        "Outdoor sports | steel",
+        "Outdoor sports | stone darker",
+        "Outdoor sports | warm enamel"
+      ]
+    },
+    {
+      "id": "r10s_long_jump_approach_01",
+      "description": "Short illustrative practice runway with white takeoff board.",
+      "origin": "ground plane centered XY, +Y back; metres",
+      "bounds_mm": [
+        [
+          -660.0,
+          -4000.0,
+          0.0
+        ],
+        [
+          660.0,
+          4000.0,
+          44.0
+        ]
+      ],
+      "dimensions_mm": [
+        1320.0,
+        8000.0,
+        44.0
+      ],
+      "triangles_evaluated": 1692,
+      "degenerate_triangles": 0,
+      "degenerate_objects": [],
+      "objects_evaluated": 9,
+      "materials": [
+        "Outdoor sports | clay inset",
+        "Outdoor sports | clay rubber",
+        "Outdoor sports | court paint"
+      ]
+    },
+    {
+      "id": "r10s_long_jump_sandpit_01",
+      "description": "Shallow recessed sandpit with rounded concrete perimeter and subtle rake marks.",
+      "origin": "ground plane centered XY, +Y back; metres",
+      "bounds_mm": [
+        [
+          -1423.0,
+          -2720.0,
+          0.0
+        ],
+        [
+          1423.0,
+          2720.0,
+          118.0
+        ]
+      ],
+      "dimensions_mm": [
+        2846.0,
+        5440.0,
+        118.0
+      ],
+      "triangles_evaluated": 16740,
+      "degenerate_triangles": 0,
+      "degenerate_objects": [],
+      "objects_evaluated": 19,
+      "materials": [
+        "Outdoor sports | cream stone",
+        "Outdoor sports | sand",
+        "Outdoor sports | sand print",
+        "Outdoor sports | stone darker"
+      ]
+    },
+    {
+      "id": "r10s_sand_footprint_overlay_01",
+      "description": "Removable subtle two sole-imprint overlays fitted to pit local contour; not actual physical depression.",
+      "origin": "ground-projected center of matching pit; intentionally sits at local sand surface height",
+      "bounds_mm": [
+        [
+          -177.29,
+          -503.79,
+          31.705
+        ],
+        [
+          208.346,
+          4.357,
+          37.199
+        ]
+      ],
+      "dimensions_mm": [
+        385.636,
+        508.147,
+        5.494
+      ],
+      "triangles_evaluated": 24,
+      "degenerate_triangles": 0,
+      "degenerate_objects": [],
+      "objects_evaluated": 2,
+      "materials": [
+        "Outdoor sports | sand print"
+      ]
+    },
+    {
+      "id": "r10s_standing_jump_lane_01",
+      "description": "Standing jump training mat with sole start icons and distance ticks.",
+      "origin": "ground plane centered XY, +Y back; metres",
+      "bounds_mm": [
+        [
+          -675.0,
+          -1950.0,
+          0.0
+        ],
+        [
+          675.0,
+          1950.0,
+          46.5
+        ]
+      ],
+      "dimensions_mm": [
+        1350.0,
+        3900.0,
+        46.5
+      ],
+      "triangles_evaluated": 3040,
+      "degenerate_triangles": 0,
+      "degenerate_objects": [],
+      "objects_evaluated": 18,
+      "materials": [
+        "Outdoor sports | clay inset",
+        "Outdoor sports | court paint"
+      ]
+    },
+    {
+      "id": "r10s_waist_rotator_01",
+      "description": "Three-disc outdoor waist rotator, static visualization hardware.",
+      "origin": "ground plane centered XY, +Y back; metres",
+      "bounds_mm": [
+        [
+          -528.0,
+          -754.936,
+          0.0
+        ],
+        [
+          838.0,
+          754.936,
+          1148.0
+        ]
+      ],
+      "dimensions_mm": [
+        1366.0,
+        1509.871,
+        1148.0
+      ],
+      "triangles_evaluated": 10424,
+      "degenerate_triangles": 0,
+      "degenerate_objects": [],
+      "objects_evaluated": 47,
+      "materials": [
+        "Outdoor sports | Rubber",
+        "Outdoor sports | deep teal",
+        "Outdoor sports | steel",
+        "Outdoor sports | stone darker",
+        "Outdoor sports | warm enamel"
+      ]
+    },
+    {
+      "id": "r10s_air_walker_01",
+      "description": "Outdoor air-walker with two suspended footplates, fixed pose.",
+      "origin": "ground plane centered XY, +Y back; metres",
+      "bounds_mm": [
+        [
+          -660.0,
+          -275.0,
+          0.0
+        ],
+        [
+          660.0,
+          483.0,
+          1281.0
+        ]
+      ],
+      "dimensions_mm": [
+        1320.0,
+        758.0,
+        1281.0
+      ],
+      "triangles_evaluated": 8008,
+      "degenerate_triangles": 0,
+      "degenerate_objects": [],
+      "objects_evaluated": 50,
+      "materials": [
+        "Outdoor sports | Rubber",
+        "Outdoor sports | charcoal",
+        "Outdoor sports | deep teal",
+        "Outdoor sports | steel",
+        "Outdoor sports | stone darker",
+        "Outdoor sports | warm enamel"
+      ]
+    },
+    {
+      "id": "r10s_incline_exercise_bench_01",
+      "description": "Sloped exercise bench with support slats and ankle pad, static.",
+      "origin": "ground plane centered XY, +Y back; metres",
+      "bounds_mm": [
+        [
+          -303.0,
+          -807.467,
+          0.0
+        ],
+        [
+          303.0,
+          826.0,
+          790.0
+        ]
+      ],
+      "dimensions_mm": [
+        606.0,
+        1633.467,
+        790.0
+      ],
+      "triangles_evaluated": 5192,
+      "degenerate_triangles": 0,
+      "degenerate_objects": [],
+      "objects_evaluated": 28,
+      "materials": [
+        "Outdoor sports | Rubber",
+        "Outdoor sports | deep teal",
+        "Outdoor sports | stone",
+        "Outdoor sports | stone darker"
+      ]
+    },
+    {
+      "id": "r10s_spectator_bench_01",
+      "description": "Stone-legged oak-slat rest bench.",
+      "origin": "ground plane centered XY, +Y back; metres",
+      "bounds_mm": [
+        [
+          -780.0,
+          -225.0,
+          0.0
+        ],
+        [
+          780.0,
+          272.742,
+          833.793
+        ]
+      ],
+      "dimensions_mm": [
+        1560.0,
+        497.742,
+        833.793
+      ],
+      "triangles_evaluated": 1832,
+      "degenerate_triangles": 0,
+      "degenerate_objects": [],
+      "objects_evaluated": 14,
+      "materials": [
+        "Outdoor sports | deep teal",
+        "Outdoor sports | oak",
+        "Outdoor sports | steel",
+        "Outdoor sports | stone"
+      ]
+    },
+    {
+      "id": "r6s_sports_table_tennis_paddle_red",
+      "description": "Cozy Campus sports / reusable / metres +Z / ground origin",
+      "origin": "source local pivot",
+      "bounds_mm": [
+        [
+          -79.0,
+          -131.0,
+          0.0
+        ],
+        [
+          79.0,
+          114.0,
+          23.0
+        ]
+      ],
+      "dimensions_mm": [
+        158.0,
+        245.0,
+        23.0
+      ],
+      "triangles_evaluated": 1872,
+      "degenerate_triangles": 0,
+      "degenerate_objects": [],
+      "objects_evaluated": 4,
+      "materials": [
+        "Sports kit cream",
+        "Sports kit navy",
+        "Sports kit red",
+        "oak"
+      ]
+    },
+    {
+      "id": "r6s_sports_table_tennis_paddle_navy",
+      "description": "Cozy Campus sports / reusable / metres +Z / ground origin",
+      "origin": "source local pivot",
+      "bounds_mm": [
+        [
+          -79.0,
+          -131.0,
+          0.0
+        ],
+        [
+          79.0,
+          114.0,
+          23.0
+        ]
+      ],
+      "dimensions_mm": [
+        158.0,
+        245.0,
+        23.0
+      ],
+      "triangles_evaluated": 1872,
+      "degenerate_triangles": 0,
+      "degenerate_objects": [],
+      "objects_evaluated": 4,
+      "materials": [
+        "Sports kit cream",
+        "Sports kit navy",
+        "oak"
+      ]
+    },
+    {
+      "id": "r6s_sports_ball_pingpong",
+      "description": "Cozy Campus sports / reusable / metres +Z / ground origin",
+      "origin": "source local pivot",
+      "bounds_mm": [
+        [
+          -20.0,
+          -20.0,
+          0.0
+        ],
+        [
+          20.0,
+          20.0,
+          40.0
+        ]
+      ],
+      "dimensions_mm": [
+        40.0,
+        40.0,
+        40.0
+      ],
+      "triangles_evaluated": 840,
+      "degenerate_triangles": 0,
+      "degenerate_objects": [],
+      "objects_evaluated": 1,
+      "materials": [
+        "Sports kit white"
+      ]
+    },
+    {
+      "id": "R5 Trimmed hedge 2m",
+      "description": "2 m nominal hedge, dense interlocking foliage at 0.4–1.0m, with interior woody stems; pivot at planting surface.",
+      "origin": "source local pivot",
+      "bounds_mm": [
+        [
+          -1085.388,
+          -564.264,
+          -1.329
+        ],
+        [
+          1086.73,
+          547.664,
+          1103.335
+        ]
+      ],
+      "dimensions_mm": [
+        2172.119,
+        1111.928,
+        1104.664
+      ],
+      "triangles_evaluated": 19960,
+      "degenerate_triangles": 0,
+      "degenerate_objects": [],
+      "objects_evaluated": 2,
+      "materials": [
+        "R5 Cinnamon bark",
+        "R5 summer1",
+        "R5 summer2"
+      ]
+    }
+  ],
+  "checks": [
+    "Saved Blender file reopened; no linked libraries, no nonpacked images, no font objects; all 17 named module collections appended and inspected in isolation.",
+    "Compared evaluated world-mesh bounds (0.1mm tolerance), triangle counts, material names and degenerate-triangle counts across append; new modules keep Z=0 contact or explicitly projected footprint origin.",
+    "Sample uses prior court motifs and local original R6 paddles/ball, R5 hedge; old original source geometry untouched."
+  ],
+  "limits": [
+    "Static miniatures and illustrative practice layouts, not certified athletic dimensions, mechanical safety, engineering, collision, character exercise, runtime or navigation simulation.",
+    "Court marking geometry is a visible representation of paint; fixed training apparatus includes no moving mechanisms.",
+    "Long jump uses short sample training approach, not full regulation runway; footprint tint is removable overlay.",
+    "No GLB, realtime LOD or game-engine import test."
+  ]
+}

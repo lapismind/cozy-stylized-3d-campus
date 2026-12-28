@@ -1,0 +1,75 @@
+[
+  {
+    "group": "新场景 R8",
+    "name": "音乐教室",
+    "blend": "round8/music/music_and_hall.blend",
+    "collection": "Showcase | music classroom",
+    "images": [
+      "round8/music/music_classroom_overview.png",
+      "round8/music/piano_detail.png",
+      "round8/music/percussion_detail.png"
+    ]
+  },
+  {
+    "group": "新场景 R8",
+    "name": "多功能礼堂",
+    "blend": "round8/music/music_and_hall.blend",
+    "collection": "Showcase | multipurpose auditorium",
+    "images": [
+      "round8/music/auditorium_overview.png",
+      "round8/music/stage_detail.png"
+    ]
+  },
+  {
+    "group": "新场景 R8",
+    "name": "广播空间",
+    "blend": "round8/service/service.blend",
+    "collection": "r8s_vignette_broadcast",
+    "images": [
+      "round8/service/broadcast-overview.png",
+      "round8/service/broadcast-detail.png"
+    ]
+  },
+  {
+    "group": "新场景 R8",
+    "name": "接待空间",
+    "blend": "round8/service/service.blend",
+    "collection": "r8s_vignette_reception",
+    "images": [
+      "round8/service/reception-overview.png",
+      "round8/service/reception-detail.png",
+      "round8/service/service-catalog.jpg"
+    ]
+  },
+  {
+    "group": "新场景 R8",
+    "name": "包裹领取空间",
+    "blend": "round8/service/service.blend",
+    "collection": "r8s_vignette_parcels",
+    "images": [
+      "round8/service/parcels-overview.png",
+      "round8/service/parcels-detail.png"
+    ]
+  },
+  {
+    "group": "新场景 R8",
+    "name": "计算机教室",
+    "blend": "round8/study/round8-study.blend",
+    "collection": "R8 Room computer classroom",
+    "images": [
+      "round8/study/computer.png",
+      "round8/study/computer-detail.png"
+    ]
+  },
+  {
+    "group": "新场景 R8",
+    "name": "科学演示教室",
+    "blend": "round8/study/round8-study.blend",
+    "collection": "R8 Room science demonstration",
+    "images": [
+      "round8/study/science.png",
+      "round8/study/science-detail.png",
+      "round8/study/display-kit.png"
+    ]
+  }
+]

@@ -1,0 +1,578 @@
+{
+  "units": "m",
+  "collections": {
+    "01-washer": {
+      "collection": "R9L.01-washer",
+      "description": "Front-loading washing machine, neutral dials and recessed drum door",
+      "datum": "ground Z=0; front -Y",
+      "bounds_m": [
+        [
+          -0.3140000104904175,
+          -0.4115000069141388,
+          0.0
+        ],
+        [
+          0.3140000104904175,
+          0.3360000252723694,
+          0.9150000214576721
+        ]
+      ],
+      "size_m": [
+        0.628,
+        0.7475,
+        0.915
+      ],
+      "triangles_evaluated": 36144,
+      "objects": 60,
+      "materials": [
+        "Washer smoked rounded glass",
+        "button",
+        "darkdrum",
+        "dial",
+        "dullchrome",
+        "ivory",
+        "mintlam",
+        "rainblue",
+        "rubber",
+        "teal",
+        "washcase",
+        "washchrome"
+      ]
+    },
+    "02-dryer": {
+      "collection": "R9L.02-dryer",
+      "description": "Matching unbranded dryer module; alternate fascia and filter cover",
+      "datum": "ground Z=0; front -Y",
+      "bounds_m": [
+        [
+          -0.3140000104904175,
+          -0.4115000069141388,
+          0.0
+        ],
+        [
+          0.3140000104904175,
+          0.3360000252723694,
+          0.9150000214576721
+        ]
+      ],
+      "size_m": [
+        0.628,
+        0.7475,
+        0.915
+      ],
+      "triangles_evaluated": 37644,
+      "objects": 65,
+      "materials": [
+        "Washer smoked rounded glass",
+        "button",
+        "darkdrum",
+        "dial",
+        "dullchrome",
+        "ivory",
+        "mintlam",
+        "rainblue",
+        "rubber",
+        "teal",
+        "washcase",
+        "washchrome"
+      ]
+    },
+    "03-basket": {
+      "collection": "R9L.03-basket",
+      "description": "Airy moulded laundry basket, lattice openings and folded handles",
+      "datum": "ground Z=0",
+      "bounds_m": [
+        [
+          -0.30563411116600037,
+          -0.21800000965595245,
+          0.0
+        ],
+        [
+          0.30563411116600037,
+          0.21800000965595245,
+          0.35503867268562317
+        ]
+      ],
+      "size_m": [
+        0.6113,
+        0.436,
+        0.355
+      ],
+      "triangles_evaluated": 29276,
+      "objects": 47,
+      "materials": [
+        "meshplastic",
+        "mintlam",
+        "teal"
+      ]
+    },
+    "04-folding-table": {
+      "collection": "R9L.04-folding-table",
+      "description": "Simple communal laundry folding table",
+      "datum": "ground Z=0; top Z=.8875 m",
+      "bounds_m": [
+        [
+          -0.7300000190734863,
+          -0.3360000252723694,
+          0.0
+        ],
+        [
+          0.7300000190734863,
+          0.3360000252723694,
+          0.8875000476837158
+        ]
+      ],
+      "size_m": [
+        1.46,
+        0.672,
+        0.8875
+      ],
+      "triangles_evaluated": 3600,
+      "objects": 12,
+      "materials": [
+        "oak",
+        "rubber",
+        "teal"
+      ]
+    },
+    "05-towels": {
+      "collection": "R9L.05-towels",
+      "description": "Stack of three folded cotton towels",
+      "datum": "surface Z=0",
+      "bounds_m": [
+        [
+          -0.19850000739097595,
+          -0.13534891605377197,
+          0.0
+        ],
+        [
+          0.18450000882148743,
+          0.12450000643730164,
+          0.15900000929832458
+        ]
+      ],
+      "size_m": [
+        0.383,
+        0.2598,
+        0.159
+      ],
+      "triangles_evaluated": 4188,
+      "objects": 12,
+      "materials": [
+        "cottonpink",
+        "linen",
+        "towelblue",
+        "towelcream"
+      ]
+    },
+    "06-drying-rack": {
+      "collection": "R9L.06-drying-rack",
+      "description": "Floor-standing drying rack with separately editable folded hanging towels",
+      "datum": "ground Z=0",
+      "bounds_m": [
+        [
+          -0.609000027179718,
+          -0.3500000238418579,
+          0.0
+        ],
+        [
+          0.609000027179718,
+          0.3500000238418579,
+          1.3410000801086426
+        ]
+      ],
+      "size_m": [
+        1.218,
+        0.7,
+        1.341
+      ],
+      "triangles_evaluated": 20252,
+      "objects": 21,
+      "materials": [
+        "dullchrome",
+        "mintlam",
+        "oak",
+        "rubber",
+        "teal",
+        "towelblue",
+        "towelcream"
+      ]
+    },
+    "07-utility-sink": {
+      "collection": "R9L.07-utility-sink",
+      "description": "Ceramic deep utility sink with visible bowl, generic tap and support frame",
+      "datum": "ground Z=0",
+      "bounds_m": [
+        [
+          -0.4020000100135803,
+          -0.3059999942779541,
+          0.0
+        ],
+        [
+          0.4020000100135803,
+          0.3310000002384186,
+          1.1421624422073364
+        ]
+      ],
+      "size_m": [
+        0.804,
+        0.637,
+        1.1422
+      ],
+      "triangles_evaluated": 8324,
+      "objects": 21,
+      "materials": [
+        "dullchrome",
+        "rubber",
+        "teal",
+        "warmceramic",
+        "washchrome"
+      ]
+    },
+    "08-shower-tray": {
+      "collection": "R9L.08-shower-tray",
+      "description": "Independent rounded shower pan with inset floor and symbolic grate",
+      "datum": "ground Z=0; floor surface Z=.125 m",
+      "bounds_m": [
+        [
+          -0.590499997138977,
+          -0.6355000138282776,
+          0.0
+        ],
+        [
+          0.590499997138977,
+          0.6355000138282776,
+          0.16200000047683716
+        ]
+      ],
+      "size_m": [
+        1.181,
+        1.271,
+        0.162
+      ],
+      "triangles_evaluated": 4536,
+      "objects": 14,
+      "materials": [
+        "dullchrome",
+        "rubber",
+        "tile",
+        "warmceramic"
+      ]
+    },
+    "09-privacy-frame": {
+      "collection": "R9L.09-privacy-frame",
+      "description": "Pair of opaque side partitions and front curtain rail",
+      "datum": "ground Z=0; rail Z=2.066 m",
+      "bounds_m": [
+        [
+          -0.6554999947547913,
+          -0.6450000405311584,
+          0.0
+        ],
+        [
+          0.6554999947547913,
+          0.6450000405311584,
+          2.115000009536743
+        ]
+      ],
+      "size_m": [
+        1.311,
+        1.29,
+        2.115
+      ],
+      "triangles_evaluated": 4236,
+      "objects": 13,
+      "materials": [
+        "dullchrome",
+        "mintlam",
+        "teal",
+        "washchrome"
+      ]
+    },
+    "10-curtain-open": {
+      "collection": "R9L.10-curtain-open",
+      "description": "Opaque privacy curtain bunched to side; static open variant",
+      "datum": "same rail datum as privacy frame; ground projection",
+      "bounds_m": [
+        [
+          -0.5780435800552368,
+          -0.6012393236160278,
+          0.22401587665081024
+        ],
+        [
+          -0.21188533306121826,
+          -0.515999972820282,
+          2.093804121017456
+        ]
+      ],
+      "size_m": [
+        0.3662,
+        0.0852,
+        1.8698
+      ],
+      "triangles_evaluated": 49384,
+      "objects": 11,
+      "materials": [
+        "linen",
+        "showercurtain",
+        "washchrome"
+      ]
+    },
+    "11-curtain-closed": {
+      "collection": "R9L.11-curtain-closed",
+      "description": "Opaque privacy curtain across rail; static closed variant",
+      "datum": "same rail datum as privacy frame; ground projection",
+      "bounds_m": [
+        [
+          -0.5828650593757629,
+          -0.6013233661651611,
+          0.22411665320396423
+        ],
+        [
+          0.5828649997711182,
+          -0.515999972820282,
+          2.093804121017456
+        ]
+      ],
+      "size_m": [
+        1.1657,
+        0.0853,
+        1.8697
+      ],
+      "triangles_evaluated": 62184,
+      "objects": 15,
+      "materials": [
+        "linen",
+        "showercurtain",
+        "washchrome"
+      ]
+    },
+    "12-shower-fixture": {
+      "collection": "R9L.12-shower-fixture",
+      "description": "Wall-mount generic shower mixer/riser/head, visual shell only",
+      "datum": "back wall plane +Y=0, ground-projected Z=0",
+      "bounds_m": [
+        [
+          -0.08300000429153442,
+          -0.4690000116825104,
+          1.1100000143051147
+        ],
+        [
+          0.08300000429153442,
+          0.0,
+          2.10497784614563
+        ]
+      ],
+      "size_m": [
+        0.166,
+        0.469,
+        0.995
+      ],
+      "triangles_evaluated": 17156,
+      "objects": 28,
+      "materials": [
+        "dullchrome",
+        "rubber",
+        "washchrome"
+      ]
+    },
+    "13-soap-caddy": {
+      "collection": "R9L.13-soap-caddy",
+      "description": "Removable wall soap tray with symbolic personal wash products",
+      "datum": "mount back plane +Y=0; tray bottom Z=.023 m",
+      "bounds_m": [
+        [
+          -0.1655000001192093,
+          -0.2515000104904175,
+          0.023499999195337296
+        ],
+        [
+          0.1655000001192093,
+          0.0,
+          0.24700000882148743
+        ]
+      ],
+      "size_m": [
+        0.331,
+        0.2515,
+        0.2235
+      ],
+      "triangles_evaluated": 4512,
+      "objects": 11,
+      "materials": [
+        "dullchrome",
+        "ivory",
+        "linen",
+        "mintlam",
+        "teal",
+        "towelblue"
+      ]
+    },
+    "14-wash-bench": {
+      "collection": "R9L.14-wash-bench",
+      "description": "Short slatted changing/washroom bench",
+      "datum": "ground Z=0; seat surface Z=.474 m",
+      "bounds_m": [
+        [
+          -0.550000011920929,
+          -0.2110000103712082,
+          0.0
+        ],
+        [
+          0.550000011920929,
+          0.2110000103712082,
+          0.4740000069141388
+        ]
+      ],
+      "size_m": [
+        1.1,
+        0.422,
+        0.474
+      ],
+      "triangles_evaluated": 4200,
+      "objects": 14,
+      "materials": [
+        "oak",
+        "rubber",
+        "teal"
+      ]
+    },
+    "15-hook-rail": {
+      "collection": "R9L.15-hook-rail",
+      "description": "Three removable towel/garment hooks",
+      "datum": "mount back plane +Y=0",
+      "bounds_m": [
+        [
+          -0.2900000214576721,
+          -0.16899999976158142,
+          0.01600000262260437
+        ],
+        [
+          0.2900000214576721,
+          0.0,
+          0.1900000125169754
+        ]
+      ],
+      "size_m": [
+        0.58,
+        0.169,
+        0.174
+      ],
+      "triangles_evaluated": 4308,
+      "objects": 7,
+      "materials": [
+        "mintlam",
+        "washchrome"
+      ]
+    },
+    "16-shower-mat": {
+      "collection": "R9L.16-shower-mat",
+      "description": "Rounded removable rubber bath mat",
+      "datum": "ground Z=0",
+      "bounds_m": [
+        [
+          -0.33500000834465027,
+          -0.23250001668930054,
+          0.0
+        ],
+        [
+          0.33500000834465027,
+          0.23250001668930054,
+          0.04100000113248825
+        ]
+      ],
+      "size_m": [
+        0.67,
+        0.465,
+        0.041
+      ],
+      "triangles_evaluated": 20100,
+      "objects": 67,
+      "materials": [
+        "mintlam",
+        "rubbermat"
+      ]
+    },
+    "17-vanity": {
+      "collection": "R9L.17-vanity",
+      "description": "Standalone warm ceramic basin and storage vanity",
+      "datum": "ground Z=0",
+      "bounds_m": [
+        [
+          -0.4190000295639038,
+          -0.27900001406669617,
+          0.0
+        ],
+        [
+          0.4190000295639038,
+          0.27900001406669617,
+          1.1052924394607544
+        ]
+      ],
+      "size_m": [
+        0.838,
+        0.558,
+        1.1053
+      ],
+      "triangles_evaluated": 5032,
+      "objects": 12,
+      "materials": [
+        "dullchrome",
+        "gold",
+        "ivory",
+        "mintlam",
+        "teal",
+        "warmceramic",
+        "washchrome"
+      ]
+    },
+    "18-mirror": {
+      "collection": "R9L.18-mirror",
+      "description": "Warm framed wall mirror and opal light shell",
+      "datum": "back mount +Y=0; bottom Z=0",
+      "bounds_m": [
+        [
+          -0.37050002813339233,
+          -0.12800000607967377,
+          0.0015000104904174805
+        ],
+        [
+          0.37050002813339233,
+          0.0,
+          0.8215000629425049
+        ]
+      ],
+      "size_m": [
+        0.741,
+        0.128,
+        0.82
+      ],
+      "triangles_evaluated": 1200,
+      "objects": 4,
+      "materials": [
+        "Laundry silvered glass",
+        "ivory",
+        "oak",
+        "warmceramic"
+      ]
+    }
+  },
+  "rooms": [
+    "SHOWCASE | laundry room",
+    "SHOWCASE | communal washroom"
+  ],
+  "reused": [
+    {
+      "source": "_out\\round6\\dorm\\round6-dorm.blend",
+      "name": "R6 Dorm laundry detergent"
+    },
+    {
+      "source": "_out\\round6\\dorm\\round6-dorm.blend",
+      "name": "R6 Dorm washbasin"
+    }
+  ],
+  "qa": {
+    "checked": "evaluated finite dimensions, nominal grounded objects within 5mm, material slots and local dependencies; room placement visually reviewed",
+    "limits": "No functional plumbing/electricity, no people, no operational facility plan, no game collision/engine validation. Privacy curtain is a static mesh variant."
+  }
+}

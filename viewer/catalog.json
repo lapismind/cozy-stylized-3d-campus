@@ -1,0 +1,280 @@
+[
+  {
+    "group": "整体概览",
+    "name": "校园微缩全景",
+    "blend": "campus.blend",
+    "images": [
+      "campus.png",
+      "overview.png",
+      "sunset.png"
+    ]
+  },
+  {
+    "group": "基础房间 R1–3",
+    "name": "教室",
+    "blend": "classroom.blend",
+    "images": [
+      "classroom.png"
+    ]
+  },
+  {
+    "group": "基础房间 R1–3",
+    "name": "走廊",
+    "blend": "corridor.blend",
+    "images": [
+      "corridor.png"
+    ]
+  },
+  {
+    "group": "基础房间 R1–3",
+    "name": "宿舍",
+    "blend": "dorm.blend",
+    "images": [
+      "dorm.png"
+    ]
+  },
+  {
+    "group": "其他独立场景",
+    "name": "美术教室",
+    "blend": "artroom/artroom.blend",
+    "images": [
+      "artroom/artroom-overview.png",
+      "artroom/artroom-detail.png",
+      "artroom/artroom-tools.png"
+    ]
+  },
+  {
+    "group": "补充房间 R4",
+    "name": "校园超市",
+    "blend": "round4/shop.blend",
+    "images": [
+      "round4/shop.png",
+      "round4/shop_detail.png"
+    ]
+  },
+  {
+    "group": "补充房间 R4",
+    "name": "教师办公室",
+    "blend": "round4/office.blend",
+    "images": [
+      "round4/office.png",
+      "round4/office_detail.png"
+    ]
+  },
+  {
+    "group": "补充房间 R4",
+    "name": "洗漱设施",
+    "blend": "round4/restroom.blend",
+    "images": [
+      "round4/restroom.png",
+      "round4/restroom_detail.png"
+    ]
+  },
+  {
+    "group": "补充房间 R4",
+    "name": "独立课桌",
+    "blend": "round4/furniture_desk_wood_01.blend",
+    "images": [
+      "round4/furniture_desk_wood_01.png"
+    ]
+  },
+  {
+    "group": "补充房间 R4",
+    "name": "独立货架",
+    "blend": "round4/furniture_shelf_01.blend",
+    "images": [
+      "round4/furniture_shelf_01.png"
+    ]
+  },
+  {
+    "group": "补充房间 R4",
+    "name": "教师桌",
+    "blend": "round4/furniture_office_desk_01.blend",
+    "images": [
+      "round4/furniture_office_desk_01.png"
+    ]
+  },
+  {
+    "group": "补充房间 R4",
+    "name": "饮品包装",
+    "blend": "round4/food_citrus_01.blend",
+    "images": [
+      "round4/food_citrus_01.png",
+      "round4/food_citrus_plain_01.png"
+    ]
+  },
+  {
+    "group": "户外与四季 R5",
+    "name": "建筑零件",
+    "blend": "round5/architecture/architecture-kit.blend",
+    "images": [
+      "round5/architecture/architecture-overview.png",
+      "round5/architecture/architecture-condenser.png"
+    ]
+  },
+  {
+    "group": "户外与四季 R5",
+    "name": "季节展示",
+    "blend": "round5/showcase/round5-showcase.blend",
+    "images": [
+      "round5/showcase/spring.png",
+      "round5/showcase/summer.png",
+      "round5/showcase/autumn.png",
+      "round5/showcase/winter.png",
+      "round5/showcase/summer-eye-level.png"
+    ]
+  },
+  {
+    "group": "户外与四季 R5",
+    "name": "街道小物",
+    "blend": "round5/street/street.blend",
+    "images": [
+      "round5/street/street-catalog.jpg",
+      "round5/street/street-overview.png"
+    ]
+  },
+  {
+    "group": "户外与四季 R5",
+    "name": "树木与花园",
+    "blend": "round5/vegetation/round5-vegetation.blend",
+    "images": [
+      "round5/vegetation/garden.png",
+      "round5/vegetation/tree-catalog.png",
+      "round5/vegetation/seasons.png",
+      "round5/vegetation/trees-ginkgo.png"
+    ]
+  },
+  {
+    "group": "生活细节 R6",
+    "name": "宿舍生活",
+    "blend": "round6/dorm/round6-dorm.blend",
+    "images": [
+      "round6/dorm/clean.png",
+      "round6/dorm/used.png",
+      "round6/dorm/items.png",
+      "round6/dorm/bed-detail.png"
+    ]
+  },
+  {
+    "group": "生活细节 R6",
+    "name": "食堂餐桌",
+    "blend": "round6/food/cafeteria_tabletop.blend",
+    "images": [
+      "round6/food/served_overview.png",
+      "round6/food/served_detail.png",
+      "round6/food/after_lunch_overview.png"
+    ]
+  },
+  {
+    "group": "生活细节 R6",
+    "name": "体育器材",
+    "blend": "round6/sports/sports.blend",
+    "images": [
+      "round6/sports/sports-clean.png",
+      "round6/sports/sports-in-use.png",
+      "round6/sports/sports-detail.png",
+      "round6/sports/sports-catalog.jpg"
+    ]
+  },
+  {
+    "group": "生活细节 R6",
+    "name": "模型细节层级",
+    "blend": "round6/lod/round6-lod-trial.blend",
+    "images": [
+      "round6/lod/basketball-lod.png",
+      "round6/lod/rice-lod.png",
+      "round6/lod/washbasin-lod.png"
+    ]
+  },
+  {
+    "group": "教室与气氛 R7",
+    "name": "教室桌面与摆设",
+    "blend": "round7/classroom/round7-classroom.blend",
+    "images": [
+      "round7/classroom/tidy.png",
+      "round7/classroom/used.png",
+      "round7/classroom/desk-detail.png",
+      "round7/classroom/items.png",
+      "round7/classroom/wall-detail.png"
+    ]
+  },
+  {
+    "group": "教室与气氛 R7",
+    "name": "可动部件",
+    "blend": "round7/dynamics/dynamics.blend",
+    "images": [
+      "round7/dynamics/dynamics-rest.png",
+      "round7/dynamics/dynamics-active.png",
+      "round7/dynamics/dynamics-hinges.png"
+    ]
+  },
+  {
+    "group": "教室与气氛 R7",
+    "name": "材质样卡",
+    "blend": "round7/materials/campus_materials.blend",
+    "images": [
+      "round7/materials/overview.png",
+      "round7/materials/clean_detail.png",
+      "round7/materials/daily_detail.png",
+      "round7/materials/old_detail.png"
+    ]
+  },
+  {
+    "group": "教室与气氛 R7",
+    "name": "时间与天气",
+    "blend": "round7/showcase/round7-showcase.blend",
+    "images": [
+      "round7/showcase/class-midday-dry.png",
+      "round7/showcase/class-early-morning-dry.png",
+      "round7/showcase/class-dusk-dry.png",
+      "round7/showcase/class-night-dry.png",
+      "round7/showcase/class-midday-rain.png",
+      "round7/showcase/class-midday-snow.png",
+      "round7/showcase/after-school-midday-dry.png",
+      "round7/showcase/vacation-midday-dry.png"
+    ]
+  },
+  {
+    "group": "校园场景展图",
+    "name": "阅览室",
+    "blend": null,
+    "images": [
+      "reading.png",
+      "library.png"
+    ]
+  },
+  {
+    "group": "校园场景展图",
+    "name": "食堂",
+    "blend": null,
+    "images": [
+      "dining.png"
+    ]
+  },
+  {
+    "group": "校园场景展图",
+    "name": "医务室",
+    "blend": null,
+    "images": [
+      "clinic.png"
+    ]
+  },
+  {
+    "group": "校园场景展图",
+    "name": "体育场景",
+    "blend": null,
+    "images": [
+      "court.png",
+      "athletics.png"
+    ]
+  },
+  {
+    "group": "校园场景展图",
+    "name": "绿化与室外",
+    "blend": null,
+    "images": [
+      "nursery.png",
+      "avenue.png"
+    ]
+  }
+]

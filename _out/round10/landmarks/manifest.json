@@ -1,0 +1,529 @@
+{
+  "units": "m",
+  "assets": {
+    "01-stone-blank": {
+      "collection": "R10L.01-stone-blank",
+      "label": "Neutral natural landscaping stone with prepared front face, blank",
+      "datum": "ground Z=0; lettering plane y=-.485, front -Y",
+      "bounds_m": [
+        [
+          -1.5044872760772705,
+          -0.48500001430511475,
+          0.0
+        ],
+        [
+          1.5106661319732666,
+          0.5,
+          1.4665859937667847
+        ]
+      ],
+      "size_m": [
+        3.0152,
+        0.985,
+        1.4666
+      ],
+      "triangles_evaluated": 912,
+      "direct_objects": 2,
+      "materials": [
+        "granite",
+        "graniteedge"
+      ]
+    },
+    "02-motto-study": {
+      "collection": "R10L.02-motto-study",
+      "label": "Separate red engraved-style editable Chinese inlay: 学无止境",
+      "datum": "match 01-stone-blank datum; independent mesh overlay",
+      "bounds_m": [
+        [
+          -0.8489199876785278,
+          -0.4880000054836273,
+          0.5930399894714355
+        ],
+        [
+          0.8573430776596069,
+          -0.4867999851703644,
+          0.9669600129127502
+        ]
+      ],
+      "size_m": [
+        1.7063,
+        0.0012,
+        0.3739
+      ],
+      "triangles_evaluated": 2230,
+      "direct_objects": 8,
+      "materials": [
+        "engravededge",
+        "redmotto"
+      ]
+    },
+    "03-motto-practice": {
+      "collection": "R10L.03-motto-practice",
+      "label": "Alternate red engraved-style editable Chinese inlay: 知行合一",
+      "datum": "match 01-stone-blank datum; independent mesh overlay",
+      "bounds_m": [
+        [
+          -0.8511542081832886,
+          -0.4880000054836273,
+          0.5930399894714355
+        ],
+        [
+          0.8757636547088623,
+          -0.4867999851703644,
+          0.9669600129127502
+        ]
+      ],
+      "size_m": [
+        1.7269,
+        0.0012,
+        0.3739
+      ],
+      "triangles_evaluated": 2382,
+      "direct_objects": 8,
+      "materials": [
+        "engravededge",
+        "redmotto"
+      ]
+    },
+    "04-stone-motto-composed": {
+      "collection": "R10L.04-stone-motto-composed",
+      "label": "Convenience combination of blank stone plus 学无止境; shared component instances",
+      "datum": "ground Z=0; use 01 alone for blank or substitute 03 overlay",
+      "bounds_m": [
+        [
+          -1.5044872760772705,
+          -0.4880000054836273,
+          0.0
+        ],
+        [
+          1.5106661319732666,
+          0.5,
+          1.4665859937667847
+        ]
+      ],
+      "size_m": [
+        3.0152,
+        0.988,
+        1.4666
+      ],
+      "triangles_evaluated": 3142,
+      "direct_objects": 2,
+      "materials": [
+        "engravededge",
+        "granite",
+        "graniteedge",
+        "redmotto"
+      ]
+    },
+    "05-flag-podium": {
+      "collection": "R10L.05-flag-podium",
+      "label": "Raised outdoor podium and broad decorative steps",
+      "datum": "ground Z=0; surface top Z=.4755 m",
+      "bounds_m": [
+        [
+          -1.880000114440918,
+          -1.9940000772476196,
+          0.0
+        ],
+        [
+          1.880000114440918,
+          1.4300000667572021,
+          0.4755000174045563
+        ]
+      ],
+      "size_m": [
+        3.76,
+        3.424,
+        0.4755
+      ],
+      "triangles_evaluated": 3300,
+      "direct_objects": 11,
+      "materials": [
+        "brickrose",
+        "granite",
+        "graniteedge"
+      ]
+    },
+    "06-podium-rail": {
+      "collection": "R10L.06-podium-rail",
+      "label": "Optional ornamental side/rear podium railing, separate assembly",
+      "datum": "floor datum, place on podium top",
+      "bounds_m": [
+        [
+          -1.6470000743865967,
+          -0.38700002431869507,
+          0.0
+        ],
+        [
+          1.6470000743865967,
+          1.1070001125335693,
+          0.9150000214576721
+        ]
+      ],
+      "size_m": [
+        3.294,
+        1.494,
+        0.915
+      ],
+      "triangles_evaluated": 14472,
+      "direct_objects": 24,
+      "materials": [
+        "bronze",
+        "exhibitframe"
+      ]
+    },
+    "07-mast": {
+      "collection": "R10L.07-mast",
+      "label": "Standalone simple plain flag mast with decorative finial",
+      "datum": "ground projection at podium surface",
+      "bounds_m": [
+        [
+          -0.20000000298023224,
+          -0.20000000298023224,
+          0.0
+        ],
+        [
+          0.20000000298023224,
+          0.20000000298023224,
+          4.067500114440918
+        ]
+      ],
+      "size_m": [
+        0.4,
+        0.4,
+        4.0675
+      ],
+      "triangles_evaluated": 3384,
+      "direct_objects": 5,
+      "materials": [
+        "bronze",
+        "graniteedge",
+        "steel"
+      ]
+    },
+    "08-flag-red-plain": {
+      "collection": "R10L.08-flag-red-plain",
+      "label": "Plain red cloth banner without symbol or official designation",
+      "datum": "same origin as mast; static decorative cloth",
+      "bounds_m": [
+        [
+          -0.05300000309944153,
+          -0.11646836996078491,
+          3.1199839115142822
+        ],
+        [
+          1.0099999904632568,
+          0.10284605622291565,
+          3.893723964691162
+        ]
+      ],
+      "size_m": [
+        1.063,
+        0.2193,
+        0.7737
+      ],
+      "triangles_evaluated": 6488,
+      "direct_objects": 3,
+      "materials": [
+        "flagred",
+        "steel"
+      ]
+    },
+    "09-flag-blank": {
+      "collection": "R10L.09-flag-blank",
+      "label": "Plain warm ivory banner alternative",
+      "datum": "same origin as mast; static decorative cloth",
+      "bounds_m": [
+        [
+          -0.05300000309944153,
+          -0.11646836996078491,
+          3.1199839115142822
+        ],
+        [
+          1.0099999904632568,
+          0.10284605622291565,
+          3.893723964691162
+        ]
+      ],
+      "size_m": [
+        1.063,
+        0.2193,
+        0.7737
+      ],
+      "triangles_evaluated": 6488,
+      "direct_objects": 3,
+      "materials": [
+        "flagblank",
+        "steel"
+      ]
+    },
+    "10-history-frame": {
+      "collection": "R10L.10-history-frame",
+      "label": "Independent double-post historical exhibit frame, blank",
+      "datum": "ground Z=0; inserts match front -Y",
+      "bounds_m": [
+        [
+          -1.1100000143051147,
+          -0.19500000774860382,
+          0.0
+        ],
+        [
+          1.1100000143051147,
+          0.19500000774860382,
+          2.134999990463257
+        ]
+      ],
+      "size_m": [
+        2.22,
+        0.39,
+        2.135
+      ],
+      "triangles_evaluated": 2400,
+      "direct_objects": 8,
+      "materials": [
+        "exhibitframe",
+        "graniteedge",
+        "posterpaper",
+        "roof"
+      ]
+    },
+    "11-history-content": {
+      "collection": "R10L.11-history-content",
+      "label": "Optional fictional visual timeline and generic illustrated campus objects",
+      "datum": "match 10 frame; separate neutral label/caption meshes",
+      "bounds_m": [
+        [
+          -0.8300000429153442,
+          -0.1420000046491623,
+          0.9930000901222229
+        ],
+        [
+          0.8300000429153442,
+          -0.09850000590085983,
+          1.991050362586975
+        ]
+      ],
+      "size_m": [
+        1.66,
+        0.0435,
+        0.9981
+      ],
+      "triangles_evaluated": 13069,
+      "direct_objects": 35,
+      "materials": [
+        "ivory",
+        "leafland",
+        "pane",
+        "posterbrick",
+        "postergold",
+        "posterink",
+        "roof",
+        "teal",
+        "walnut"
+      ]
+    },
+    "12-history-glazing": {
+      "collection": "R10L.12-history-glazing",
+      "label": "Optional clear front protective panel for history frame",
+      "datum": "match 10 frame; detachable glazing",
+      "bounds_m": [
+        [
+          -0.9905000329017639,
+          -0.20250000059604645,
+          0.7150000333786011
+        ],
+        [
+          0.9905000329017639,
+          -0.14300000667572021,
+          1.8390001058578491
+        ]
+      ],
+      "size_m": [
+        1.981,
+        0.0595,
+        1.124
+      ],
+      "triangles_evaluated": 1800,
+      "direct_objects": 6,
+      "materials": [
+        "Exhibit clear glass",
+        "bronze",
+        "steel"
+      ]
+    },
+    "13-honour-frame": {
+      "collection": "R10L.13-honour-frame",
+      "label": "Blank standalone honour/display wall, no institution identity",
+      "datum": "ground Z=0; insert content on front -Y",
+      "bounds_m": [
+        [
+          -1.3750001192092896,
+          -0.36000001430511475,
+          0.0005000010132789612
+        ],
+        [
+          1.3750001192092896,
+          0.36000001430511475,
+          2.1440000534057617
+        ]
+      ],
+      "size_m": [
+        2.75,
+        0.72,
+        2.1435
+      ],
+      "triangles_evaluated": 1500,
+      "direct_objects": 5,
+      "materials": [
+        "exhibitframe",
+        "granite",
+        "graniteedge",
+        "roof",
+        "walltile"
+      ]
+    },
+    "14-honour-content": {
+      "collection": "R10L.14-honour-content",
+      "label": "Replaceable title and award-shaped abstract blank cards",
+      "datum": "match 13 honour frame; no real school data",
+      "bounds_m": [
+        [
+          -1.1100000143051147,
+          -0.1860000193119049,
+          0.7199999690055847
+        ],
+        [
+          1.1100000143051147,
+          -0.09049999713897705,
+          1.9073548316955566
+        ]
+      ],
+      "size_m": [
+        2.22,
+        0.0955,
+        1.1874
+      ],
+      "triangles_evaluated": 10790,
+      "direct_objects": 28,
+      "materials": [
+        "bronze",
+        "ivory",
+        "posterbrick",
+        "postergold",
+        "posterink"
+      ]
+    },
+    "15-notice-glazing": {
+      "collection": "R10L.15-notice-glazing",
+      "label": "Glazing and editable title overlay for existing R5 notice case",
+      "datum": "same origin as r5s_notice_case",
+      "bounds_m": [
+        [
+          -0.784000039100647,
+          -0.14300000667572021,
+          0.9885001182556152
+        ],
+        [
+          0.784000039100647,
+          -0.10550001263618469,
+          1.7715001106262207
+        ]
+      ],
+      "size_m": [
+        1.568,
+        0.0375,
+        0.783
+      ],
+      "triangles_evaluated": 3244,
+      "direct_objects": 9,
+      "materials": [
+        "Exhibit clear glass",
+        "exhibitframe",
+        "ivory",
+        "roof"
+      ]
+    },
+    "16-commemorative-sculpture": {
+      "collection": "R10L.16-commemorative-sculpture",
+      "label": "Original open-book and rising ribbon abstract sculpture",
+      "datum": "ground Z=0; nonofficial motif",
+      "bounds_m": [
+        [
+          -0.5950000286102295,
+          -0.48000001907348633,
+          0.0
+        ],
+        [
+          0.5950000286102295,
+          0.48000001907348633,
+          1.6880162954330444
+        ]
+      ],
+      "size_m": [
+        1.19,
+        0.96,
+        1.688
+      ],
+      "triangles_evaluated": 5608,
+      "direct_objects": 12,
+      "materials": [
+        "bronze",
+        "granite",
+        "graniteedge"
+      ]
+    },
+    "17-photo-backdrop": {
+      "collection": "R10L.17-photo-backdrop",
+      "label": "Freestanding open portrait arch with neutral title and ornamental dots",
+      "datum": "ground Z=0; independent scenic photo prop",
+      "bounds_m": [
+        [
+          -1.3600000143051147,
+          -0.4100000262260437,
+          0.0
+        ],
+        [
+          1.3600000143051147,
+          0.4100000262260437,
+          2.5999999046325684
+        ]
+      ],
+      "size_m": [
+        2.72,
+        0.82,
+        2.6
+      ],
+      "triangles_evaluated": 9232,
+      "direct_objects": 17,
+      "materials": [
+        "exhibitframe",
+        "graniteedge",
+        "ivory",
+        "posterbrick",
+        "postergold",
+        "posterink",
+        "roof"
+      ]
+    }
+  },
+  "showcase_collections": [
+    "SHOWCASE | motto and commemorative sculpture",
+    "SHOWCASE | neutral ceremonial podium",
+    "SHOWCASE | exhibit and portrait gallery"
+  ],
+  "reuse": [
+    {
+      "file": "_out\\round5\\street\\street.blend",
+      "collection": "r5s_notice_case"
+    },
+    {
+      "file": "_out\\round5\\vegetation\\round5-vegetation.blend",
+      "collections": [
+        "R5 Trimmed hedge 2m",
+        "R5 Low spring flowerbed"
+      ]
+    }
+  ],
+  "font": "OFL 1.1 verified Noto Sans SC-derived renamed static Bold instance from authoring workspace; PIL FreeType mask scanline meshes, no font bytes or image files retained. Glyphs editable as mesh; text is engraved-style paint/inset illusion, not boolean-carved stone or live text.",
+  "limitations": "Generic fictional decorative props only; flags are unmarked, not official insignia or simulation. No real institution data. No physics, collisions, game engine export or realistic outdoor facility plan. Conditional local source font and Pillow Python needed for rebuild."
+}

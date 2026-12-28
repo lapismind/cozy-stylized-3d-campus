@@ -1,0 +1,83 @@
+[
+  {
+    "group": "户外校园 R10",
+    "name": "校训景石与纪念布景",
+    "collection": "SHOWCASE | motto and commemorative sculpture",
+    "blend": "round10/landmarks/landmark-kit.blend",
+    "images": [
+      "round10/landmarks/motto-garden.png",
+      "round10/landmarks/motto-detail.png",
+      "round10/landmarks/motto-alternate.png"
+    ]
+  },
+  {
+    "group": "户外校园 R10",
+    "name": "中性礼仪台样板",
+    "collection": "SHOWCASE | neutral ceremonial podium",
+    "blend": "round10/landmarks/landmark-kit.blend",
+    "images": [
+      "round10/landmarks/flag-podium.png"
+    ]
+  },
+  {
+    "group": "户外校园 R10",
+    "name": "文化展示廊",
+    "collection": "SHOWCASE | exhibit and portrait gallery",
+    "blend": "round10/landmarks/landmark-kit.blend",
+    "images": [
+      "round10/landmarks/display-overview.png",
+      "round10/landmarks/display-eye.png",
+      "round10/landmarks/display-detail.png"
+    ]
+  },
+  {
+    "group": "户外校园 R10",
+    "name": "静谧校园花园",
+    "blend": "round10/garden/round10-garden.blend",
+    "collection": "R10 Room quiet campus garden",
+    "images": [
+      "round10/garden/overview.png",
+      "round10/garden/eye-level.png",
+      "round10/garden/pavilion-detail.png",
+      "round10/garden/rest-garden-detail.png",
+      "round10/garden/planter-kit.png"
+    ]
+  },
+  {
+    "group": "户外校园 R10",
+    "name": "校园运动与锻炼区",
+    "blend": "round10/outdoor_sports/outdoor_sports.blend",
+    "collection": "Showcase | outdoor campus exercise",
+    "images": [
+      "round10/outdoor_sports/overview.png",
+      "round10/outdoor_sports/badminton_eye_level.png",
+      "round10/outdoor_sports/exercise_eye_level.png",
+      "round10/outdoor_sports/pingpong_detail.png",
+      "round10/outdoor_sports/exercise_detail.png",
+      "round10/outdoor_sports/jump_detail.png"
+    ]
+  },
+  {
+    "group": "户外校园 R10",
+    "name": "户外生活服务角",
+    "blend": "round10/outdoor_life/outdoor-life.blend",
+    "collection": "r10l_vignette_daily_life",
+    "images": [
+      "round10/outdoor_life/outdoor-life-overview.png",
+      "round10/outdoor_life/outdoor-life-eye-level.png",
+      "round10/outdoor_life/outdoor-life-machines-detail.png",
+      "round10/outdoor_life/outdoor-life-pickup-detail.png",
+      "round10/outdoor_life/outdoor-life-catalog.jpg"
+    ]
+  },
+  {
+    "group": "户外校园 R10",
+    "name": "集体留影布景",
+    "blend": "round10/outdoor_life/outdoor-life.blend",
+    "collection": "r10l_vignette_group_photo",
+    "images": [
+      "round10/outdoor_life/group-photo-overview.png",
+      "round10/outdoor_life/group-photo-eye-level.png"
+    ]
+  }
+]

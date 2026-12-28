@@ -1,0 +1,440 @@
+{
+  "assets": [
+    {
+      "name": "R10 Garden round brick flowerbed",
+      "category": "component",
+      "description": "Round warm brick planter with limestone coping; radius .815m; soil top .246m.",
+      "objects_direct": 63,
+      "polygons_direct": 2018,
+      "bounds_m": [
+        [
+          -0.815,
+          -0.815,
+          0.0
+        ],
+        [
+          0.815,
+          0.815,
+          0.31
+        ]
+      ]
+    },
+    {
+      "name": "R10 Garden rectangular brick flowerbed",
+      "category": "component",
+      "description": "Rectangular 1.86x.93m stone-capped brick planter; soil top .256m.",
+      "objects_direct": 77,
+      "polygons_direct": 462,
+      "bounds_m": [
+        [
+          -0.9965,
+          -0.535,
+          0.0
+        ],
+        [
+          0.9965,
+          0.535,
+          0.3185
+        ]
+      ]
+    },
+    {
+      "name": "R10 Garden curved flowerbed quarter",
+      "category": "component",
+      "description": "90-degree curved modular planter sector, open end seams; radius .74–1.48m; local arc center.",
+      "objects_direct": 68,
+      "polygons_direct": 1564,
+      "bounds_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.515,
+          1.515,
+          0.311
+        ]
+      ]
+    },
+    {
+      "name": "R10 Garden curved bed end caps",
+      "category": "component",
+      "description": "Optional radial end closures for single quarter arc; same pivot as curved bed.",
+      "objects_direct": 20,
+      "polygons_direct": 120,
+      "bounds_m": [
+        [
+          -0.0975,
+          -0.0975,
+          0.0
+        ],
+        [
+          1.51,
+          1.51,
+          0.31
+        ]
+      ]
+    },
+    {
+      "name": "R10 Garden round tree pit",
+      "category": "component",
+      "description": "Round segmented stone pit, soil top .182m, central tree anchor, radius .945m.",
+      "objects_direct": 31,
+      "polygons_direct": 854,
+      "bounds_m": [
+        [
+          -0.945,
+          -0.945,
+          0.0
+        ],
+        [
+          0.945,
+          0.945,
+          0.304
+        ]
+      ]
+    },
+    {
+      "name": "R10 Garden circular tree seating",
+      "category": "component",
+      "description": "Annular timber seat and six stone footings; fits separate pit; seat top .449m.",
+      "objects_direct": 41,
+      "polygons_direct": 1312,
+      "bounds_m": [
+        [
+          -1.3099,
+          -1.3099,
+          0.0
+        ],
+        [
+          1.3099,
+          1.3099,
+          0.449
+        ]
+      ]
+    },
+    {
+      "name": "R10 Garden stepping stone path",
+      "category": "component",
+      "description": "Five separate irregular limestone stepping stones, local path runs +Y; floor origin.",
+      "objects_direct": 5,
+      "polygons_direct": 70,
+      "bounds_m": [
+        [
+          -0.4048,
+          -1.3583,
+          0.0
+        ],
+        [
+          0.4016,
+          1.3481,
+          0.0705
+        ]
+      ]
+    },
+    {
+      "name": "R10 Garden round stone table",
+      "category": "component",
+      "description": "Turned stone pedestal table, top .776m, diameter 1.12m.",
+      "objects_direct": 4,
+      "polygons_direct": 3750,
+      "bounds_m": [
+        [
+          -0.56,
+          -0.56,
+          0.0
+        ],
+        [
+          0.56,
+          0.56,
+          0.7795
+        ]
+      ]
+    },
+    {
+      "name": "R10 Garden stone drum stool",
+      "category": "component",
+      "description": "Rounded stone drum stool, height .418m, floor origin.",
+      "objects_direct": 2,
+      "polygons_direct": 2690,
+      "bounds_m": [
+        [
+          -0.222,
+          -0.222,
+          0.0
+        ],
+        [
+          0.222,
+          0.222,
+          0.418
+        ]
+      ]
+    },
+    {
+      "name": "R10 Garden oval ornamental pond",
+      "category": "component",
+      "description": "Static shallow oval ornamental basin, site coping and ripple detail; water surface Z=.168m; no simulation.",
+      "objects_direct": 38,
+      "polygons_direct": 13782,
+      "bounds_m": [
+        [
+          -1.7402,
+          -0.9704,
+          0.0
+        ],
+        [
+          1.7402,
+          0.9704,
+          0.257
+        ]
+      ]
+    },
+    {
+      "name": "R10 Garden wooden pergola",
+      "category": "component",
+      "description": "Warm chestnut slatted pergola with rear trellis and two integrated benches. Plant layer separate.",
+      "objects_direct": 63,
+      "polygons_direct": 994,
+      "bounds_m": [
+        [
+          -1.6703,
+          -1.02,
+          0.0
+        ],
+        [
+          1.6703,
+          1.02,
+          2.637
+        ]
+      ]
+    },
+    {
+      "name": "R10 Garden climbing vine overlay",
+      "category": "component",
+      "description": "Independent stems, leaves and restrained blossom overlay aligned to wooden pergola; no plant simulation.",
+      "objects_direct": 61,
+      "polygons_direct": 20372,
+      "bounds_m": [
+        [
+          -1.8252,
+          -0.1603,
+          0.0371
+        ],
+        [
+          1.6285,
+          1.1201,
+          2.8283
+        ]
+      ]
+    },
+    {
+      "name": "R10 Garden small Chinese pavilion",
+      "category": "component",
+      "description": "Four-post restrained Chinese-style small hip-roof pavilion, warm wood, stone base and open front entrance.",
+      "objects_direct": 205,
+      "polygons_direct": 80292,
+      "bounds_m": [
+        [
+          -1.847,
+          -1.8325,
+          0.0
+        ],
+        [
+          1.847,
+          1.697,
+          3.685
+        ]
+      ]
+    },
+    {
+      "name": "R10 Garden planted round flowerbed sample",
+      "category": "composition",
+      "description": "Round brick bed plus existing low flowers and grass; decorative arrangement, base pivot.",
+      "objects_direct": 4,
+      "polygons_direct": 0,
+      "bounds_m": [
+        [
+          -0.815,
+          -0.815,
+          0.0
+        ],
+        [
+          0.815,
+          0.815,
+          0.4774
+        ]
+      ]
+    },
+    {
+      "name": "R10 Garden planted rectangular bed sample",
+      "category": "composition",
+      "description": "Rectangular brick bed with existing low flowering patches and tufts; editable instances.",
+      "objects_direct": 4,
+      "polygons_direct": 0,
+      "bounds_m": [
+        [
+          -0.9965,
+          -0.535,
+          0.0
+        ],
+        [
+          0.9965,
+          0.535,
+          0.5122
+        ]
+      ]
+    },
+    {
+      "name": "R10 Garden planted curved bed sample",
+      "category": "composition",
+      "description": "Quarter curve plus optional end caps and pre-existing planting; modular arc center.",
+      "objects_direct": 4,
+      "polygons_direct": 0,
+      "bounds_m": [
+        [
+          -0.0975,
+          -0.0975,
+          0.0
+        ],
+        [
+          1.515,
+          1.515,
+          0.4569
+        ]
+      ]
+    },
+    {
+      "name": "R10 Garden tree pit with seating sample",
+      "category": "composition",
+      "description": "Independent tree pit, timber circular seat and one reused ginkgo; tree raised to soil datum.",
+      "objects_direct": 4,
+      "polygons_direct": 0,
+      "bounds_m": [
+        [
+          -1.3627,
+          -1.3838,
+          0.0
+        ],
+        [
+          1.5516,
+          1.3099,
+          5.0456
+        ]
+      ]
+    },
+    {
+      "name": "R10 Garden planted decorative pond sample",
+      "category": "composition",
+      "description": "Oval pond plus local R5 floating lilies and small reed clusters; base origin.",
+      "objects_direct": 4,
+      "polygons_direct": 0,
+      "bounds_m": [
+        [
+          -1.7402,
+          -0.9704,
+          0.0
+        ],
+        [
+          1.7402,
+          0.9704,
+          0.61
+        ]
+      ]
+    },
+    {
+      "name": "R10 Garden pergola with vine sample",
+      "category": "composition",
+      "description": "Independent arbor and rooted climbing overlay, same floor origin.",
+      "objects_direct": 2,
+      "polygons_direct": 0,
+      "bounds_m": [
+        [
+          -1.8252,
+          -1.02,
+          0.0
+        ],
+        [
+          1.6703,
+          1.1201,
+          2.8283
+        ]
+      ]
+    },
+    {
+      "name": "R10 Garden pavilion with seating sample",
+      "category": "composition",
+      "description": "Pavilion with separately reusable stone table and three drum stools on platform.",
+      "objects_direct": 5,
+      "polygons_direct": 0,
+      "bounds_m": [
+        [
+          -1.847,
+          -1.8325,
+          0.0
+        ],
+        [
+          1.847,
+          1.697,
+          3.685
+        ]
+      ]
+    },
+    {
+      "name": "R10 Garden neutral display ground",
+      "category": "component",
+      "description": "11.64x8.44m display base, lawn Z=.005m, generic non-site-specific garden composition.",
+      "objects_direct": 7,
+      "polygons_direct": 42,
+      "bounds_m": [
+        [
+          -5.82,
+          -4.22,
+          -0.245
+        ],
+        [
+          5.82,
+          4.22,
+          0.095
+        ]
+      ]
+    },
+    {
+      "name": "R10 Room quiet campus garden",
+      "category": "room",
+      "description": "Peaceful fictional garden diorama using independent pavilion/pond/pergola/tree seating/path/planter modules.",
+      "objects_direct": 19,
+      "polygons_direct": 0,
+      "bounds_m": [
+        [
+          -5.82,
+          -4.22,
+          -0.245
+        ],
+        [
+          5.82,
+          4.22,
+          5.0506
+        ]
+      ]
+    }
+  ],
+  "units": "m",
+  "reference_collections": [
+    "R5 Ginkgo 01 summer",
+    "R5 Low spring flowerbed",
+    "R5 Autumn scattered leaves",
+    "R5 Soft grass tuft",
+    "R5 Water edge reeds and cattails",
+    "R5 Water lily group",
+    "R5 Trimmed hedge 2m",
+    "R5 Osmanthus 01 osmanthus"
+  ],
+  "preview_scenes": [
+    "01 Quiet garden overview",
+    "02 Garden entrance eye-level",
+    "03 Pavilion detail",
+    "04 Pergola, tree seating and pond detail",
+    "05 Modular curved, round and rectangular planters"
+  ]
+}

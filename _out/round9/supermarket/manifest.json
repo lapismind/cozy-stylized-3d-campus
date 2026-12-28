@@ -1,0 +1,705 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "source": "src/round9_supermarket.py",
+  "reuse": {
+    "R4 grocery shelf": "local appended existing loaded shelf without price fonts",
+    "R4 citrus": "existing unbranded citrus drink local append",
+    "modularity": "20 new original assets; stocked products are collection instances; no external texture refs/no fonts"
+  },
+  "assets": {
+    "rice_pouch": {
+      "collection": "r9m_rice_pouch",
+      "min_m": [
+        -0.078,
+        -0.0445,
+        0.0
+      ],
+      "max_m": [
+        0.078,
+        0.039,
+        0.247
+      ],
+      "size_m": [
+        0.156,
+        0.0835,
+        0.247
+      ],
+      "evaluated_parts": 8,
+      "evaluated_triangles": 5132,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket cream",
+        "Supermarket grain",
+        "Supermarket leaf",
+        "Supermarket paper"
+      ]
+    },
+    "noodle_cup": {
+      "collection": "r9m_noodle_cup",
+      "min_m": [
+        -0.074,
+        -0.074,
+        0.0
+      ],
+      "max_m": [
+        0.074,
+        0.074,
+        0.1284
+      ],
+      "size_m": [
+        0.148,
+        0.148,
+        0.1284
+      ],
+      "evaluated_parts": 12,
+      "evaluated_triangles": 3656,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket apricot",
+        "Supermarket berry",
+        "Supermarket cream",
+        "Supermarket label"
+      ]
+    },
+    "preserve_can": {
+      "collection": "r9m_preserve_can",
+      "min_m": [
+        -0.047,
+        -0.0495,
+        0.0
+      ],
+      "max_m": [
+        0.047,
+        0.047,
+        0.094
+      ],
+      "size_m": [
+        0.094,
+        0.0965,
+        0.094
+      ],
+      "evaluated_parts": 8,
+      "evaluated_triangles": 3016,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket berry",
+        "Supermarket cream",
+        "Supermarket dark",
+        "Supermarket metal"
+      ]
+    },
+    "soda_can": {
+      "collection": "r9m_soda_can",
+      "min_m": [
+        -0.041,
+        -0.0435,
+        0.0
+      ],
+      "max_m": [
+        0.041,
+        0.041,
+        0.121
+      ],
+      "size_m": [
+        0.082,
+        0.0845,
+        0.121
+      ],
+      "evaluated_parts": 8,
+      "evaluated_triangles": 3016,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket cream",
+        "Supermarket dark",
+        "Supermarket metal",
+        "Supermarket sky"
+      ]
+    },
+    "milk_carton": {
+      "collection": "r9m_milk_carton",
+      "min_m": [
+        -0.0465,
+        -0.0491,
+        0.0
+      ],
+      "max_m": [
+        0.0465,
+        0.0491,
+        0.2025
+      ],
+      "size_m": [
+        0.093,
+        0.0982,
+        0.2025
+      ],
+      "evaluated_parts": 9,
+      "evaluated_triangles": 2700,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket sky",
+        "Supermarket vanilla"
+      ]
+    },
+    "detergent_bottle": {
+      "collection": "r9m_detergent_bottle",
+      "min_m": [
+        -0.046,
+        -0.036,
+        0.0
+      ],
+      "max_m": [
+        0.046,
+        0.031,
+        0.2075
+      ],
+      "size_m": [
+        0.092,
+        0.067,
+        0.2075
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 2676,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket cream",
+        "Supermarket leaf",
+        "Supermarket mint"
+      ]
+    },
+    "tissue_box": {
+      "collection": "r9m_tissue_box",
+      "min_m": [
+        -0.099,
+        -0.0565,
+        -0.0015
+      ],
+      "max_m": [
+        0.099,
+        0.0535,
+        0.1085
+      ],
+      "size_m": [
+        0.198,
+        0.11,
+        0.11
+      ],
+      "evaluated_parts": 8,
+      "evaluated_triangles": 2400,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket apricot",
+        "Supermarket berry",
+        "Supermarket cream",
+        "Supermarket dark",
+        "Supermarket peach"
+      ]
+    },
+    "yoghurt_cup": {
+      "collection": "r9m_yoghurt_cup",
+      "min_m": [
+        -0.045,
+        -0.045,
+        0.0
+      ],
+      "max_m": [
+        0.0475,
+        0.045,
+        0.074
+      ],
+      "size_m": [
+        0.0925,
+        0.09,
+        0.074
+      ],
+      "evaluated_parts": 4,
+      "evaluated_triangles": 1824,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket cream",
+        "Supermarket mint",
+        "Supermarket vanilla"
+      ]
+    },
+    "egg_carton": {
+      "collection": "r9m_egg_carton",
+      "min_m": [
+        -0.112,
+        -0.0625,
+        0.0
+      ],
+      "max_m": [
+        0.112,
+        0.0595,
+        0.1045
+      ],
+      "size_m": [
+        0.224,
+        0.122,
+        0.1045
+      ],
+      "evaluated_parts": 10,
+      "evaluated_triangles": 6240,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket apricot",
+        "Supermarket cream",
+        "Supermarket grain",
+        "Supermarket kraft"
+      ]
+    },
+    "red_apple": {
+      "collection": "r9m_red_apple",
+      "min_m": [
+        -0.0435,
+        -0.042,
+        -0.0005
+      ],
+      "max_m": [
+        0.0435,
+        0.042,
+        0.09
+      ],
+      "size_m": [
+        0.087,
+        0.084,
+        0.0905
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 2316,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket apple",
+        "Supermarket leaf",
+        "walnut"
+      ]
+    },
+    "gold_apple": {
+      "collection": "r9m_gold_apple",
+      "min_m": [
+        -0.0435,
+        -0.042,
+        -0.0005
+      ],
+      "max_m": [
+        0.0435,
+        0.042,
+        0.09
+      ],
+      "size_m": [
+        0.087,
+        0.084,
+        0.0905
+      ],
+      "evaluated_parts": 3,
+      "evaluated_triangles": 2316,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket apple2",
+        "Supermarket leaf",
+        "walnut"
+      ]
+    },
+    "pear": {
+      "collection": "r9m_pear",
+      "min_m": [
+        -0.042,
+        -0.042,
+        0.0
+      ],
+      "max_m": [
+        0.042,
+        0.042,
+        0.122
+      ],
+      "size_m": [
+        0.084,
+        0.084,
+        0.122
+      ],
+      "evaluated_parts": 2,
+      "evaluated_triangles": 1592,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket pear",
+        "walnut"
+      ]
+    },
+    "shopping_basket": {
+      "collection": "r9m_shopping_basket",
+      "min_m": [
+        -0.2065,
+        -0.1541,
+        0.0
+      ],
+      "max_m": [
+        0.2065,
+        0.1541,
+        0.2739
+      ],
+      "size_m": [
+        0.413,
+        0.3082,
+        0.2739
+      ],
+      "evaluated_parts": 45,
+      "evaluated_triangles": 22532,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket dark",
+        "Supermarket mint",
+        "Supermarket pine"
+      ]
+    },
+    "produce_stand": {
+      "collection": "r9m_produce_stand",
+      "min_m": [
+        -0.725,
+        -0.36,
+        0.0
+      ],
+      "max_m": [
+        0.725,
+        0.36,
+        0.6965
+      ],
+      "size_m": [
+        1.45,
+        0.72,
+        0.6965
+      ],
+      "evaluated_parts": 20,
+      "evaluated_triangles": 6000,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket cream",
+        "Supermarket mint",
+        "Supermarket pine",
+        "oak"
+      ]
+    },
+    "gondola_shelf": {
+      "collection": "r9m_gondola_shelf",
+      "min_m": [
+        -1.038,
+        -0.42,
+        0.0
+      ],
+      "max_m": [
+        0.825,
+        0.42,
+        1.3985
+      ],
+      "size_m": [
+        1.863,
+        0.84,
+        1.3985
+      ],
+      "evaluated_parts": 51,
+      "evaluated_triangles": 15300,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket apricot",
+        "Supermarket berry",
+        "Supermarket cream",
+        "Supermarket mint",
+        "Supermarket pine",
+        "Supermarket vanilla",
+        "oak"
+      ]
+    },
+    "open_chiller": {
+      "collection": "r9m_open_chiller",
+      "min_m": [
+        -0.835,
+        -0.424,
+        0.0
+      ],
+      "max_m": [
+        0.835,
+        0.4,
+        2.195
+      ],
+      "size_m": [
+        1.67,
+        0.824,
+        2.195
+      ],
+      "evaluated_parts": 26,
+      "evaluated_triangles": 7800,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket cream",
+        "Supermarket dark",
+        "Supermarket mint",
+        "Supermarket pine",
+        "Supermarket sky",
+        "Supermarket vanilla"
+      ]
+    },
+    "chest_freezer": {
+      "collection": "r9m_chest_freezer",
+      "min_m": [
+        -0.78,
+        -0.4,
+        0.0
+      ],
+      "max_m": [
+        0.78,
+        0.4,
+        0.942
+      ],
+      "size_m": [
+        1.56,
+        0.8,
+        0.942
+      ],
+      "evaluated_parts": 26,
+      "evaluated_triangles": 7800,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket cream",
+        "Supermarket metal",
+        "Supermarket pane",
+        "Supermarket pine",
+        "Supermarket sky",
+        "Supermarket vanilla"
+      ]
+    },
+    "checkout_counter": {
+      "collection": "r9m_checkout_counter",
+      "min_m": [
+        -0.955,
+        -0.435,
+        0.0
+      ],
+      "max_m": [
+        0.955,
+        0.435,
+        1.3588
+      ],
+      "size_m": [
+        1.91,
+        0.87,
+        1.3588
+      ],
+      "evaluated_parts": 22,
+      "evaluated_triangles": 6600,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket cream",
+        "Supermarket dark",
+        "Supermarket metal",
+        "Supermarket mint",
+        "Supermarket pine",
+        "Supermarket rubber",
+        "Supermarket sky",
+        "oak"
+      ]
+    },
+    "delivery_crate": {
+      "collection": "r9m_delivery_crate",
+      "min_m": [
+        -0.2825,
+        -0.1985,
+        0.0
+      ],
+      "max_m": [
+        0.2825,
+        0.1985,
+        0.3215
+      ],
+      "size_m": [
+        0.565,
+        0.397,
+        0.3215
+      ],
+      "evaluated_parts": 21,
+      "evaluated_triangles": 6300,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket mint",
+        "Supermarket pine"
+      ]
+    },
+    "delivery_cases": {
+      "collection": "r9m_delivery_cases",
+      "min_m": [
+        -0.352,
+        -0.1755,
+        0.005
+      ],
+      "max_m": [
+        0.352,
+        0.17,
+        0.528
+      ],
+      "size_m": [
+        0.704,
+        0.3455,
+        0.523
+      ],
+      "evaluated_parts": 16,
+      "evaluated_triangles": 4800,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket apricot",
+        "Supermarket cream",
+        "Supermarket kraft"
+      ]
+    },
+    "reuse_R4_shelf": {
+      "collection": "r9m_reuse_R4_shelf",
+      "min_m": [
+        -0.8,
+        -0.24,
+        0.0
+      ],
+      "max_m": [
+        0.8,
+        0.24,
+        1.78
+      ],
+      "size_m": [
+        1.6,
+        0.48,
+        1.78
+      ],
+      "evaluated_parts": 222,
+      "evaluated_triangles": 112032,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Packet #52708C",
+        "Packet #59968B",
+        "Packet #CD5437",
+        "Packet #F2AC38",
+        "blue",
+        "brick",
+        "ivory",
+        "oak.001",
+        "paper",
+        "red",
+        "sage",
+        "steel",
+        "teal",
+        "white"
+      ]
+    },
+    "reuse_R4_citrus": {
+      "collection": "r9m_reuse_R4_citrus",
+      "min_m": [
+        -0.037,
+        -0.037,
+        0.0
+      ],
+      "max_m": [
+        0.037,
+        0.037,
+        0.224
+      ],
+      "size_m": [
+        0.074,
+        0.074,
+        0.224
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 4724,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Citrus nectar",
+        "Citrus sleeve | UV",
+        "Leaf ink",
+        "Tangerine twist cap",
+        "ivory.001"
+      ]
+    },
+    "supermarket": {
+      "collection": "r9m_vignette_supermarket",
+      "min_m": [
+        -3.775,
+        -2.725,
+        -0.16
+      ],
+      "max_m": [
+        3.775,
+        2.725,
+        2.56
+      ],
+      "size_m": [
+        7.55,
+        5.45,
+        2.72
+      ],
+      "evaluated_parts": 2129,
+      "evaluated_triangles": 945220,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Citrus nectar",
+        "Citrus sleeve | UV",
+        "Leaf ink",
+        "Packet #52708C",
+        "Packet #59968B",
+        "Packet #CD5437",
+        "Packet #F2AC38",
+        "Supermarket apple",
+        "Supermarket apple2",
+        "Supermarket apricot",
+        "Supermarket berry",
+        "Supermarket cream",
+        "Supermarket dark",
+        "Supermarket grain",
+        "Supermarket kraft",
+        "Supermarket label",
+        "Supermarket leaf",
+        "Supermarket metal",
+        "Supermarket mint",
+        "Supermarket pane",
+        "Supermarket paper",
+        "Supermarket peach",
+        "Supermarket pear",
+        "Supermarket pine",
+        "Supermarket rubber",
+        "Supermarket sky",
+        "Supermarket vanilla",
+        "Tangerine twist cap",
+        "blue",
+        "brick",
+        "ivory",
+        "ivory.001",
+        "oak",
+        "oak.001",
+        "paper",
+        "red",
+        "sage",
+        "steel",
+        "teal",
+        "wall",
+        "walnut",
+        "white"
+      ]
+    }
+  }
+}

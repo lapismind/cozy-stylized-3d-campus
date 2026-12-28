@@ -1,0 +1,1039 @@
+{
+  "project": "Cozy Campus Round9 cafeteria dining hall",
+  "new_assets": [
+    "r9caf_dining_table_01",
+    "r9caf_dining_bench_01",
+    "r9caf_servery_3pan_01",
+    "r9caf_clean_tray_trolley_01",
+    "r9caf_tray_return_rack_01",
+    "r9caf_queue_rail_01",
+    "r9caf_staff_prep_sink_01",
+    "r9caf_dual_waste_bin_01",
+    "r9caf_menu_board_01",
+    "r9caf_menu_board_02",
+    "r9caf_menu_board_03",
+    "r9caf_return_sign_01",
+    "r9caf_pickup_sign_01",
+    "r9caf_dining_notice_01",
+    "r9caf_soup_bowl_01",
+    "r9caf_served_meal_01",
+    "r9caf_leftover_meal_01",
+    "r9caf_servery_meals_01",
+    "r9caf_servery_meals_02"
+  ],
+  "reused_assets": [
+    "cafeteria_tray_steel_01",
+    "food_tomato_scrambled_egg_01",
+    "food_braised_pork_greens_01",
+    "food_leftover_rice_01",
+    "food_leftover_tomato_egg_01",
+    "food_leftover_pork_greens_01",
+    "cafeteria_chopsticks_pair_01",
+    "cafeteria_chopstick_crock_01",
+    "cafeteria_vinegar_cruet_01",
+    "cafeteria_table_water_ring_01",
+    "food_citrus_01",
+    "R6 LOD rice Low"
+  ],
+  "views": [
+    "overview.png",
+    "queue_and_counter.png",
+    "dining_detail.png",
+    "servery_detail.png",
+    "tray_return_detail.png"
+  ],
+  "assets": [
+    {
+      "id": "r9caf_dining_table_01",
+      "label": "1.70 metre oak laminate school cafeteria table.",
+      "bounds_mm": [
+        [
+          -850.0,
+          -375.0,
+          -0.5
+        ],
+        [
+          850.0,
+          375.0,
+          772.0
+        ]
+      ],
+      "dimensions_mm": [
+        1700.0,
+        750.0,
+        772.5
+      ],
+      "triangles_evaluated": 2632,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 14,
+      "materials": [
+        "Canteen | Rubber",
+        "Canteen | oak",
+        "Canteen | teal"
+      ]
+    },
+    {
+      "id": "r9caf_dining_bench_01",
+      "label": "1.62 metre two-place seating bench.",
+      "bounds_mm": [
+        [
+          -810.0,
+          -162.5,
+          0.0
+        ],
+        [
+          810.0,
+          162.5,
+          465.0
+        ]
+      ],
+      "dimensions_mm": [
+        1620.0,
+        325.0,
+        465.0
+      ],
+      "triangles_evaluated": 1128,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 6,
+      "materials": [
+        "Canteen | Rubber",
+        "Canteen | oak",
+        "Canteen | teal"
+      ]
+    },
+    {
+      "id": "r9caf_servery_3pan_01",
+      "label": "3-pan stainless cafeteria servery, access rear; open food wells, sneeze shield and menu supports.",
+      "bounds_mm": [
+        [
+          -1100.0,
+          -722.0,
+          0.0
+        ],
+        [
+          1100.0,
+          568.0,
+          2320.0
+        ]
+      ],
+      "dimensions_mm": [
+        2200.0,
+        1290.0,
+        2320.0
+      ],
+      "triangles_evaluated": 7108,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 35,
+      "materials": [
+        "Canteen | cabinet",
+        "Canteen | charcoal",
+        "Canteen | pan steel",
+        "Canteen | rail steel",
+        "Canteen | sage",
+        "Canteen | sneeze glass"
+      ]
+    },
+    {
+      "id": "r9caf_clean_tray_trolley_01",
+      "label": "Clean tray pickup trolley, independent stack shelves.",
+      "bounds_mm": [
+        [
+          -395.0,
+          -295.0,
+          0.0
+        ],
+        [
+          395.0,
+          317.5,
+          1017.5
+        ]
+      ],
+      "dimensions_mm": [
+        790.0,
+        612.5,
+        1017.5
+      ],
+      "triangles_evaluated": 1680,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 12,
+      "materials": [
+        "Canteen | Rubber",
+        "Canteen | pan steel",
+        "Canteen | teal"
+      ]
+    },
+    {
+      "id": "r9caf_tray_return_rack_01",
+      "label": "Three-level drainable dirty-tray return rack.",
+      "bounds_mm": [
+        [
+          -520.0,
+          -317.5,
+          0.0
+        ],
+        [
+          520.0,
+          317.5,
+          1660.0
+        ]
+      ],
+      "dimensions_mm": [
+        1040.0,
+        635.0,
+        1660.0
+      ],
+      "triangles_evaluated": 2728,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 26,
+      "materials": [
+        "Canteen | pan steel",
+        "Canteen | teal"
+      ]
+    },
+    {
+      "id": "r9caf_queue_rail_01",
+      "label": "1.40m straight rail, weighted plates and rounded steel caps.",
+      "bounds_mm": [
+        [
+          -122.0,
+          -762.0,
+          0.0
+        ],
+        [
+          122.0,
+          762.0,
+          919.0
+        ]
+      ],
+      "dimensions_mm": [
+        244.0,
+        1524.0,
+        919.0
+      ],
+      "triangles_evaluated": 1152,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 8,
+      "materials": [
+        "Canteen | rail steel"
+      ]
+    },
+    {
+      "id": "r9caf_staff_prep_sink_01",
+      "label": "Staff-facing prep counter and real wash sink recess.",
+      "bounds_mm": [
+        [
+          -1030.0,
+          -328.0,
+          0.0
+        ],
+        [
+          1035.0,
+          328.0,
+          1174.812
+        ]
+      ],
+      "dimensions_mm": [
+        2065.0,
+        656.0,
+        1174.812
+      ],
+      "triangles_evaluated": 5360,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 28,
+      "materials": [
+        "Canteen | cabinet",
+        "Canteen | charcoal",
+        "Canteen | pan steel",
+        "Canteen | rail steel",
+        "Canteen | sage"
+      ]
+    },
+    {
+      "id": "r9caf_dual_waste_bin_01",
+      "label": "Closed generic sorting bins with food waste and other waste labels.",
+      "bounds_mm": [
+        [
+          -406.0,
+          -246.0,
+          0.0
+        ],
+        [
+          406.0,
+          222.5,
+          745.0
+        ]
+      ],
+      "dimensions_mm": [
+        812.0,
+        468.5,
+        745.0
+      ],
+      "triangles_evaluated": 2604,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 10,
+      "materials": [
+        "Canteen | blue bin",
+        "Canteen | charcoal",
+        "Canteen | pan felt",
+        "Canteen | teal",
+        "Canteen | warm ivory"
+      ]
+    },
+    {
+      "id": "r9caf_menu_board_01",
+      "label": "Canteen price menu for daily set meal; mesh text only.",
+      "bounds_mm": [
+        [
+          -975.0,
+          -50.5,
+          0.0
+        ],
+        [
+          975.0,
+          34.0,
+          620.0
+        ]
+      ],
+      "dimensions_mm": [
+        1950.0,
+        84.5,
+        620.0
+      ],
+      "triangles_evaluated": 6695,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 11,
+      "materials": [
+        "Canteen | oak",
+        "Canteen | sign red",
+        "Canteen | teal",
+        "Canteen | warm ivory"
+      ]
+    },
+    {
+      "id": "r9caf_menu_board_02",
+      "label": "Alternate everyday dish menu, mesh text only.",
+      "bounds_mm": [
+        [
+          -975.0,
+          -50.5,
+          0.0
+        ],
+        [
+          975.0,
+          34.0,
+          620.0
+        ]
+      ],
+      "dimensions_mm": [
+        1950.0,
+        84.5,
+        620.0
+      ],
+      "triangles_evaluated": 6527,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 11,
+      "materials": [
+        "Canteen | oak",
+        "Canteen | sign red",
+        "Canteen | teal",
+        "Canteen | warm ivory"
+      ]
+    },
+    {
+      "id": "r9caf_menu_board_03",
+      "label": "Alternate service station sign: lunch trays, mesh text only.",
+      "bounds_mm": [
+        [
+          -975.0,
+          -50.5,
+          0.0
+        ],
+        [
+          975.0,
+          34.0,
+          620.0
+        ]
+      ],
+      "dimensions_mm": [
+        1950.0,
+        84.5,
+        620.0
+      ],
+      "triangles_evaluated": 6443,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 11,
+      "materials": [
+        "Canteen | oak",
+        "Canteen | sign red",
+        "Canteen | teal",
+        "Canteen | warm ivory"
+      ]
+    },
+    {
+      "id": "r9caf_return_sign_01",
+      "label": "Generic mesh-only tray return sign.",
+      "bounds_mm": [
+        [
+          -520.0,
+          -34.0,
+          0.0
+        ],
+        [
+          520.0,
+          28.0,
+          216.0
+        ]
+      ],
+      "dimensions_mm": [
+        1040.0,
+        62.0,
+        216.0
+      ],
+      "triangles_evaluated": 1552,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 2,
+      "materials": [
+        "Canteen | teal",
+        "Canteen | warm ivory"
+      ]
+    },
+    {
+      "id": "r9caf_pickup_sign_01",
+      "label": "Generic mesh-only tray pickup sign.",
+      "bounds_mm": [
+        [
+          -400.0,
+          -35.0,
+          0.0
+        ],
+        [
+          400.0,
+          28.0,
+          210.0
+        ]
+      ],
+      "dimensions_mm": [
+        800.0,
+        63.0,
+        210.0
+      ],
+      "triangles_evaluated": 1480,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 2,
+      "materials": [
+        "Canteen | teal",
+        "Canteen | warm ivory"
+      ]
+    },
+    {
+      "id": "r9caf_dining_notice_01",
+      "label": "Generic cafeteria courtesy notice, mesh-only labels.",
+      "bounds_mm": [
+        [
+          -525.0,
+          -47.0,
+          0.0
+        ],
+        [
+          525.0,
+          25.0,
+          910.0
+        ]
+      ],
+      "dimensions_mm": [
+        1050.0,
+        72.0,
+        910.0
+      ],
+      "triangles_evaluated": 10444,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 6,
+      "materials": [
+        "Canteen | oak",
+        "Canteen | teal",
+        "Canteen | warm ivory"
+      ]
+    },
+    {
+      "id": "r9caf_soup_bowl_01",
+      "label": "Hollow plain melamine soup bowl with foot.",
+      "bounds_mm": [
+        [
+          -99.0,
+          -99.0,
+          0.0
+        ],
+        [
+          99.0,
+          99.0,
+          69.0
+        ]
+      ],
+      "dimensions_mm": [
+        198.0,
+        198.0,
+        69.0
+      ],
+      "triangles_evaluated": 1244,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 1,
+      "materials": [
+        "Canteen | warm ivory"
+      ]
+    },
+    {
+      "id": "r9caf_served_meal_01",
+      "label": "Shared R6 food and tray instances, R6 Low rice.",
+      "bounds_mm": [
+        [
+          -176.5,
+          -124.0,
+          0.0
+        ],
+        [
+          205.7,
+          124.0,
+          34.757
+        ]
+      ],
+      "dimensions_mm": [
+        382.2,
+        248.0,
+        34.757
+      ],
+      "triangles_evaluated": 37620,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 74,
+      "materials": [
+        "Cafe | Bamboo",
+        "Cafe | Braising sauce",
+        "Cafe | Egg fold",
+        "Cafe | Egg light",
+        "Cafe | Fat seam",
+        "Cafe | Leaf",
+        "Cafe | Leaf pale",
+        "Cafe | Lean pork",
+        "Cafe | Pork rind",
+        "Cafe | Rice cream.001",
+        "Cafe | Scallion",
+        "Cafe | Short rice.001",
+        "Cafe | Stalk",
+        "Cafe | Steel",
+        "Cafe | Tomato flesh",
+        "Cafe | Tomato seeds",
+        "Cafe | Tomato skin",
+        "Cafe | Translucent rice.001"
+      ]
+    },
+    {
+      "id": "r9caf_leftover_meal_01",
+      "label": "Shared R6 food remnants on reusable tray.",
+      "bounds_mm": [
+        [
+          -176.5,
+          -124.0,
+          0.0
+        ],
+        [
+          205.7,
+          124.0,
+          23.989
+        ]
+      ],
+      "dimensions_mm": [
+        382.2,
+        248.0,
+        23.989
+      ],
+      "triangles_evaluated": 8830,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 16,
+      "materials": [
+        "Cafe | Bamboo",
+        "Cafe | Egg fold",
+        "Cafe | Egg light",
+        "Cafe | Fat seam",
+        "Cafe | Leaf",
+        "Cafe | Leaf pale",
+        "Cafe | Lean pork",
+        "Cafe | Pork rind",
+        "Cafe | Rice cream",
+        "Cafe | Scallion",
+        "Cafe | Short rice",
+        "Cafe | Stalk",
+        "Cafe | Steel",
+        "Cafe | Tomato flesh",
+        "Cafe | Tomato seeds",
+        "Cafe | Tomato skin",
+        "Cafe | Translucent rice"
+      ]
+    },
+    {
+      "id": "r9caf_servery_meals_01",
+      "label": "Counter payload: R6 prepared portions with low rice and small food bed.",
+      "bounds_mm": [
+        [
+          -826.211,
+          -158.957,
+          795.029
+        ],
+        [
+          856.683,
+          229.617,
+          848.492
+        ]
+      ],
+      "dimensions_mm": [
+        1682.893,
+        388.574,
+        53.463
+      ],
+      "triangles_evaluated": 369596,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 848,
+      "materials": [
+        "Cafe | Braising sauce",
+        "Cafe | Egg fold",
+        "Cafe | Egg light",
+        "Cafe | Fat seam",
+        "Cafe | Leaf",
+        "Cafe | Leaf pale",
+        "Cafe | Lean pork",
+        "Cafe | Pork rind",
+        "Cafe | Rice cream.001",
+        "Cafe | Scallion",
+        "Cafe | Short rice.001",
+        "Cafe | Stalk",
+        "Cafe | Tomato flesh",
+        "Cafe | Tomato seeds",
+        "Cafe | Tomato skin",
+        "Cafe | Translucent rice.001"
+      ]
+    },
+    {
+      "id": "r9caf_servery_meals_02",
+      "label": "Alternate counter payload: same R6 cooked food in different wells.",
+      "bounds_mm": [
+        [
+          -842.792,
+          -157.713,
+          795.029
+        ],
+        [
+          828.181,
+          229.617,
+          848.453
+        ]
+      ],
+      "dimensions_mm": [
+        1670.973,
+        387.329,
+        53.424
+      ],
+      "triangles_evaluated": 369596,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 848,
+      "materials": [
+        "Cafe | Braising sauce",
+        "Cafe | Egg fold",
+        "Cafe | Egg light",
+        "Cafe | Fat seam",
+        "Cafe | Leaf",
+        "Cafe | Leaf pale",
+        "Cafe | Lean pork",
+        "Cafe | Pork rind",
+        "Cafe | Rice cream.001",
+        "Cafe | Scallion",
+        "Cafe | Short rice.001",
+        "Cafe | Stalk",
+        "Cafe | Tomato flesh",
+        "Cafe | Tomato seeds",
+        "Cafe | Tomato skin",
+        "Cafe | Translucent rice.001"
+      ]
+    },
+    {
+      "id": "cafeteria_tray_steel_01",
+      "label": "350 mm pressed stainless lunch tray; actual recessed compartments.",
+      "bounds_mm": [
+        [
+          -176.5,
+          -124.0,
+          0.0
+        ],
+        [
+          176.5,
+          124.0,
+          23.989
+        ]
+      ],
+      "dimensions_mm": [
+        353.0,
+        248.0,
+        23.989
+      ],
+      "triangles_evaluated": 3740,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 1,
+      "materials": [
+        "Cafe | Steel"
+      ]
+    },
+    {
+      "id": "food_tomato_scrambled_egg_01",
+      "label": "Tomato wedges, folded scrambled eggs and seeds.",
+      "bounds_mm": [
+        [
+          -55.623,
+          -35.069,
+          0.0
+        ],
+        [
+          52.822,
+          30.185,
+          15.74
+        ]
+      ],
+      "dimensions_mm": [
+        108.444,
+        65.254,
+        15.74
+      ],
+      "triangles_evaluated": 13868,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 26,
+      "materials": [
+        "Cafe | Egg fold",
+        "Cafe | Egg light",
+        "Cafe | Scallion",
+        "Cafe | Tomato flesh",
+        "Cafe | Tomato seeds",
+        "Cafe | Tomato skin"
+      ]
+    },
+    {
+      "id": "food_braised_pork_greens_01",
+      "label": "Sliced braised pork belly and sauteed bok choy.",
+      "bounds_mm": [
+        [
+          -66.614,
+          -32.163,
+          0.0
+        ],
+        [
+          51.43,
+          43.839,
+          13.909
+        ]
+      ],
+      "dimensions_mm": [
+        118.044,
+        76.002,
+        13.909
+      ],
+      "triangles_evaluated": 7912,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 43,
+      "materials": [
+        "Cafe | Braising sauce",
+        "Cafe | Fat seam",
+        "Cafe | Leaf",
+        "Cafe | Leaf pale",
+        "Cafe | Lean pork",
+        "Cafe | Pork rind",
+        "Cafe | Stalk"
+      ]
+    },
+    {
+      "id": "food_leftover_rice_01",
+      "label": "Loose remaining cooked rice grains.",
+      "bounds_mm": [
+        [
+          -50.981,
+          -63.771,
+          0.0
+        ],
+        [
+          27.449,
+          59.877,
+          3.945
+        ]
+      ],
+      "dimensions_mm": [
+        78.43,
+        123.648,
+        3.945
+      ],
+      "triangles_evaluated": 1680,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 1,
+      "materials": [
+        "Cafe | Rice cream",
+        "Cafe | Short rice",
+        "Cafe | Translucent rice"
+      ]
+    },
+    {
+      "id": "food_leftover_tomato_egg_01",
+      "label": "Remnant of tomato and scrambled egg.",
+      "bounds_mm": [
+        [
+          -45.327,
+          -22.93,
+          0.0
+        ],
+        [
+          -8.061,
+          11.656,
+          10.615
+        ]
+      ],
+      "dimensions_mm": [
+        37.266,
+        34.586,
+        10.615
+      ],
+      "triangles_evaluated": 2042,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 5,
+      "materials": [
+        "Cafe | Egg fold",
+        "Cafe | Egg light",
+        "Cafe | Scallion",
+        "Cafe | Tomato flesh",
+        "Cafe | Tomato seeds",
+        "Cafe | Tomato skin"
+      ]
+    },
+    {
+      "id": "food_leftover_pork_greens_01",
+      "label": "Braised pork end-piece and stray greens.",
+      "bounds_mm": [
+        [
+          -45.221,
+          -19.846,
+          -0.0
+        ],
+        [
+          35.045,
+          41.099,
+          13.441
+        ]
+      ],
+      "dimensions_mm": [
+        80.266,
+        60.945,
+        13.441
+      ],
+      "triangles_evaluated": 1280,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 7,
+      "materials": [
+        "Cafe | Fat seam",
+        "Cafe | Leaf",
+        "Cafe | Leaf pale",
+        "Cafe | Lean pork",
+        "Cafe | Pork rind",
+        "Cafe | Stalk"
+      ]
+    },
+    {
+      "id": "cafeteria_chopsticks_pair_01",
+      "label": "Bamboo set, table-contact origin.",
+      "bounds_mm": [
+        [
+          -6.7,
+          -112.014,
+          1.15
+        ],
+        [
+          6.7,
+          112.008,
+          6.55
+        ]
+      ],
+      "dimensions_mm": [
+        13.4,
+        224.022,
+        5.4
+      ],
+      "triangles_evaluated": 88,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 2,
+      "materials": [
+        "Cafe | Bamboo"
+      ]
+    },
+    {
+      "id": "cafeteria_chopstick_crock_01",
+      "label": "Open celadon ceramic crock with removable upright chopsticks.",
+      "bounds_mm": [
+        [
+          -37.4,
+          -37.4,
+          0.0
+        ],
+        [
+          37.4,
+          37.4,
+          215.293
+        ]
+      ],
+      "dimensions_mm": [
+        74.8,
+        74.8,
+        215.293
+      ],
+      "triangles_evaluated": 2104,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 18,
+      "materials": [
+        "Cafe | Bamboo",
+        "Cafe | Crock interior",
+        "Cafe | Jade glaze"
+      ]
+    },
+    {
+      "id": "cafeteria_vinegar_cruet_01",
+      "label": "Soy-dark vinegar cruet, reduced pour opening; label is removable.",
+      "bounds_mm": [
+        [
+          -25.0,
+          -25.0,
+          0.0
+        ],
+        [
+          25.0,
+          25.0,
+          96.0
+        ]
+      ],
+      "dimensions_mm": [
+        50.0,
+        50.0,
+        96.0
+      ],
+      "triangles_evaluated": 1572,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 4,
+      "materials": [
+        "Cafe | Crock interior",
+        "Cafe | Oat paper",
+        "Cafe | Teal ink",
+        "Cafe | Vinegar glaze"
+      ]
+    },
+    {
+      "id": "cafeteria_table_water_ring_01",
+      "label": "Removable faint interrupted condensation ring.",
+      "bounds_mm": [
+        [
+          -28.865,
+          -28.829,
+          0.0
+        ],
+        [
+          38.337,
+          28.134,
+          0.26
+        ]
+      ],
+      "dimensions_mm": [
+        67.202,
+        56.963,
+        0.26
+      ],
+      "triangles_evaluated": 306,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 4,
+      "materials": [
+        "Cafe | Water edge"
+      ]
+    },
+    {
+      "id": "food_citrus_01",
+      "label": "",
+      "bounds_mm": [
+        [
+          -37.0,
+          -37.0,
+          0.0
+        ],
+        [
+          37.0,
+          37.0,
+          224.0
+        ]
+      ],
+      "dimensions_mm": [
+        74.0,
+        74.0,
+        224.0
+      ],
+      "triangles_evaluated": 4724,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 6,
+      "materials": [
+        "Citrus nectar",
+        "Citrus sleeve | UV",
+        "Leaf ink",
+        "Tangerine twist cap",
+        "ivory"
+      ]
+    },
+    {
+      "id": "R6 LOD rice Low",
+      "label": "Native metre scale, evaluated editable geometry, LOD trial Low",
+      "bounds_mm": [
+        [
+          -59.896,
+          -83.592,
+          0.02
+        ],
+        [
+          64.566,
+          79.242,
+          32.757
+        ]
+      ],
+      "dimensions_mm": [
+        124.462,
+        162.833,
+        32.737
+      ],
+      "triangles_evaluated": 12012,
+      "degenerate_triangles": 0,
+      "evaluated_object_instances": 2,
+      "materials": [
+        "Cafe | Rice cream.001",
+        "Cafe | Short rice.001",
+        "Cafe | Translucent rice.001"
+      ]
+    }
+  ],
+  "source": "src/round9_cafeteria.py",
+  "editable": "campus_cafeteria.blend",
+  "design": {
+    "seats": 24,
+    "dining_tables": 6,
+    "serving_stations": 3,
+    "floor_dimensions_m": [
+      11.6,
+      9.8
+    ],
+    "between_tables_x_m": 1.51,
+    "between_bench_rows_y_m": 0.795,
+    "queue_rail_spacing_m": 2.24,
+    "staff_aisle_depth_m": 1.05
+  },
+  "checks": [
+    "Actual Blender reopen and isolated append of all new and reused collections. Bounds measured from evaluated world mesh vertices (including dependency instances), matched within .1 mm; triangle counts and materials compared.",
+    "All newly authored modules contain no evaluated triangle of area less than approximately 1.58e-13 square metres (including their R6 dependencies).",
+    "No external libraries, no linked objects/materials, no unpacked image textures, all labels outlines; Noto Sans SC glyphs only."
+  ],
+  "limits": [
+    "Static architectural asset/illustrative cutaway; no navigation, food simulation, physics, animated patrons or real-time engine verification.",
+    "R6 low rice reused for serving and dining; other R6 food components retain prior closeup geometry. The R6 vinegar label meshes were locally sanitized to remove inherited degenerate triangles; source files untouched. Duplicate instances share local mesh data.",
+    "Signed menu boards separate from counter; price text is mesh geometry, not retail data."
+  ]
+}

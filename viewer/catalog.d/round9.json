@@ -1,0 +1,59 @@
+[
+  {
+    "group": "校园生活 R9",
+    "name": "校园食堂",
+    "blend": "round9/cafeteria/campus_cafeteria.blend",
+    "collection": "Showcase | campus cafeteria",
+    "images": [
+      "round9/cafeteria/overview.png",
+      "round9/cafeteria/queue_and_counter.png",
+      "round9/cafeteria/dining_detail.png",
+      "round9/cafeteria/servery_detail.png",
+      "round9/cafeteria/tray_return_detail.png"
+    ]
+  },
+  {
+    "group": "校园生活 R9",
+    "name": "共享洗衣房",
+    "blend": "round9/laundry/round9-laundry.blend",
+    "collection": "SHOWCASE | laundry room",
+    "images": [
+      "round9/laundry/laundry-overview.png",
+      "round9/laundry/laundry-detail.png"
+    ]
+  },
+  {
+    "group": "校园生活 R9",
+    "name": "公共盥洗区",
+    "blend": "round9/laundry/round9-laundry.blend",
+    "collection": "SHOWCASE | communal washroom",
+    "images": [
+      "round9/laundry/washroom-overview.png",
+      "round9/laundry/washroom-detail.png"
+    ]
+  },
+  {
+    "group": "校园生活 R9",
+    "name": "大型校园超市",
+    "blend": "round9/supermarket/supermarket.blend",
+    "collection": "r9m_vignette_supermarket",
+    "images": [
+      "round9/supermarket/supermarket-overview.png",
+      "round9/supermarket/supermarket-produce-detail.png",
+      "round9/supermarket/supermarket-checkout-detail.png",
+      "round9/supermarket/supermarket-catalog.jpg"
+    ]
+  },
+  {
+    "group": "校园生活 R9",
+    "name": "校医务室",
+    "blend": "round9/infirmary/round9-infirmary.blend",
+    "collection": "R9 Room campus infirmary",
+    "images": [
+      "round9/infirmary/overview.png",
+      "round9/infirmary/rest-detail.png",
+      "round9/infirmary/checkin-detail.png",
+      "round9/infirmary/kit.png"
+    ]
+  }
+]

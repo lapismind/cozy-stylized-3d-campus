@@ -1,0 +1,840 @@
+{
+  "units": "m",
+  "axis": "+Z up",
+  "source": "src/round10_outdoor_life.py",
+  "reuse": "R5 parcel rack, drinking point, umbrella rack base and transit bench; R9 stock soda/milk/citrus. R5 original umbrella stand preserved alongside new three-color cloth umbrellas in empty/partly/full variants.",
+  "labels": "No fonts, graphic mesh-only icon fields, all blank UI static; no brands or payment operation.",
+  "assets": {
+    "wide_wash_basin": {
+      "collection": "r10l_wide_wash_basin",
+      "min_m": [
+        -0.75,
+        -0.285,
+        0.0
+      ],
+      "max_m": [
+        0.75,
+        0.2905,
+        1.1875
+      ],
+      "size_m": [
+        1.5,
+        0.5755,
+        1.1875
+      ],
+      "evaluated_parts": 38,
+      "evaluated_triangles": 15960,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Daily life black",
+        "Daily life ivory",
+        "Daily life mint",
+        "Daily life steel",
+        "Daily life teal"
+      ]
+    },
+    "vending_machine": {
+      "collection": "r10l_vending_machine",
+      "min_m": [
+        -0.51,
+        -0.538,
+        0.0
+      ],
+      "max_m": [
+        0.51,
+        0.37,
+        1.95
+      ],
+      "size_m": [
+        1.02,
+        0.908,
+        1.95
+      ],
+      "evaluated_parts": 51,
+      "evaluated_triangles": 15300,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Daily life berry",
+        "Daily life black",
+        "Daily life cream",
+        "Daily life glass",
+        "Daily life ivory",
+        "Daily life navy",
+        "Daily life paper",
+        "Daily life screen",
+        "Daily life sky",
+        "Daily life steel",
+        "Daily life teal"
+      ]
+    },
+    "campus_card_kiosk": {
+      "collection": "r10l_campus_card_kiosk",
+      "min_m": [
+        -0.29,
+        -0.2428,
+        0.0
+      ],
+      "max_m": [
+        0.29,
+        0.235,
+        1.5011
+      ],
+      "size_m": [
+        0.58,
+        0.4778,
+        1.5011
+      ],
+      "evaluated_parts": 9,
+      "evaluated_triangles": 2700,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Daily life black",
+        "Daily life cream",
+        "Daily life mint",
+        "Daily life navy",
+        "Daily life screen",
+        "Daily life teal"
+      ]
+    },
+    "water_dispenser": {
+      "collection": "r10l_water_dispenser",
+      "min_m": [
+        -0.331,
+        -0.288,
+        0.0
+      ],
+      "max_m": [
+        0.331,
+        0.28,
+        1.527
+      ],
+      "size_m": [
+        0.662,
+        0.568,
+        1.527
+      ],
+      "evaluated_parts": 27,
+      "evaluated_triangles": 8772,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Daily life berry",
+        "Daily life black",
+        "Daily life cream",
+        "Daily life mint",
+        "Daily life navy",
+        "Daily life sky",
+        "Daily life steel",
+        "Daily life teal"
+      ]
+    },
+    "closed_umbrella_blue": {
+      "collection": "r10l_closed_umbrella_blue",
+      "min_m": [
+        -0.0622,
+        -0.0622,
+        0.0
+      ],
+      "max_m": [
+        0.099,
+        0.0622,
+        0.812
+      ],
+      "size_m": [
+        0.1612,
+        0.1244,
+        0.812
+      ],
+      "evaluated_parts": 23,
+      "evaluated_triangles": 17308,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Daily life bluecloth",
+        "Daily life cream",
+        "Daily life navy",
+        "Daily life steel",
+        "Daily life wood"
+      ]
+    },
+    "closed_umbrella_rose": {
+      "collection": "r10l_closed_umbrella_rose",
+      "min_m": [
+        -0.0622,
+        -0.0622,
+        0.0
+      ],
+      "max_m": [
+        0.099,
+        0.0622,
+        0.812
+      ],
+      "size_m": [
+        0.1612,
+        0.1244,
+        0.812
+      ],
+      "evaluated_parts": 23,
+      "evaluated_triangles": 17308,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Daily life cream",
+        "Daily life navy",
+        "Daily life redcloth",
+        "Daily life steel",
+        "Daily life wood"
+      ]
+    },
+    "closed_umbrella_honey": {
+      "collection": "r10l_closed_umbrella_honey",
+      "min_m": [
+        -0.0622,
+        -0.0622,
+        0.0
+      ],
+      "max_m": [
+        0.099,
+        0.0622,
+        0.812
+      ],
+      "size_m": [
+        0.1612,
+        0.1244,
+        0.812
+      ],
+      "evaluated_parts": 23,
+      "evaluated_triangles": 17308,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Daily life cream",
+        "Daily life navy",
+        "Daily life ochrecloth",
+        "Daily life steel",
+        "Daily life wood"
+      ]
+    },
+    "sheltered_pickup_table": {
+      "collection": "r10l_sheltered_pickup_table",
+      "min_m": [
+        -0.975,
+        -0.609,
+        0.0
+      ],
+      "max_m": [
+        0.975,
+        0.609,
+        2.097
+      ],
+      "size_m": [
+        1.95,
+        1.218,
+        2.097
+      ],
+      "evaluated_parts": 25,
+      "evaluated_triangles": 7500,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Daily life black",
+        "Daily life cream",
+        "Daily life mint",
+        "Daily life navy",
+        "Daily life paper",
+        "Daily life teal",
+        "Daily life warm",
+        "oak"
+      ]
+    },
+    "parcel_sign": {
+      "collection": "r10l_parcel_sign",
+      "min_m": [
+        -0.245,
+        -0.155,
+        0.0
+      ],
+      "max_m": [
+        0.245,
+        0.155,
+        1.405
+      ],
+      "size_m": [
+        0.49,
+        0.31,
+        1.405
+      ],
+      "evaluated_parts": 8,
+      "evaluated_triangles": 2400,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Daily life black",
+        "Daily life cream",
+        "Daily life mint",
+        "Daily life paper",
+        "Daily life teal",
+        "Daily life warm",
+        "Daily life wood"
+      ]
+    },
+    "photo_risers": {
+      "collection": "r10l_photo_risers",
+      "min_m": [
+        -1.55,
+        -0.8405,
+        0.0
+      ],
+      "max_m": [
+        1.55,
+        0.825,
+        0.454
+      ],
+      "size_m": [
+        3.1,
+        1.6655,
+        0.454
+      ],
+      "evaluated_parts": 9,
+      "evaluated_triangles": 2700,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Daily life cream",
+        "Daily life teal",
+        "oak"
+      ]
+    },
+    "photo_backdrop": {
+      "collection": "r10l_photo_backdrop",
+      "min_m": [
+        -1.58,
+        -0.2,
+        0.0
+      ],
+      "max_m": [
+        1.58,
+        0.2,
+        2.385
+      ],
+      "size_m": [
+        3.16,
+        0.4,
+        2.385
+      ],
+      "evaluated_parts": 29,
+      "evaluated_triangles": 9732,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Daily life berry",
+        "Daily life bronze",
+        "Daily life cream",
+        "Daily life mint",
+        "Daily life navy",
+        "Daily life paper",
+        "Daily life sky",
+        "Daily life teal",
+        "Daily life warm",
+        "Daily life wood"
+      ]
+    },
+    "planter": {
+      "collection": "r10l_planter",
+      "min_m": [
+        -0.285,
+        -0.255,
+        0.0
+      ],
+      "max_m": [
+        0.285,
+        0.255,
+        1.03
+      ],
+      "size_m": [
+        0.57,
+        0.51,
+        1.03
+      ],
+      "evaluated_parts": 19,
+      "evaluated_triangles": 12372,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Daily life black",
+        "Daily life clay",
+        "Daily life green",
+        "Daily life sage",
+        "Daily life soil",
+        "walnut"
+      ]
+    },
+    "vending_machine_stocked": {
+      "collection": "r10l_vending_machine_stocked",
+      "min_m": [
+        -0.51,
+        -0.538,
+        0.0
+      ],
+      "max_m": [
+        0.51,
+        0.37,
+        1.95
+      ],
+      "size_m": [
+        1.02,
+        0.908,
+        1.95
+      ],
+      "evaluated_parts": 206,
+      "evaluated_triangles": 82580,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Citrus nectar",
+        "Citrus sleeve | UV",
+        "Daily life berry",
+        "Daily life black",
+        "Daily life cream",
+        "Daily life glass",
+        "Daily life ivory",
+        "Daily life navy",
+        "Daily life paper",
+        "Daily life screen",
+        "Daily life sky",
+        "Daily life steel",
+        "Daily life teal",
+        "Leaf ink",
+        "Supermarket cream",
+        "Supermarket dark",
+        "Supermarket metal",
+        "Supermarket sky",
+        "Supermarket sky.001",
+        "Supermarket vanilla",
+        "Tangerine twist cap",
+        "ivory.001"
+      ]
+    },
+    "reuse_drinking_point": {
+      "collection": "r10l_reuse_R5_drinking_point",
+      "min_m": [
+        -0.31,
+        -0.303,
+        0.0
+      ],
+      "max_m": [
+        0.31,
+        0.26,
+        1.225
+      ],
+      "size_m": [
+        0.62,
+        0.563,
+        1.225
+      ],
+      "evaluated_parts": 24,
+      "evaluated_triangles": 7456,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Street bronze",
+        "Street cream",
+        "Street cyan",
+        "Street enamel",
+        "Street iron",
+        "Street slate",
+        "Street steel"
+      ]
+    },
+    "reuse_parcel_rack": {
+      "collection": "r10l_reuse_R5_parcel_rack",
+      "min_m": [
+        -0.675,
+        -0.27,
+        0.0
+      ],
+      "max_m": [
+        0.675,
+        0.27,
+        1.625
+      ],
+      "size_m": [
+        1.35,
+        0.54,
+        1.625
+      ],
+      "evaluated_parts": 38,
+      "evaluated_triangles": 12072,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Street cream.001",
+        "Street cyan.001",
+        "Street enamel.001",
+        "Street honey",
+        "Street iron.001",
+        "Street kraft",
+        "Street light",
+        "Street steel.001"
+      ]
+    },
+    "reuse_original_umbrella_rack": {
+      "collection": "r10l_reuse_R5_umbrella_stand",
+      "min_m": [
+        -0.335,
+        -0.16,
+        0.0
+      ],
+      "max_m": [
+        0.335,
+        0.16,
+        0.841
+      ],
+      "size_m": [
+        0.67,
+        0.32,
+        0.841
+      ],
+      "evaluated_parts": 45,
+      "evaluated_triangles": 23628,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Street berry",
+        "Street bronze.001",
+        "Street enamel.002",
+        "Street honey.001",
+        "Street iron.002",
+        "Street slate.001"
+      ]
+    },
+    "umbrella_rack_empty": {
+      "collection": "r10l_umbrella_rack_empty",
+      "min_m": [
+        -0.335,
+        -0.16,
+        0.0
+      ],
+      "max_m": [
+        0.335,
+        0.16,
+        0.631
+      ],
+      "size_m": [
+        0.67,
+        0.32,
+        0.631
+      ],
+      "evaluated_parts": 12,
+      "evaluated_triangles": 4944,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Street bronze.001",
+        "Street enamel.002",
+        "Street slate.001"
+      ]
+    },
+    "reuse_public_bench": {
+      "collection": "r10l_reuse_R5_public_bench",
+      "min_m": [
+        -1.195,
+        -0.2625,
+        0.0
+      ],
+      "max_m": [
+        1.195,
+        0.2435,
+        0.9472
+      ],
+      "size_m": [
+        2.39,
+        0.506,
+        0.9472
+      ],
+      "evaluated_parts": 11,
+      "evaluated_triangles": 3972,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Street enamel.003",
+        "Street iron.003",
+        "oak.001"
+      ]
+    },
+    "soda_can": {
+      "collection": "r10l_reuse_R9_soda_can",
+      "min_m": [
+        -0.041,
+        -0.0435,
+        0.0
+      ],
+      "max_m": [
+        0.041,
+        0.041,
+        0.121
+      ],
+      "size_m": [
+        0.082,
+        0.0845,
+        0.121
+      ],
+      "evaluated_parts": 8,
+      "evaluated_triangles": 3016,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket cream",
+        "Supermarket dark",
+        "Supermarket metal",
+        "Supermarket sky"
+      ]
+    },
+    "milk_carton": {
+      "collection": "r10l_reuse_R9_milk_carton",
+      "min_m": [
+        -0.0465,
+        -0.0491,
+        0.0
+      ],
+      "max_m": [
+        0.0465,
+        0.0491,
+        0.2025
+      ],
+      "size_m": [
+        0.093,
+        0.0982,
+        0.2025
+      ],
+      "evaluated_parts": 9,
+      "evaluated_triangles": 2700,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Supermarket sky.001",
+        "Supermarket vanilla"
+      ]
+    },
+    "citrus": {
+      "collection": "r10l_reuse_R4_citrus",
+      "min_m": [
+        -0.037,
+        -0.037,
+        0.0
+      ],
+      "max_m": [
+        0.037,
+        0.037,
+        0.224
+      ],
+      "size_m": [
+        0.074,
+        0.074,
+        0.224
+      ],
+      "evaluated_parts": 6,
+      "evaluated_triangles": 4724,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Citrus nectar",
+        "Citrus sleeve | UV",
+        "Leaf ink",
+        "Tangerine twist cap",
+        "ivory.001"
+      ]
+    },
+    "umbrella_rack_partly_stocked": {
+      "collection": "r10l_umbrella_rack_partly_stocked",
+      "min_m": [
+        -0.335,
+        -0.16,
+        0.0
+      ],
+      "max_m": [
+        0.335,
+        0.16,
+        0.901
+      ],
+      "size_m": [
+        0.67,
+        0.32,
+        0.901
+      ],
+      "evaluated_parts": 58,
+      "evaluated_triangles": 39560,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Daily life bluecloth",
+        "Daily life cream",
+        "Daily life navy",
+        "Daily life ochrecloth",
+        "Daily life steel",
+        "Daily life wood",
+        "Street bronze.001",
+        "Street enamel.002",
+        "Street slate.001"
+      ]
+    },
+    "umbrella_rack_full": {
+      "collection": "r10l_umbrella_rack_full",
+      "min_m": [
+        -0.335,
+        -0.16,
+        0.0
+      ],
+      "max_m": [
+        0.335,
+        0.16,
+        0.901
+      ],
+      "size_m": [
+        0.67,
+        0.32,
+        0.901
+      ],
+      "evaluated_parts": 81,
+      "evaluated_triangles": 56868,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Daily life bluecloth",
+        "Daily life cream",
+        "Daily life navy",
+        "Daily life ochrecloth",
+        "Daily life redcloth",
+        "Daily life steel",
+        "Daily life wood",
+        "Street bronze.001",
+        "Street enamel.002",
+        "Street slate.001"
+      ]
+    },
+    "daily_life": {
+      "collection": "r10l_vignette_daily_life",
+      "min_m": [
+        -4.3,
+        -1.825,
+        -0.17
+      ],
+      "max_m": [
+        4.3,
+        1.825,
+        2.38
+      ],
+      "size_m": [
+        8.6,
+        3.65,
+        2.55
+      ],
+      "evaluated_parts": 481,
+      "evaluated_triangles": 200744,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Citrus nectar",
+        "Citrus sleeve | UV",
+        "Daily life berry",
+        "Daily life black",
+        "Daily life bluecloth",
+        "Daily life clay",
+        "Daily life cream",
+        "Daily life glass",
+        "Daily life green",
+        "Daily life ivory",
+        "Daily life mint",
+        "Daily life navy",
+        "Daily life ochrecloth",
+        "Daily life paper",
+        "Daily life sage",
+        "Daily life screen",
+        "Daily life sky",
+        "Daily life soil",
+        "Daily life steel",
+        "Daily life teal",
+        "Daily life warm",
+        "Daily life wood",
+        "Leaf ink",
+        "Street bronze",
+        "Street bronze.001",
+        "Street cream",
+        "Street cream.001",
+        "Street cyan",
+        "Street cyan.001",
+        "Street enamel",
+        "Street enamel.001",
+        "Street enamel.002",
+        "Street enamel.003",
+        "Street honey",
+        "Street iron",
+        "Street iron.001",
+        "Street iron.003",
+        "Street kraft",
+        "Street light",
+        "Street slate",
+        "Street slate.001",
+        "Street steel",
+        "Street steel.001",
+        "Supermarket cream",
+        "Supermarket dark",
+        "Supermarket metal",
+        "Supermarket sky",
+        "Supermarket sky.001",
+        "Supermarket vanilla",
+        "Tangerine twist cap",
+        "ivory.001",
+        "oak",
+        "oak.001",
+        "wall",
+        "walnut"
+      ]
+    },
+    "group_photo": {
+      "collection": "r10l_vignette_group_photo",
+      "min_m": [
+        -2.45,
+        -1.675,
+        -0.17
+      ],
+      "max_m": [
+        2.45,
+        1.675,
+        2.385
+      ],
+      "size_m": [
+        4.9,
+        3.35,
+        2.555
+      ],
+      "evaluated_parts": 80,
+      "evaluated_triangles": 38376,
+      "zero_area_triangles": 0,
+      "missing_material_faces": 0,
+      "materials": [
+        "Daily life berry",
+        "Daily life black",
+        "Daily life bronze",
+        "Daily life clay",
+        "Daily life cream",
+        "Daily life green",
+        "Daily life ivory",
+        "Daily life mint",
+        "Daily life navy",
+        "Daily life paper",
+        "Daily life sage",
+        "Daily life sky",
+        "Daily life soil",
+        "Daily life teal",
+        "Daily life warm",
+        "Daily life wood",
+        "oak",
+        "walnut"
+      ]
+    }
+  }
+}

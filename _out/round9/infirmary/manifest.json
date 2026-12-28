@@ -1,0 +1,317 @@
+{
+  "assets": [
+    {
+      "name": "R9 Infirmary room shell",
+      "category": "component",
+      "description": "5.84x4.42m neutral open-sided display room, floor Z=0, diffuse window, tiled floor.",
+      "objects_direct": 105,
+      "polygons_direct": 686,
+      "bounds_m": [
+        [
+          -2.935,
+          -2.21,
+          -0.21
+        ],
+        [
+          2.925,
+          2.225,
+          2.97
+        ]
+      ]
+    },
+    {
+      "name": "R9 Infirmary rest bed",
+      "category": "component",
+      "description": "1.99m rest bed, soft covered mattress, pillow, woven draped blanket. Floor base origin.",
+      "objects_direct": 29,
+      "polygons_direct": 6258,
+      "bounds_m": [
+        [
+          -0.513,
+          -0.995,
+          0.0
+        ],
+        [
+          0.513,
+          0.995,
+          0.8355
+        ]
+      ]
+    },
+    {
+      "name": "R9 Infirmary bedside cabinet",
+      "category": "component",
+      "description": "Compact bedside cabinet with neutral water/cup; base centre.",
+      "objects_direct": 11,
+      "polygons_direct": 558,
+      "bounds_m": [
+        [
+          -0.235,
+          -0.258,
+          0.0005
+        ],
+        [
+          0.235,
+          0.23,
+          0.7615
+        ]
+      ]
+    },
+    {
+      "name": "R9 Infirmary privacy screen arranged",
+      "category": "component",
+      "description": "Three hinged linen privacy panels with stable T feet; wide shallow fold.",
+      "objects_direct": 79,
+      "polygons_direct": 24640,
+      "bounds_m": [
+        [
+          -0.8223,
+          -0.2331,
+          0.0
+        ],
+        [
+          0.8247,
+          0.2339,
+          1.6245
+        ]
+      ]
+    },
+    {
+      "name": "R9 Infirmary privacy screen compact",
+      "category": "component",
+      "description": "Same panel dimensions, folded zigzag state, local anchor center.",
+      "objects_direct": 79,
+      "polygons_direct": 24640,
+      "bounds_m": [
+        [
+          -0.6458,
+          -0.2433,
+          0.0
+        ],
+        [
+          0.6496,
+          0.3249,
+          1.6245
+        ]
+      ]
+    },
+    {
+      "name": "R9 Infirmary check-in counter",
+      "category": "component",
+      "description": "Small oak and sage reception counter, blank ledger, form tray, tissues. Front -Y.",
+      "objects_direct": 37,
+      "polygons_direct": 596,
+      "bounds_m": [
+        [
+          -0.72,
+          -0.358,
+          0.0
+        ],
+        [
+          0.72,
+          0.35,
+          1.024
+        ]
+      ]
+    },
+    {
+      "name": "R9 Infirmary waiting bench",
+      "category": "component",
+      "description": "Neutral two-seat upholstered bench, front -Y.",
+      "objects_direct": 31,
+      "polygons_direct": 886,
+      "bounds_m": [
+        [
+          -0.767,
+          -0.2585,
+          0.0
+        ],
+        [
+          0.767,
+          0.3253,
+          0.9964
+        ]
+      ]
+    },
+    {
+      "name": "R9 Infirmary staff chair",
+      "category": "component",
+      "description": "Reused original office rolling chair geometry, warm matching fabric.",
+      "objects_direct": 19,
+      "polygons_direct": 2548,
+      "bounds_m": [
+        [
+          -0.3046,
+          -0.3063,
+          0.0
+        ],
+        [
+          0.3046,
+          0.315,
+          1.0095
+        ]
+      ]
+    },
+    {
+      "name": "R9 Infirmary care cabinet",
+      "category": "component",
+      "description": "Glazed empty display cabinet with real shelves and sealed lower cupboard; unfilled, accepts supply collection.",
+      "objects_direct": 33,
+      "polygons_direct": 422,
+      "bounds_m": [
+        [
+          -0.73,
+          -0.291,
+          0.0
+        ],
+        [
+          0.73,
+          0.256,
+          1.9805
+        ]
+      ]
+    },
+    {
+      "name": "R9 Infirmary sealed care supplies",
+      "category": "component",
+      "description": "Abstract closed boxes/bottles and unmarked packets; no contents, product names or dosage data.",
+      "objects_direct": 30,
+      "polygons_direct": 1116,
+      "bounds_m": [
+        [
+          -0.265,
+          -0.0815,
+          0.0
+        ],
+        [
+          0.2065,
+          0.102,
+          0.1653
+        ]
+      ]
+    },
+    {
+      "name": "R9 Infirmary closed carrying case",
+      "category": "component",
+      "description": "Closed generic neutral green carrying case, no real brand.",
+      "objects_direct": 7,
+      "polygons_direct": 304,
+      "bounds_m": [
+        [
+          -0.17,
+          -0.105,
+          0.0
+        ],
+        [
+          0.17,
+          0.09,
+          0.2066
+        ]
+      ]
+    },
+    {
+      "name": "R9 Infirmary neutral floor scale",
+      "category": "component",
+      "description": "Unlabeled ordinary floor scale, blank dial ticks. No interactive measurement.",
+      "objects_direct": 35,
+      "polygons_direct": 322,
+      "bounds_m": [
+        [
+          -0.1625,
+          -0.1675,
+          0.0
+        ],
+        [
+          0.1625,
+          0.174,
+          0.0975
+        ]
+      ]
+    },
+    {
+      "name": "R9 Infirmary washstand",
+      "category": "component",
+      "description": "Ordinary hygiene washstand with hollow bowl and just a decorative tap.",
+      "objects_direct": 18,
+      "polygons_direct": 1686,
+      "bounds_m": [
+        [
+          -0.38,
+          -0.265,
+          0.0
+        ],
+        [
+          0.38,
+          0.265,
+          1.0669
+        ]
+      ]
+    },
+    {
+      "name": "R9 Infirmary neutral icon plaque",
+      "category": "component",
+      "description": "Abstract sage and ivory plus symbol, no letters/real sign.",
+      "objects_direct": 6,
+      "polygons_direct": 92,
+      "bounds_m": [
+        [
+          -0.245,
+          -0.0385,
+          0.0
+        ],
+        [
+          0.245,
+          0.0195,
+          0.3
+        ]
+      ]
+    },
+    {
+      "name": "R9 Infirmary windowsill plant",
+      "category": "component",
+      "description": "Reusable warm ceramic planter and broad stylized leaves.",
+      "objects_direct": 22,
+      "polygons_direct": 5368,
+      "bounds_m": [
+        [
+          -0.2283,
+          -0.2145,
+          0.0
+        ],
+        [
+          0.2002,
+          0.1759,
+          0.5307
+        ]
+      ]
+    },
+    {
+      "name": "R9 Room campus infirmary",
+      "category": "room",
+      "description": "Independent generic health/rest room with two zones, static objects and non-clinical decorative supplies.",
+      "objects_direct": 21,
+      "polygons_direct": 0,
+      "bounds_m": [
+        [
+          -2.9723,
+          -2.21,
+          -0.21
+        ],
+        [
+          2.925,
+          2.225,
+          2.97
+        ]
+      ]
+    }
+  ],
+  "units": "metres",
+  "preview_scenes": [
+    "01 Campus health room overview",
+    "02 Rest bed and privacy detail",
+    "03 Check-in and sealed supplies detail",
+    "04 Small independent modules"
+  ],
+  "version": "1.0-rc",
+  "reference": "original office._chair"
+}
